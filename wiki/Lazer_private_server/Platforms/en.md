@@ -6,7 +6,7 @@ TumThai runs on Windows, Linux, macOS and Android, and every one of them plays o
 
 Yes. Whichever platform you play on, your scores are submitted, ranked and get pp like everyone else's.
 
-Some TumThai builds come with extra components that run alongside the game. They aren't available on every platform yet (at the moment: macOS). If yours doesn't have them, **nothing changes for you**: you can sign in, play ranked, join multiplayer and spectate as usual. Your scores go through the same checks on our server that every score gets, on every platform.
+Some TumThai builds come with extra components that run alongside the game. Not every build has them. If yours doesn't, **nothing changes for you**: you can sign in, play ranked, join multiplayer and spectate as usual. Your scores go through the same checks on our server that every score gets, on every platform.
 
 ## Keep TumThai as it came {id=as-it-came}
 
