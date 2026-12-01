@@ -27,6 +27,7 @@ TumThai มีสองเวอร์ชัน: **TumThai** และ **TumThai
 
 ## เพิ่มเติม {id=more}
 
+- [TumThai บนทุกแพลตฟอร์ม](/wiki/Lazer_private_server/Platforms)
 - [ทำไมต้อง somtum.fun?](/wiki/Why_somtum.fun)
 - [FAQ](/wiki/FAQ)
 - [Discord ของเรา](https://discord.gg/U6Ztb3mRyz)
