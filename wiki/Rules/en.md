@@ -10,6 +10,7 @@ The full community rules are on the [Rules](/legal/en/Rules) page. By playing on
 - You can have 4 sets in progress, plus 1 more for each of your ranked sets (up to 8). Supporters get 8, up to 20. Sets untouched for four weeks don't count.
 - Don't submit maps that aren't yours, or someone else's map under your name.
 - Keep it safe for work: no NSFW or offensive backgrounds, videos, storyboards or titles. See [Visual content considerations](/wiki/Rules/Visual_content_considerations).
+- AI-generated beatmaps, songs, artwork or videos may be uploaded for casual play, but must be marked as AI-generated and cannot be ranked or loved. Don't hide or strip AI generator tags. See [AI-generated beatmaps](/wiki/Rules/AI_policy).
 - Don't submit content you don't have the right to share. Copyright holders can ask us to take content down at [dmca@somtum.fun](mailto:dmca@somtum.fun).
 
 To get a map ranked, see the [ranking procedure](/wiki/Beatmap_ranking_procedure). For how to map well, the [osu! ranking criteria](https://osu.ppy.sh/wiki/Ranking_criteria) are a good guide, and our Beatmap Nominators use them too.

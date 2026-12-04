@@ -14,7 +14,7 @@
 
 ## 3. การเสนอชื่อ (nomination) {id=nominations}
 
-[Beatmap Nominator](/groups/bng) สองคนต้องเสนอชื่อแมพในหน้า discussion โดยตรวจตาม[เกณฑ์การแรงก์ของ osu!](https://osu.ppy.sh/wiki/Ranking_criteria) เมื่อได้ 2 nomination แมพจะเป็น **qualified**
+[Beatmap Nominator](/groups/bng) สองคนต้องเสนอชื่อแมพในหน้า discussion โดยตรวจตาม[เกณฑ์การแรงก์ของ osu!](https://osu.ppy.sh/wiki/Ranking_criteria) (รวมถึง[นโยบาย AI](/wiki/Rules/AI_policy) ของเรา — บีทแมพที่ใช้ AI ไม่สามารถเป็น ranked หรือ loved ได้) เมื่อได้ 2 nomination แมพจะเป็น **qualified**
 
 ## 4. Qualified และ ranked {id=qualified}
 

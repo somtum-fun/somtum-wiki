@@ -14,7 +14,7 @@ Post your map's discussion page link on our [Discord](https://discord.gg/U6Ztb3m
 
 ## 3. Nominations {id=nominations}
 
-Two [Beatmap Nominators](/groups/bng) need to nominate the map on its discussion page. They check it against the [osu! ranking criteria](https://osu.ppy.sh/wiki/Ranking_criteria). With 2 nominations, the map is **qualified**.
+Two [Beatmap Nominators](/groups/bng) need to nominate the map on its discussion page. They check it against the [osu! ranking criteria](https://osu.ppy.sh/wiki/Ranking_criteria) (including our [AI policy](/wiki/Rules/AI_policy) — AI-generated beatmaps cannot be ranked or loved). With 2 nominations, the map is **qualified**.
 
 ## 4. Qualified and ranked {id=qualified}
 

@@ -33,7 +33,7 @@ layout: main_page
 
 ส่งแมพจาก editor ให้ Beatmap Nominator ของเราเสนอชื่อ แล้วแมพของคุณจะได้แรงก์ที่นี่
 
-[ขั้นตอนการแรงก์](/wiki/Beatmap_ranking_procedure) • [คิวแรงก์](/wiki/Beatmap_ranking_procedure/Ranking_queue) • [กฎการส่งแมพ](/wiki/Rules#beatmap-submission-rules) • [คู่มือทำแมพ (osu! wiki)](https://osu.ppy.sh/wiki/Guides#mapping)
+[ขั้นตอนการแรงก์](/wiki/Beatmap_ranking_procedure) • [คิวแรงก์](/wiki/Beatmap_ranking_procedure/Ranking_queue) • [กฎการส่งแมพ](/wiki/Rules#beatmap-submission-rules) • [นโยบาย AI](/wiki/Rules/AI_policy) • [คู่มือทำแมพ (osu! wiki)](https://osu.ppy.sh/wiki/Guides#mapping)
 
 </div>
 <div class="wiki-main-page-panel">

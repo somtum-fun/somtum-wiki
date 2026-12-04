@@ -33,7 +33,7 @@ Play with TumThai (our osu!lazer client), with osu!(stable) through the Somtum P
 
 Submit your maps from the editor, get them nominated by our Beatmap Nominators, and see them ranked here.
 
-[Ranking procedure](/wiki/Beatmap_ranking_procedure) • [Ranking queue](/wiki/Beatmap_ranking_procedure/Ranking_queue) • [Submission rules](/wiki/Rules#beatmap-submission-rules) • [Mapping guides (osu! wiki)](https://osu.ppy.sh/wiki/Guides#mapping)
+[Ranking procedure](/wiki/Beatmap_ranking_procedure) • [Ranking queue](/wiki/Beatmap_ranking_procedure/Ranking_queue) • [Submission rules](/wiki/Rules#beatmap-submission-rules) • [AI policy](/wiki/Rules/AI_policy) • [Mapping guides (osu! wiki)](https://osu.ppy.sh/wiki/Guides#mapping)
 
 </div>
 <div class="wiki-main-page-panel">
