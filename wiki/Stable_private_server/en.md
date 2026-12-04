@@ -10,6 +10,10 @@ Download the **Somtum Launcher** from the [download page](/home/download) (Windo
 
 Prefer not to use the launcher? Start osu!(stable) with the **Somtum Patcher** from the [download page](/home/download). It connects your normal osu! to somtum.fun and runs our anti-cheat, so your scores are submitted. It also adds a live pp counter.
 
+## The Somtum stable client {id=stable-client}
+
+Don't want to touch your own osu! at all? The **Somtum stable client** is osu!(stable) with our anti-cheat built in: one small installer, no patcher. See [The Somtum stable client](/wiki/Stable_client).
+
 ## Make your account {id=account}
 
 Make your account in the game, not on the website: start osu! on somtum.fun, register there, then sign in to this website with the same name and password.

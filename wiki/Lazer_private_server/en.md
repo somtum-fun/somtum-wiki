@@ -27,6 +27,7 @@ TumThai has two streams: **TumThai**, and **TumThai!Next**, a faster, experiment
 
 ## More {id=more}
 
+- [TumThai on every platform](/wiki/Lazer_private_server/Platforms)
 - [Why somtum.fun?](/wiki/Why_somtum.fun)
 - [FAQ](/wiki/FAQ)
 - [Our Discord](https://discord.gg/U6Ztb3mRyz)
