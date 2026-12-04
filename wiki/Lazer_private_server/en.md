@@ -5,12 +5,14 @@ somtum.fun is a free osu! private server with full lazer support, open to player
 ## What works {id=what-works}
 
 - **Ranked play and pp:** lazer plays get pp from osu!'s own score processor, as on osu.ppy.sh (including Classic `CL`). See [Performance points](/wiki/Performance_points).
-- **Multiplayer, spectating and chat** with every somtum.fun player — including spectating `osu!(stable)` players from TumThai and the other way round.
+- **Multiplayer, spectating and chat** with every somtum.fun player — including spectating `osu!(stable)` players from TumThai (**Settings → Online → Show osu!(stable) players**) and the other way round.
 - **Replays**, on score pages and in the game, plus **Spotlight** and **Rev 11** results screens and an **osu!(stable) theme**.
 - **Relax and Autopilot**, with their own pp and rankings. See [Relax and Autopilot](/wiki/Relax_and_Autopilot).
 - **[osu!droid](/wiki/osu!droid)** (`DR`), ranked touch play on phones and tablets with its own leaderboards and rankings.
 - **[Custom rulesets](/wiki/Custom_rulesets)** such as sentakki, Tau and Rush!, with star ratings and pp via [Pla-ra](https://github.com/somtum-fun/plara).
 - **[Daily challenge](/wiki/Daily_challenge)** rooms.
+
+![Settings -> Online -> Show osu!(stable) players (experimental) in TumThai!Next](img/stable-spectate-setting.jpg "Turn on Show osu!(stable) players in Settings → Online to see and spectate stable players from TumThai")
 
 ## Getting started {id=getting-started}
 

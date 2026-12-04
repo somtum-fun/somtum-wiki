@@ -5,12 +5,14 @@ somtum.fun เป็นเซิร์ฟเวอร์ osu! ส่วนตั
 ## มีอะไรใช้งานได้บ้าง {id=what-works}
 
 - **เล่นแรงก์และได้ pp:** คะแนน lazer ได้ pp จากระบบคำนวณคะแนนของ osu! เอง เหมือนบน osu.ppy.sh (รวมถึงม็อด Classic `CL`) ดู [Performance points](/wiki/Performance_points)
-- **มัลติเพลเยอร์ ดูคนอื่นเล่น (spectate) และแชท** ร่วมกับผู้เล่นทุกคนบนเซิร์ฟเวอร์ รวมถึงดูคนเล่น `osu!(stable)` จากใน TumThai และดูกลับกันได้ด้วย
+- **มัลติเพลเยอร์ ดูคนอื่นเล่น (spectate) และแชท** ร่วมกับผู้เล่นทุกคนบนเซิร์ฟเวอร์ รวมถึงดูคนเล่น `osu!(stable)` จากใน TumThai (**Settings → Online → Show osu!(stable) players**) และดูกลับกันได้ด้วย
 - **รีเพลย์** ทั้งบนหน้าเว็บและในเกม พร้อมหน้าสรุปผลแบบ **Spotlight** และ **Rev 11** และ**ธีมหน้าตา osu!(stable)**
 - **Relax และ Autopilot** มี pp และตารางอันดับแยกของตัวเอง ดู [Relax และ Autopilot](/wiki/Relax_and_Autopilot)
 - **[osu!droid](/wiki/osu!droid)** (`DR`) โหมดจอสัมผัสแบบคิดอันดับสำหรับมือถือและแท็บเล็ต พร้อมลีดเดอร์บอร์ดและอันดับแยก
 - **[รูลเซ็ตเสริม](/wiki/Custom_rulesets)** เช่น sentakki, Tau และ Rush! พร้อมระดับดาวและ pp จาก [Pla-ra](https://github.com/somtum-fun/plara)
 - **[ภารกิจรายวัน (Daily challenge)](/wiki/Daily_challenge)**
+
+![Settings -> Online -> Show osu!(stable) players (experimental) ใน TumThai!Next](img/stable-spectate-setting.jpg "เปิด Show osu!(stable) players ใน Settings → Online เพื่อดูรายชื่อและกด spectate ผู้เล่นฝั่ง stable จากใน TumThai")
 
 ## เริ่มต้นใช้งาน {id=getting-started}
 

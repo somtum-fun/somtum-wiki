@@ -40,8 +40,15 @@ Running into a registration error (such as the 24-hour network limit, VPN block,
 
 ## Classic website & `[TEAM]` tags on leaderboards {id=classic-and-teams}
 
-- **Classic website (`old.somtum.fun`):** prefer the classic osu! web layout? Visit **[old.somtum.fun](https://old.somtum.fun)**, built for `osu!(stable)` and legacy players (our 2008–2015 clients open `old.somtum.fun` by default). Lazer-only features such as custom rulesets live on the main `osu.somtum.fun` website.
+- **Classic website (`old.somtum.fun`):** prefer the classic osu! web layout? Visit **[old.somtum.fun](https://old.somtum.fun)** (built on [Titanic!](https://osu.titanic.sh/)'s classic web frontend, adapted for somtum.fun's accounts, scores and beatmaps). It's made for `osu!(stable)` and legacy players, and our 2008–2015 clients open `old.somtum.fun` by default. Lazer-only features such as custom rulesets live on the main `osu.somtum.fun` website.
+
+![The classic old.somtum.fun homepage showing news, online users graph, #osu chat and most played beatmaps](img/old-web.jpg "old.somtum.fun — the classic osu! web layout")
+
 - **`[TEAM]` tags on in-game leaderboards:** if you want classic private-server style `[TEAM] username` tags to appear before names on `osu!(stable)` and legacy in-game leaderboards, turn on **show team tags before names on in-game leaderboards (osu!stable)** in your website [account settings](/home/account/edit).
+
+![Account settings checkbox: show team tags before names on in-game leaderboards (osu!stable)](img/team-tag-setting.png "The team tag toggle in your website account settings")
+
+![An osu!(stable) in-game leaderboard showing [DEV] blueskychan_ in 6th place](img/team-tag-leaderboard.jpg "Team tags on an osu!(stable) in-game leaderboard")
 
 ## Stream overlays and replay tools {id=tools}
 
