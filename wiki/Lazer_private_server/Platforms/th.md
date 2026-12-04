@@ -1,12 +1,46 @@
 # TumThai บนทุกแพลตฟอร์ม
 
-TumThai เล่นได้บน Windows, Linux, macOS และ Android ทุกแพลตฟอร์มเล่นบน somtum.fun ด้วยบัญชีเดียวกัน ลีดเดอร์บอร์ดเดียวกัน และได้ pp เหมือนกัน
+TumThai และ TumThai!Next เล่นได้บน Windows, Linux, macOS (ทั้ง Apple Silicon และ Intel) และ Android ทุกแพลตฟอร์มเล่นบน somtum.fun ด้วยบัญชีเดียวกัน ลีดเดอร์บอร์ดเดียวกัน และได้ pp เหมือนกัน
 
 ## แพลตฟอร์มของฉันรองรับเต็มที่ไหม? {id=fully-supported}
 
 รองรับเต็มที่ ไม่ว่าคุณจะเล่นบนแพลตฟอร์มไหน คะแนนของคุณจะถูกส่ง ติดอันดับ และได้ pp เหมือนผู้เล่นคนอื่น
 
 TumThai บางบิลด์มีส่วนประกอบเพิ่มเติมที่ทำงานคู่กับเกม ซึ่งไม่ได้มีในทุกบิลด์ ถ้าบิลด์ของคุณไม่มี **ก็ไม่มีอะไรเปลี่ยนสำหรับคุณ**: คุณยังล็อกอิน เล่นแรงก์ เข้ามัลติเพลเยอร์ และดูคนอื่นเล่นได้ตามปกติ คะแนนของคุณผ่านการตรวจสอบบนเซิร์ฟเวอร์ของเราแบบเดียวกับทุกคะแนน ในทุกแพลตฟอร์ม
+
+## บน Mac: ขึ้นว่า "TumThai is damaged and can't be opened" {id=macos}
+
+TumThai รันได้ทั้งบน Mac ชิป **Apple Silicon** (M1 ขึ้นไป) และ **Intel** เลือกบิลด์ที่ตรงกับเครื่องของคุณได้ใน[หน้าดาวน์โหลด](/home/download)
+
+TumThai ไม่ได้เซ็นด้วยใบรับรองนักพัฒนาของ Apple (เพราะมีค่าใช้จ่ายรายปี และเราอยากเก็บงบไว้ดูแลเซิร์ฟเวอร์มากกว่า) ตอนเปิดครั้งแรก macOS จึงจะเตือนว่า **"TumThai" is damaged and can't be opened** หรือ **can't be opened because Apple cannot check it for malicious software** ตัวแอปไม่ได้เสีย เพียงแต่ macOS ติดสถานะกักกัน (quarantine) ไว้กับทุกแอปที่ดาวน์โหลดผ่านเบราว์เซอร์โดยไม่ได้ผ่านการตรวจสอบจาก Apple
+
+วิธีเอาสถานะออก (ทำแค่ครั้งเดียว):
+
+1. แตกไฟล์ที่ดาวน์โหลดมา แล้วลาก **TumThai** (หรือ **TumThai!Next**) ไปใส่ในโฟลเดอร์ **Applications**
+2. เปิดแอป **Terminal** (Applications → Utilities)
+3. วางคำสั่งนี้แล้วกด Return:
+   ```sh
+   xattr -cr /Applications/TumThai.app
+   ```
+   สำหรับ TumThai!Next (ใส่เครื่องหมายคำพูดครอบ `!` ด้วย):
+   ```sh
+   xattr -cr "/Applications/TumThai!Next.app"
+   ```
+4. เปิด TumThai ตามปกติได้เลย
+
+คำสั่ง `xattr -cr` ลบเฉพาะสถานะการดาวน์โหลดของแอปตัวนั้นตัวเดียว ไม่ได้ปิดระบบความปลอดภัยอื่นของ macOS ถ้าคุณดาวน์โหลดไฟล์ `.app` ตัวใหม่จากหน้าเว็บมาลงซ้ำ ค่อยรันคำสั่งนี้อีกครั้ง
+
+<!-- TODO(owner-image): macOS Gatekeeper dialog + Terminal showing xattr -cr /Applications/TumThai.app -->
+
+## บน Android {id=android}
+
+ติดตั้งไฟล์ APK จาก[หน้าดาวน์โหลด](/home/download) ได้ทั้ง TumThai และ TumThai!Next ทั้งสองตัวรองรับ [osu!droid](/wiki/osu!droid) และ[รูลเซ็ตเสริม](/wiki/Custom_rulesets)
+
+คะแนนจะไม่ถูกส่งขณะที่เปิด **บริการการเข้าถึงพิเศษ (Accessibility service)** ทิ้งไว้ (เพราะแอปช่วยกดอัตโนมัติใช้ช่องทางนี้) ถ้ามีแอปเปิดอยู่ TumThai จะบอกชื่อแอปบนหน้าจอ ให้เข้าไปปิดใน **การตั้งค่า (Settings) → การช่วยเหลือการเข้าถึง (Accessibility)** ของเครื่อง แล้วการส่งคะแนนจะกลับมาทำงานทันที
+
+## บน Linux {id=linux}
+
+**Somtum Launcher** ติดตั้งและอัปเดต TumThai กับ TumThai!Next ให้คุณอัตโนมัติ โดยใช้ไฟล์ AppImage เมื่อเครื่องมี FUSE หรือแตกไฟล์ tarball ให้อัตโนมัติบนระบบที่ไม่มี FUSE (เช่น NixOS) และยังตั้งคำสั่งนำหน้าตอนเปิดเกม (เช่น `gamemoderun`) ในหน้า Settings ของ launcher ได้ด้วย
 
 ## ใช้ TumThai ตามที่ติดตั้งมา {id=as-it-came}
 
@@ -21,4 +55,6 @@ TumThai บางบิลด์มีส่วนประกอบเพิ่
 ## ดูเพิ่มเติม {id=see-also}
 
 - [เล่น osu!lazer บนเซิร์ฟเวอร์ส่วนตัว](/wiki/Lazer_private_server)
+- [TumThai และ TumThai!Next](/wiki/TumThai_and_TumThai!Next)
+- [osu!droid](/wiki/osu!droid)
 - [FAQ](/wiki/FAQ)

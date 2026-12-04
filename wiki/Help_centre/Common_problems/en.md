@@ -2,7 +2,9 @@
 
 Quick fixes for the problems players run into most. For a message the game shows you, see [Error messages](/wiki/FAQ#errors). Still stuck, or did the game crash? [Report it](/wiki/Help_centre/Reporting_a_bug), with the logs.
 
-## osu!(stable) and the Somtum Patcher {id=stable}
+## Somtum Client (`osu!(stable)`) {id=stable}
+
+> **Still using Somtum Patcher?** Somtum Patcher is retired — install **[Somtum Client](/wiki/Stable_client)** from the **Somtum Launcher** (or the standalone installer on the [download page](/home/download)) to get rid of injector freezes and missing patcher features.
 
 ### Relax, Autopilot or the pp counter don't work {id=patcher-features}
 
@@ -61,9 +63,9 @@ A first start under Wine can be slow. If you see "osu! did not finish starting w
 
 ## TumThai {id=tumthai}
 
-### My osu!lazer beatmaps, skins and replays aren't there {id=tumthai-import}
+### My osu!lazer beatmaps and skins aren't there {id=tumthai-import}
 
-TumThai keeps its own files, apart from osu!lazer's. See [bringing your osu!lazer beatmaps and replays](/wiki/FAQ#tumthai-import).
+TumThai keeps its own folder separate from osu!lazer's so neither client corrupts the other's database. Sync your beatmaps, skins and collections safely in **Settings → Maintenance → osu!lazer & forks** — see [Sharing beatmaps and skins with osu!lazer & forks](/wiki/Lazer_private_server#sync).
 
 ### A custom ruleset doesn't show up or won't start {id=custom-rulesets}
 
@@ -84,6 +86,10 @@ Usually your TumThai is out of date: an installed TumThai updates itself, or dow
 Old builds need **.NET Framework 3.5** (a few 2015 builds need .NET Framework 4). On Windows 10 and 11, turn it on in **Control Panel → Programs → Turn Windows features on or off → .NET Framework 3.5**. Keep `pkms.dll` next to `osu!.exe`, or your scores aren't submitted.
 
 ## Accounts {id=accounts}
+
+### Sign-up failed when creating an account {id=registration}
+
+See [Can't create an account?](/wiki/Help_centre#registration) for fixes to the 24-hour network limit, VPN/proxy blocks, rejected email addresses, and username/password rules.
 
 ### "This is a new device" when logging in {id=new-device}
 

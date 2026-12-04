@@ -10,32 +10,28 @@ somtum.fun is a fan-run private server for the rhythm game osu!. It has its own 
 
 All downloads are on the [download page](/home/download). The easiest way is the **Somtum Launcher**: it installs and updates everything below and starts the game for you.
 
-- **TumThai** is our version of osu!lazer, for Windows, Linux, macOS and Android. Install it (or unzip the portable version) and sign in. It updates itself.
-- **osu!(stable):** start your osu!(stable) with the **Somtum Patcher** (or from the Somtum Launcher).
-- **Old clients (2008 to 2015):** download one of our rebuilt legacy clients, unzip it anywhere and run `osu!.exe`. Keep `pkms.dll` (our anti-cheat) next to `osu!.exe`: without it your scores aren't submitted. They need Windows and .NET Framework 3.5 (a few 2015 builds need .NET Framework 4). Can't find the build you want? Ask for it in our [Discord server](https://discord.gg/U6Ztb3mRyz) or on the [forum](/community/forums/4).
+- **TumThai** (and **TumThai!Next**) is our version of osu!lazer, for Windows, Linux, macOS and Android. Install it (or let the Somtum Launcher install it) and sign in. It updates itself.
+- **Somtum Client (`osu!(stable)`):** install **Somtum Client** (`Stable` or `Cutting Edge`) from the **Somtum Launcher** or its standalone installer (Somtum Patcher is retired). See [Somtum Client](/wiki/Stable_client).
+- **Old clients (2008 to 2015):** install one from the **Legacy** tab of the Somtum Launcher, or download a zip, extract it anywhere and run `osu!.exe`. Keep `pkms.dll` (our anti-cheat) next to `osu!.exe`: without it your scores aren't submitted. They need Windows and .NET Framework 3.5 (a few 2015 builds need .NET Framework 4). Can't find the build you want? Ask for it in our [Discord server](https://discord.gg/U6Ztb3mRyz) or on the [forum](/community/forums/4).
 
-**Only these submit scores.** From October 2026, our anti-cheat checks every client that plays here, and only the Somtum Launcher, the Somtum Patcher, TumThai and our rebuilt legacy clients pass. You can still connect other ways, and log in, chat, play and join multiplayer, but **your scores won't be submitted**, because the anti-cheat can't verify those clients:
+**Only these submit scores.** From October 2026, our anti-cheat checks every client that plays here, and only Somtum Client, TumThai, TumThai!Next and our rebuilt legacy clients pass. You can still connect other ways, and log in, chat, play and join multiplayer, but **your scores won't be submitted**, because the anti-cheat can't verify those clients:
 
-1. **`-devserver`:** osu!(stable) started with `-devserver somtum.fun` (without the Somtum Patcher) still connects to somtum.fun, but its scores aren't submitted.
+1. **`-devserver`:** stock osu!(stable) started with `-devserver somtum.fun` still connects to somtum.fun, but its scores aren't submitted.
 2. **Your own modded clients:** a client you patched or built yourself (the way Titanic's clients connect to Titanic, for example) can connect to somtum.fun too, but its scores aren't submitted either. The same goes for other lazer clients pointed at somtum.fun (such as g0v0's, or osu!lazer with LazerAuthlibInjection). Their settings are in [Connecting with another lazer client](#other-lazer-clients).
 
 **Old clients (2008 to 2015) are different:** only our rebuilt legacy clients can log in. An unmodified old build (with the hook or not), or one you modded or rebuilt yourself, gets ["This old osu! build can't play on somtum.fun as it is"](#error-old-build) and can't connect.
 
 This keeps the rankings fair for everyone. If your setup can't run one of ours, tell us in [Discord](https://discord.gg/U6Ztb3mRyz).
 
-## TumThai: bringing your osu!lazer beatmaps and replays {id=tumthai-import}
+## TumThai: bringing your osu!lazer beatmaps and skins {id=tumthai-import}
 
-TumThai can use the beatmaps, skins and replays you already have in osu!lazer. In TumThai, open **Settings → Maintenance → Change folder location** and choose your osu!lazer folder:
+TumThai can sync your beatmaps, skins and collections from official `osu!lazer` as well as lazer forks like `osu!(tachyon)`, `Torii` and `g0v0`. Open **Settings → Maintenance → osu!lazer & forks** (or choose **Share with osu!lazer or forks** during First-Run Setup) and pick the client you want to sync from.
 
-- Windows: `%AppData%\osu`
-- Linux: `~/.local/share/osu`
-- macOS: `~/Library/Application Support/osu`
+**Don't point "Change folder location" at another lazer client's folder:** sharing one live folder between different lazer clients or forks upgrades `client.realm` one-way and breaks the other client. See [Sharing beatmaps and skins with osu!lazer & forks](/wiki/Lazer_private_server#sync).
 
-TumThai then reads that folder instead of its own, so close osu!lazer first. To move back, choose another folder the same way.
+## Can I play custom rulesets or osu!droid? {id=custom-rulesets}
 
-## Can I play custom rulesets? {id=custom-rulesets}
-
-Yes, in TumThai on Windows, Linux and macOS, and in TumThai!Next on Android: sentakki, Tau, Rush!, osu!fps and more, each with its own leaderboards and rankings by score. Install them from **Settings → General → Custom rulesets**. See [Custom rulesets](/wiki/Custom_rulesets) for the full list and how scores count.
+Yes! In both TumThai and TumThai!Next (on Windows, Linux, macOS and Android) you can play custom rulesets like sentakki, Tau, Rush!, Hishigata and osu!fps — each with star ratings and pp powered by [Pla-ra](/wiki/Custom_rulesets#scores). Install them from **Settings → General → Custom rulesets**. Phone and tablet players also get ranked **[osu!droid](/wiki/osu!droid)** (`DR`) with its own leaderboards and rankings.
 
 ## Connecting with another lazer client {id=other-lazer-clients}
 
@@ -65,7 +61,7 @@ Make it in the game: open TumThai or osu!(stable) on somtum.fun and register the
 
 New here and not set up yet? You can also make your account from osu!(stable) started with `-devserver somtum.fun`, or from another lazer client pointed at somtum.fun. Keep in mind that **you can't submit any scores** until you play on our official builds: TumThai, or osu!(stable) through the Somtum Launcher (or the Somtum Patcher), or one of our legacy clients. See [How do I connect?](#how-do-i-connect)
 
-You can have **one account**. Sign-ups through a VPN, proxy, Tor or a hosting network are blocked, and each network can make one account a day. If that stops you from signing up honestly, email [accounts@somtum.fun](mailto:accounts@somtum.fun).
+You can have **one account**. Sign-ups through a VPN, proxy, Tor or a hosting network are blocked, and each network can make one account every 24 hours. See [Can't create an account?](/wiki/Help_centre#registration) for every sign-up error and how to fix it, or email [accounts@somtum.fun](mailto:accounts@somtum.fun).
 
 ## Is it free? {id=is-it-free}
 

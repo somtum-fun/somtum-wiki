@@ -16,6 +16,8 @@ Normal play uses **osu!'s official calculator**, the same one osu.ppy.sh uses. R
 | osu!taiko | Relax | akatsuki-pp-rs | Akatsuki's version of the normal osu!taiko calculator |
 | osu!catch | Relax | akatsuki-pp-rs | Akatsuki's version of the normal osu!catch calculator |
 | osu! | Autopilot | akatsuki-pp-rs, with Autopilot changes | The cursor moves by itself, so aim gives no pp: it's about tapping (speed) and accuracy |
+| [osu!droid](/wiki/osu!droid) | Droid (`DR`) | osu!'s score processor tuned for osu!droid | Touch circle scale and hit windows, with its own leaderboards and rankings |
+| [Custom rulesets](/wiki/Custom_rulesets) | Normal / Relax / Autopilot | [Pla-ra](https://github.com/somtum-fun/plara) | Rule-based star rating + unified pp formula (`sentakki`, `Tau`, `Rush!`, `Hishigata`, …) |
 
 osu!mania has no Relax, and only osu! has Autopilot.
 

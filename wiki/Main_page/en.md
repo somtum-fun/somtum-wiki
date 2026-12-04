@@ -15,16 +15,16 @@ Welcome to the somtum.fun wiki: how to play on somtum.fun, our rules, and where 
 
 New here? These pages get you playing. If anything goes wrong, the [Help centre](/wiki/Help_centre) knows where to go next.
 
-[Why somtum.fun?](/wiki/Why_somtum.fun) • [Download](/home/download) • [FAQ](/wiki/FAQ) • [Rules](/legal/en/Rules) • [Help centre](/wiki/Help_centre) • [Common problems](/wiki/Help_centre/Common_problems)
+[Why somtum.fun?](/wiki/Why_somtum.fun) • [Download](/home/download) • [Sign-up help](/wiki/Help_centre#registration) • [FAQ](/wiki/FAQ) • [Rules](/legal/en/Rules) • [Help centre](/wiki/Help_centre) • [Common problems](/wiki/Help_centre/Common_problems)
 
 </div>
 <div class="wiki-main-page-panel">
 
 # Playing on somtum.fun
 
-Play with TumThai (our osu!lazer client), with osu!(stable) through the Somtum Patcher, or with an osu! client from 2008 to 2015. One account works in all of them and on this website.
+Play with TumThai or TumThai!Next (our osu!lazer clients), with Somtum Client (our standalone osu!(stable) build), or with an osu! client from 2008 to 2015. One account works across all of them, on this website, and on our classic site at [old.somtum.fun](https://old.somtum.fun).
 
-[How to connect](/wiki/FAQ#how-do-i-connect) • [Lazer](/wiki/Lazer_private_server) • [Stable](/wiki/Stable_private_server) • [Old clients](/wiki/Old_clients) • [Relax and Autopilot](/wiki/Relax_and_Autopilot) • [Custom rulesets](/wiki/Custom_rulesets) • [Tablet filters](/wiki/Rules/Tablet_filters) • [Performance points](/wiki/Performance_points) • [Daily challenge](/wiki/Daily_challenge) • [Map of the day](/wiki/Map_of_the_day) • [osu!dan](/wiki/osu!dan) • [Tools](/wiki/Tools) • [Error messages](/wiki/FAQ#errors) • [Restrictions & appeals](/legal/en/Restrictions)
+[How to connect](/wiki/FAQ#how-do-i-connect) • [Lazer](/wiki/Lazer_private_server) • [TumThai vs Next](/wiki/TumThai_and_TumThai!Next) • [Platforms & Mac](/wiki/Lazer_private_server/Platforms) • [Somtum Client (Stable)](/wiki/Stable_client) • [Stable guide](/wiki/Stable_private_server) • [Old clients](/wiki/Old_clients) • [osu!droid](/wiki/osu!droid) • [Relax and Autopilot](/wiki/Relax_and_Autopilot) • [Custom rulesets](/wiki/Custom_rulesets) • [Tablet filters](/wiki/Rules/Tablet_filters) • [Performance points](/wiki/Performance_points) • [Daily challenge](/wiki/Daily_challenge) • [Map of the day](/wiki/Map_of_the_day) • [osu!dan](/wiki/osu!dan) • [Tools](/wiki/Tools) • [Error messages](/wiki/FAQ#errors) • [Restrictions & appeals](/legal/en/Restrictions)
 
 </div>
 <div class="wiki-main-page-panel">
@@ -49,9 +49,9 @@ The people who run somtum.fun, and how to reach them.
 
 # For developers
 
-Chat bots, the API and the IRC server.
+Open-source projects, chat bots, the API and the IRC server.
 
-[Bot accounts](/wiki/Bot_account) • [API (v2 and bancho.py)](/wiki/API) • [API v2 reference](/docs/)
+[Open source](/wiki/Open_source) • [Tools](/wiki/Tools) • [Bot accounts](/wiki/Bot_account) • [API (v2 and bancho.py)](/wiki/API) • [API v2 reference](/docs/)
 
 </div>
 <div class="wiki-main-page-panel">

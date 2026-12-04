@@ -1,34 +1,51 @@
 # เล่น osu!lazer บนเซิร์ฟเวอร์ส่วนตัว
 
-somtum.fun เป็นเซิร์ฟเวอร์ osu! ส่วนตัวที่เล่นฟรีและรองรับ lazer เต็มรูปแบบ เปิดรับผู้เล่นจากทั่วโลก คุณเล่น lazer ที่นี่ด้วย **TumThai** ซึ่งเป็น osu!lazer เวอร์ชันของเรา และคะแนนจาก lazer อยู่บนลีดเดอร์บอร์ดเดียวกับ osu!(stable) และไคลเอนต์รุ่นเก่าปี 2008-2015
+somtum.fun เป็นเซิร์ฟเวอร์ osu! ส่วนตัวที่เล่นฟรีและรองรับ lazer เต็มรูปแบบ เปิดรับผู้เล่นจากทั่วโลก คุณเล่น lazer ที่นี่ด้วย **TumThai** หรือ **TumThai!Next** ซึ่งเป็น osu!lazer เวอร์ชันของเรา และคะแนนจาก lazer จะอยู่บนลีดเดอร์บอร์ดเดียวกับ [Somtum Client](/wiki/Stable_client) (`osu!(stable)`) และ[ไคลเอนต์รุ่นเก่าปี 2008–2015](/wiki/Old_clients)
 
-## มีอะไรบ้าง {id=what-works}
+## มีอะไรใช้งานได้บ้าง {id=what-works}
 
-- **เล่นแรงก์และได้ pp:** คะแนน lazer ได้ pp จากระบบคำนวณคะแนนของ osu! เอง เหมือนบน osu.ppy.sh ดู [Performance points](/wiki/Performance_points)
-- **มัลติเพลเยอร์ ดูคนอื่นเล่น (spectate) และแชท** กับผู้เล่น somtum.fun ทุกคน ไม่ว่าจะใช้ไคลเอนต์ไหน
-- **รีเพลย์** ทั้งในหน้าคะแนนและในเกม
-- **Relax และ Autopilot** มี pp และอันดับแยกของตัวเอง ดู [Relax และ Autopilot](/wiki/Relax_and_Autopilot)
-- **รูลเซ็ตเสริม** เช่น Sentakki, Tau และ Rush! มีลีดเดอร์บอร์ดแยก ดู[รูลเซ็ตเสริม](/wiki/Custom_rulesets)
-- **ภารกิจรายวัน (Daily challenge)** ดู[ภารกิจรายวัน](/wiki/Daily_challenge)
+- **เล่นแรงก์และได้ pp:** คะแนน lazer ได้ pp จากระบบคำนวณคะแนนของ osu! เอง เหมือนบน osu.ppy.sh (รวมถึงม็อด Classic `CL`) ดู [Performance points](/wiki/Performance_points)
+- **มัลติเพลเยอร์ ดูคนอื่นเล่น (spectate) และแชท** ร่วมกับผู้เล่นทุกคนบนเซิร์ฟเวอร์ รวมถึงดูคนเล่น `osu!(stable)` จากใน TumThai และดูกลับกันได้ด้วย
+- **รีเพลย์** ทั้งบนหน้าเว็บและในเกม พร้อมหน้าสรุปผลแบบ **Spotlight** และ **Rev 11** และ**ธีมหน้าตา osu!(stable)**
+- **Relax และ Autopilot** มี pp และตารางอันดับแยกของตัวเอง ดู [Relax และ Autopilot](/wiki/Relax_and_Autopilot)
+- **[osu!droid](/wiki/osu!droid)** (`DR`) โหมดจอสัมผัสแบบคิดอันดับสำหรับมือถือและแท็บเล็ต พร้อมลีดเดอร์บอร์ดและอันดับแยก
+- **[รูลเซ็ตเสริม](/wiki/Custom_rulesets)** เช่น sentakki, Tau และ Rush! พร้อมระดับดาวและ pp จาก [Pla-ra](https://github.com/somtum-fun/plara)
+- **[ภารกิจรายวัน (Daily challenge)](/wiki/Daily_challenge)**
 
-## เริ่มต้น {id=getting-started}
+## เริ่มต้นใช้งาน {id=getting-started}
 
-1. ดาวน์โหลด TumThai จาก[หน้าดาวน์โหลด](/home/download): มีทั้ง Windows, Linux, macOS และ Android บน Windows **Somtum Launcher** จะติดตั้งและเปิดให้คุณ บน Android แนะนำ TumThai!Next
-2. เปิด TumThai แล้วสมัครบัญชีในเกม หรือล็อกอินถ้าเคยเล่นที่นี่แล้ว
-3. เล่นได้เลย TumThai อัปเดตตัวเองเมื่อมีเวอร์ชันใหม่
+1. ดาวน์โหลด **TumThai** หรือ **TumThai!Next** จาก[หน้าดาวน์โหลด](/home/download) (มีทั้ง Windows, Linux, macOS และ Android) บน Windows และ Linux ใช้ **Somtum Launcher** ติดตั้งและอัปเดตให้ได้เลย ส่วนบน macOS ดู[วิธีปลดล็อกคำเตือนตอนเปิดครั้งแรก](/wiki/Lazer_private_server/Platforms#macos)
+2. เปิด TumThai แล้วสมัครบัญชีในตัวเกม (ไม่ใช่บนหน้าเว็บ) หรือล็อกอินถ้ามีบัญชีอยู่แล้ว ถ้าสมัครไม่ผ่าน ดูวิธีแก้ที่[สมัครบัญชีไม่ได้?](/wiki/Help_centre#registration)
+3. เริ่มเล่นได้เลย TumThai จะอัปเดตตัวเองเมื่อมีเวอร์ชันใหม่
 
-เล่น osu!lazer อยู่แล้ว? TumThai ใช้บีทแมพ สกิน และรีเพลย์จาก lazer ของคุณได้ ดู[การนำบีทแมพและรีเพลย์จาก osu!lazer มาใช้](/wiki/FAQ#tumthai-import) ถ้ามาจาก osu!(stable) ดู [Upgrading to lazer](/wiki/Help_centre/Upgrading_to_lazer)
+ย้ายมาจาก `osu!(stable)`? ดู [Upgrading to lazer](/wiki/Help_centre/Upgrading_to_lazer) แต่ถ้าเล่น `osu!lazer` หรือ fork อื่นอยู่แล้ว อ่านหัวข้อถัดไปก่อนเปลี่ยนโฟลเดอร์เก็บข้อมูล!
 
-## ทำไมต้อง TumThai ไม่ใช่ osu!lazer ตัวจริง? {id=why-tumthai}
+## แชร์บีทแมพและสกินกับ `osu!lazer` และ fork อื่น {id=sync}
 
-osu!lazer เชื่อมต่อได้แค่ osu.ppy.sh เท่านั้น TumThai คือเกมเดียวกันที่ตั้งค่าให้เชื่อมต่อกับ somtum.fun และระบบกันโกงของเราเชื่อถือมัน คะแนนจึงถูกส่งได้ คุณใช้ไคลเอนต์ lazer ตัวอื่นเชื่อมต่อได้ (ดู[การเชื่อมต่อด้วยไคลเอนต์ lazer ตัวอื่น](/wiki/FAQ#other-lazer-clients)) แต่คะแนนจะไม่ถูกส่ง
+ถ้าในเครื่องของคุณมี **`osu!lazer`** ตัวหลัก หรือ fork สาย lazer อย่าง **`osu!(tachyon)`**, **`Torii`** หรือ **`g0v0`** (รวมถึงแบบ Flatpak/Snap บน Linux หรือโฟลเดอร์ที่คุณตั้งไว้เอง) TumThai สามารถซิงก์บีทแมพ สกิน และคอลเลกชันมาใช้ได้โดยตรง
 
-TumThai มีสองเวอร์ชัน: **TumThai** และ **TumThai!Next** เวอร์ชันที่เร็วกว่าและยังอยู่ในช่วงทดลอง เล่นลื่นกว่าบนคอมสเปกต่ำและมือถือ และได้ตัวเลือกประสิทธิภาพใหม่ก่อนใคร สลับได้ที่ **Settings → General → Updates**
+เข้าไปที่ **Settings → Maintenance → osu!lazer & forks** (หรือเลือก **Share with osu!lazer or forks** ตอนตั้งค่าครั้งแรก) ถ้ามีไคลเอนต์ lazer หลายตัวในเครื่อง สามารถกดเลือกจากเมนูตัวเลือกได้เลยว่าจะซิงก์จากตัวไหน แม้ fork นั้นจะใช้ฐานข้อมูล Realm เวอร์ชันใหม่กว่าหรือดัดแปลงโครงสร้างไว้ก็ตาม
+
+<!-- TODO(owner-image): Screenshot of Settings -> Maintenance -> osu!lazer & forks showing detected clients dropdown -->
+
+### ทำไมต้องใช้การซิงก์ — ห้ามใช้ "Change folder location" ชี้โฟลเดอร์เดียวกัน {id=sync-vs-folder}
+
+- **การซิงก์ (`osu!lazer & forks` — วิธีที่ถูกต้อง):** TumThai จะทำหน้าที่เพียง*อ่าน*ฐานข้อมูลและไฟล์จากโฟลเดอร์ `files/` ของไคลเอนต์ต้นทาง โดยไม่แก้ไขไฟล์ `client.realm` ของอีกฝั่งเลย ไคลเอนต์ทั้งสองตัวจึงปลอดภัย แยกจากกันชัดเจน และอัปเดตตามรอบของตัวเองได้ตามปกติ
+- **การกด "Change folder location" ชี้ไปที่โฟลเดอร์ของ `osu!lazer` หรือ fork อื่น (ห้ามทำเด็ดขาด):** การใช้โฟลเดอร์ข้อมูลสดร่วมกันระหว่างไคลเอนต์ lazer คนละตัว**ทำให้ฐานข้อมูลพังหรือเปิดเข้าไม่ได้** เพราะแต่ละไคลเอนต์จะแปลงโครงสร้าง `client.realm` ไปเป็นเวอร์ชันของตัวเองแบบย้อนกลับไม่ได้ (เช่น พอสลับเปิดระหว่าง Tachyon, Torii กับ lazer ตัวหลัก ไคลเอนต์อีกตัวจะอ่านไฟล์ `client.realm` ไม่ได้หรือแมพหาย) ด้วยเหตุนี้ TumThai จึงไม่อนุญาตให้ตั้งโฟลเดอร์ของ `osu!lazer` หรือ fork อื่นเป็นโฟลเดอร์หลักของตัวเอง ให้แยกโฟลเดอร์ของ TumThai ไว้ตามเดิมแล้วใช้เมนูซิงก์ **osu!lazer & forks** แทน!
+
+## ทำไมต้องใช้ TumThai แทน osu!lazer ตัวหลัก? {id=why-tumthai}
+
+`osu!lazer` ทางการเชื่อมต่อได้เฉพาะ `osu.ppy.sh` เท่านั้น ส่วน TumThai ตั้งค่ามาสำหรับ somtum.fun และผ่านการยืนยันจากระบบกันโกงของเราเพื่อให้ส่งคะแนนได้ คุณยังชี้ไคลเอนต์ lazer ตัวอื่นมาเพื่อแชทหรือเล่นมัลติเพลเยอร์ได้ (ดู[การเชื่อมต่อด้วยไคลเอนต์ lazer ตัวอื่น](/wiki/FAQ#other-lazer-clients)) แต่คะแนนจะไม่ถูกส่ง
+
+TumThai มีสองสายอัปเดต: **TumThai** (สายหลักที่นิ่ง อัปเดตตาม lazer ทางการบน `.NET 10`) และ **TumThai!Next** (ตามโค้ดล่าสุดของ lazer บน `.NET 11` พร้อมพรีเซ็ตประสิทธิภาพ ทดสอบเครื่อง 5 วินาที ปรับสเกลภาพ และจัดการความร้อนบนมือถือ) ดูตารางเปรียบเทียบได้ที่หน้า [TumThai และ TumThai!Next](/wiki/TumThai_and_TumThai!Next)
 
 ## เพิ่มเติม {id=more}
 
-- [TumThai บนทุกแพลตฟอร์ม](/wiki/Lazer_private_server/Platforms)
-- [ทำไมต้อง somtum.fun?](/wiki/Why_somtum.fun)
+- [TumThai และ TumThai!Next](/wiki/TumThai_and_TumThai!Next)
+- [TumThai บนทุกแพลตฟอร์ม (macOS, Android, Linux)](/wiki/Lazer_private_server/Platforms)
+- [osu!droid](/wiki/osu!droid)
+- [รูลเซ็ตเสริม](/wiki/Custom_rulesets)
+- [เครื่องมือเสริม (tosu สำหรับทำสตรีม)](/wiki/Tools)
 - [FAQ](/wiki/FAQ)
 - [Discord ของเรา](https://discord.gg/U6Ztb3mRyz)
 

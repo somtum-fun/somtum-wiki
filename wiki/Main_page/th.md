@@ -15,16 +15,16 @@ layout: main_page
 
 มาใหม่ใช่ไหม? หน้าเหล่านี้จะช่วยให้คุณเริ่มเล่นได้ ถ้ามีปัญหา ไปที่[ศูนย์ช่วยเหลือ](/wiki/Help_centre)
 
-[ทำไมต้อง somtum.fun?](/wiki/Why_somtum.fun) • [ดาวน์โหลด](/home/download) • [คำถามที่พบบ่อย (FAQ)](/wiki/FAQ) • [กฎ](/legal/th/Rules) • [ศูนย์ช่วยเหลือ](/wiki/Help_centre) • [ปัญหาที่พบบ่อย](/wiki/Help_centre/Common_problems)
+[ทำไมต้อง somtum.fun?](/wiki/Why_somtum.fun) • [ดาวน์โหลด](/home/download) • [วิธีแก้สมัครบัญชีไม่ได้](/wiki/Help_centre#registration) • [คำถามที่พบบ่อย (FAQ)](/wiki/FAQ) • [กฎ](/legal/th/Rules) • [ศูนย์ช่วยเหลือ](/wiki/Help_centre) • [ปัญหาที่พบบ่อย](/wiki/Help_centre/Common_problems)
 
 </div>
 <div class="wiki-main-page-panel">
 
 # เล่นบน somtum.fun
 
-เล่นด้วย TumThai (ไคลเอนต์ osu!lazer ของเรา), osu!(stable) ผ่าน Somtum Patcher หรือ osu! รุ่นปี 2008 ถึง 2015 ก็ได้ บัญชีเดียวใช้ได้ทุกไคลเอนต์และบนเว็บไซต์นี้
+เล่นด้วย TumThai หรือ TumThai!Next (ไคลเอนต์ osu!lazer ของเรา), Somtum Client (osu!(stable) บิลด์แยกของเรา) หรือ osu! รุ่นปี 2008 ถึง 2015 ก็ได้ บัญชีเดียวใช้ได้ทุกไคลเอนต์ ทั้งบนเว็บไซต์นี้และบนหน้าเว็บคลาสสิกที่ [old.somtum.fun](https://old.somtum.fun)
 
-[วิธีเชื่อมต่อ](/wiki/FAQ#how-do-i-connect) • [Lazer](/wiki/Lazer_private_server) • [Stable](/wiki/Stable_private_server) • [ไคลเอนต์รุ่นเก่า](/wiki/Old_clients) • [Relax และ Autopilot](/wiki/Relax_and_Autopilot) • [รูลเซ็ตเสริม](/wiki/Custom_rulesets) • [ฟิลเตอร์แท็บเล็ต](/wiki/Rules/Tablet_filters) • [Performance points](/wiki/Performance_points) • [ภารกิจรายวัน](/wiki/Daily_challenge) • [แมพประจำวัน](/wiki/Map_of_the_day) • [osu!dan](/wiki/osu!dan) • [ข้อความแจ้งข้อผิดพลาด](/wiki/FAQ#errors) • [การลงโทษและการอุทธรณ์](/legal/th/Restrictions)
+[วิธีเชื่อมต่อ](/wiki/FAQ#how-do-i-connect) • [Lazer](/wiki/Lazer_private_server) • [TumThai กับ Next](/wiki/TumThai_and_TumThai!Next) • [แพลตฟอร์มและ Mac](/wiki/Lazer_private_server/Platforms) • [Somtum Client (Stable)](/wiki/Stable_client) • [คู่มือ Stable](/wiki/Stable_private_server) • [ไคลเอนต์รุ่นเก่า](/wiki/Old_clients) • [osu!droid](/wiki/osu!droid) • [Relax และ Autopilot](/wiki/Relax_and_Autopilot) • [รูลเซ็ตเสริม](/wiki/Custom_rulesets) • [ฟิลเตอร์แท็บเล็ต](/wiki/Rules/Tablet_filters) • [Performance points](/wiki/Performance_points) • [ภารกิจรายวัน](/wiki/Daily_challenge) • [แมพประจำวัน](/wiki/Map_of_the_day) • [osu!dan](/wiki/osu!dan) • [เครื่องมือเสริม](/wiki/Tools) • [ข้อความแจ้งข้อผิดพลาด](/wiki/FAQ#errors) • [การลงโทษและการอุทธรณ์](/legal/th/Restrictions)
 
 </div>
 <div class="wiki-main-page-panel">
@@ -49,9 +49,9 @@ layout: main_page
 
 # สำหรับนักพัฒนา
 
-แชทบอต API และเซิร์ฟเวอร์ IRC
+โปรเจกต์โอเพนซอร์ส แชทบอต API และเซิร์ฟเวอร์ IRC
 
-[บัญชีบอต](/wiki/Bot_account) • [API (v2 และ bancho.py)](/wiki/API) • [เอกสาร API v2](/docs/)
+[โอเพนซอร์ส](/wiki/Open_source) • [เครื่องมือเสริม](/wiki/Tools) • [บัญชีบอต](/wiki/Bot_account) • [API (v2 และ bancho.py)](/wiki/API) • [เอกสาร API v2](/docs/)
 
 </div>
 <div class="wiki-main-page-panel">

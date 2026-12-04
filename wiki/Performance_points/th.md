@@ -16,6 +16,8 @@
 | osu!taiko | Relax | akatsuki-pp-rs | ตัวคำนวณ osu!taiko ปกติเวอร์ชันของ Akatsuki |
 | osu!catch | Relax | akatsuki-pp-rs | ตัวคำนวณ osu!catch ปกติเวอร์ชันของ Akatsuki |
 | osu! | Autopilot | akatsuki-pp-rs ปรับสำหรับ Autopilot | เคอร์เซอร์ขยับเอง การเล็งจึงไม่ให้ pp: วัดที่การกด (speed) และความแม่นยำ |
+| [osu!droid](/wiki/osu!droid) | Droid (`DR`) | ตัวคำนวณคะแนนที่ปรับให้ตรงกับ osu!droid | ขนาดวงกลมและช่วงเวลาตัดสินสำหรับจอสัมผัส มีลีดเดอร์บอร์ดและอันดับแยก |
+| [รูลเซ็ตเสริม](/wiki/Custom_rulesets) | ปกติ / Relax / Autopilot | [Pla-ra](https://github.com/somtum-fun/plara) | คำนวณระดับดาวและ pp สำหรับรูลเซ็ตเสริม (`sentakki`, `Tau`, `Rush!`, `Hishigata` ฯลฯ) |
 
 osu!mania ไม่มี Relax และมีแค่ osu! ที่มี Autopilot
 

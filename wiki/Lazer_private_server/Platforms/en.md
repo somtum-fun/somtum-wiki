@@ -1,6 +1,6 @@
 # TumThai on every platform
 
-TumThai runs on Windows, Linux, macOS and Android, and every one of them plays on somtum.fun with the same account, the same leaderboards and the same pp.
+TumThai and TumThai!Next run on Windows, Linux, macOS (Apple Silicon and Intel) and Android, and every one of them plays on somtum.fun with the same account, the same leaderboards and the same pp.
 
 ## Is my platform fully supported? {id=fully-supported}
 
@@ -8,17 +8,53 @@ Yes. Whichever platform you play on, your scores are submitted, ranked and get p
 
 Some TumThai builds come with extra components that run alongside the game. Not every build has them. If yours doesn't, **nothing changes for you**: you can sign in, play ranked, join multiplayer and spectate as usual. Your scores go through the same checks on our server that every score gets, on every platform.
 
+## On a Mac: "TumThai is damaged and can't be opened" {id=macos}
+
+TumThai runs on both **Apple Silicon** (M1 and newer) and **Intel** Macs. Pick the build for your Mac on the [download page](/home/download).
+
+TumThai isn't signed with an Apple developer certificate (that costs money every year, and we'd rather spend it on the server). Because of that, the first time you open it, macOS says **"TumThai" is damaged and can't be opened** or **can't be opened because Apple cannot check it for malicious software**. It isn't damaged: macOS puts a quarantine flag on every app downloaded from a browser that Apple hasn't notarized.
+
+To clear that flag once:
+
+1. Unzip the download and drag **TumThai** (or **TumThai!Next**) into **Applications**.
+2. Open **Terminal** (Applications → Utilities).
+3. Paste this command and press Return:
+   ```sh
+   xattr -cr /Applications/TumThai.app
+   ```
+   For TumThai!Next (keep the quotes around `!`):
+   ```sh
+   xattr -cr "/Applications/TumThai!Next.app"
+   ```
+4. Open TumThai as usual.
+
+`xattr -cr` only clears the download flag on that single app; it doesn't turn off macOS security for anything else. Run it again if you download a new `.app` zip from the website.
+
+<!-- TODO(owner-image): macOS Gatekeeper dialog + Terminal showing xattr -cr /Applications/TumThai.app -->
+
+## On Android {id=android}
+
+Install the APK from the [download page](/home/download) for either TumThai or TumThai!Next. Both support [osu!droid](/wiki/osu!droid) and [custom rulesets](/wiki/Custom_rulesets).
+
+Scores aren't submitted while an **accessibility service** is turned on (auto-tappers use them). If one is active, TumThai shows its name on screen — turn that service off in Android's **Settings → Accessibility**, and score submission turns back on right away.
+
+## On Linux {id=linux}
+
+The **Somtum Launcher** installs and updates TumThai and TumThai!Next for you — using the AppImage when FUSE is available, or unpacking the tarball automatically on systems without FUSE (such as NixOS). You can also set a launch prefix (like `gamemoderun`) in the launcher's Settings.
+
 ## Keep TumThai as it came {id=as-it-came}
 
 Install TumThai from the [download page](/home/download) or the Somtum Launcher, and let it update itself. Scores are only submitted from TumThai's own files: if game files were changed or replaced, the game tells you under "Score will not be submitted". Reinstalling TumThai fixes it.
 
 ## Can't connect? {id=cant-connect}
 
-If TumThai says it couldn't verify its secure connection to somtum.fun, something on your computer is reading its traffic: usually an antivirus "HTTPS scanning" or "web shield" feature, a VPN or proxy app, or a debugging tool. Turn that feature off for TumThai (or add TumThai as an exception) and try again.
+If TumThai says it couldn't verify its secure connection to somtum.fun, something on your computer is intercepting its traffic: usually an antivirus "HTTPS scanning" or "web shield" feature, a VPN or proxy app, or a debugging tool. Turn that feature off for TumThai (or add TumThai as an exception) and try again.
 
 Still stuck? Ask in [our Discord](https://discord.gg/U6Ztb3mRyz).
 
 ## See also {id=see-also}
 
 - [Playing osu!lazer on a private server](/wiki/Lazer_private_server)
+- [TumThai and TumThai!Next](/wiki/TumThai_and_TumThai!Next)
+- [osu!droid](/wiki/osu!droid)
 - [FAQ](/wiki/FAQ)

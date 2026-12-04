@@ -10,32 +10,28 @@ somtum.fun เป็นเซิร์ฟเวอร์ส่วนตัวข
 
 ไฟล์ทั้งหมดอยู่ใน[หน้าดาวน์โหลด](/home/download) วิธีที่ง่ายที่สุดคือ **Somtum Launcher** ซึ่งติดตั้งและอัปเดตทุกอย่างด้านล่าง และเปิดเกมให้คุณ
 
-- **TumThai** คือ osu!lazer เวอร์ชันของเรา สำหรับ Windows, Linux, macOS และ Android ติดตั้ง (หรือแตกไฟล์เวอร์ชันพกพา) แล้วล็อกอิน มันอัปเดตตัวเอง บน Android และคอมสเปกต่ำแนะนำ **TumThai!Next**
-- **osu!(stable):** เปิด osu!(stable) ของคุณด้วย **Somtum Patcher** (หรือจาก Somtum Launcher)
-- **ไคลเอนต์รุ่นเก่า (2008 ถึง 2015):** ดาวน์โหลดไคลเอนต์รุ่นเก่าที่เราสร้างใหม่ แตกไฟล์ไว้ที่ไหนก็ได้ แล้วเปิด `osu!.exe` เก็บ `pkms.dll` (ระบบกันโกงของเรา) ไว้ข้าง `osu!.exe` ไม่เช่นนั้นคะแนนจะไม่ถูกส่ง ต้องใช้ Windows และ .NET Framework 3.5 (บางรุ่นปี 2015 ใช้ .NET Framework 4) หารุ่นที่ต้องการไม่เจอ? ขอได้ใน [Discord](https://discord.gg/U6Ztb3mRyz) หรือใน[ฟอรัม](/community/forums/4)
+- **TumThai** (และ **TumThai!Next**) คือ osu!lazer เวอร์ชันของเรา สำหรับ Windows, Linux, macOS และ Android ติดตั้ง (หรือให้ Somtum Launcher ติดตั้งให้) แล้วล็อกอิน มันอัปเดตตัวเอง
+- **Somtum Client (`osu!(stable)`):** ติดตั้ง **Somtum Client** (`Stable` หรือ `Cutting Edge`) ผ่าน **Somtum Launcher** หรือไฟล์ติดตั้งแยก (เลิกใช้ Somtum Patcher แล้ว) ดู [Somtum Client](/wiki/Stable_client)
+- **ไคลเอนต์รุ่นเก่า (2008 ถึง 2015):** ติดตั้งจากแท็บ **Legacy** ใน Somtum Launcher หรือดาวน์โหลดไฟล์ zip แตกไฟล์ไว้ที่ไหนก็ได้ แล้วเปิด `osu!.exe` เก็บ `pkms.dll` (ระบบกันโกงของเรา) ไว้ข้าง `osu!.exe` ไม่เช่นนั้นคะแนนจะไม่ถูกส่ง ต้องใช้ Windows และ .NET Framework 3.5 (บางรุ่นปี 2015 ใช้ .NET Framework 4) หารุ่นที่ต้องการไม่เจอ? ขอได้ใน [Discord](https://discord.gg/U6Ztb3mRyz) หรือใน[ฟอรัม](/community/forums/4)
 
-**ส่งคะแนนได้เฉพาะวิธีเหล่านี้** ตั้งแต่ตุลาคม 2026 ระบบกันโกงของเราตรวจทุกไคลเอนต์ที่เล่นที่นี่ และมีแค่ Somtum Launcher, Somtum Patcher, TumThai และไคลเอนต์รุ่นเก่าที่เราสร้างใหม่เท่านั้นที่ผ่าน คุณยังเชื่อมต่อด้วยวิธีอื่นได้ ล็อกอิน แชท เล่น และเข้ามัลติเพลเยอร์ได้ แต่**คะแนนจะไม่ถูกส่ง** เพราะระบบกันโกงตรวจสอบไคลเอนต์เหล่านั้นไม่ได้:
+**ส่งคะแนนได้เฉพาะวิธีเหล่านี้** ตั้งแต่ตุลาคม 2026 ระบบกันโกงของเราตรวจทุกไคลเอนต์ที่เล่นที่นี่ และมีแค่ Somtum Client, TumThai, TumThai!Next และไคลเอนต์รุ่นเก่าที่เราสร้างใหม่เท่านั้นที่ผ่าน คุณยังเชื่อมต่อด้วยวิธีอื่นได้ ล็อกอิน แชท เล่น และเข้ามัลติเพลเยอร์ได้ แต่**คะแนนจะไม่ถูกส่ง** เพราะระบบกันโกงตรวจสอบไคลเอนต์เหล่านั้นไม่ได้:
 
-1. **`-devserver`:** osu!(stable) ที่เปิดด้วย `-devserver somtum.fun` (โดยไม่ใช้ Somtum Patcher) ยังเชื่อมต่อ somtum.fun ได้ แต่คะแนนไม่ถูกส่ง
+1. **`-devserver`:** osu!(stable) ปกติที่เปิดด้วย `-devserver somtum.fun` ยังเชื่อมต่อ somtum.fun ได้ แต่คะแนนไม่ถูกส่ง
 2. **ไคลเอนต์ที่คุณดัดแปลงเอง:** ไคลเอนต์ที่คุณแพตช์หรือสร้างเอง (เช่นแบบที่ไคลเอนต์ของ Titanic เชื่อมต่อกับ Titanic) ก็เชื่อมต่อ somtum.fun ได้ แต่คะแนนไม่ถูกส่งเช่นกัน รวมถึงไคลเอนต์ lazer ตัวอื่นที่ชี้มาที่ somtum.fun (เช่นของ g0v0 หรือ osu!lazer ที่ใช้ LazerAuthlibInjection) การตั้งค่าอยู่ใน[การเชื่อมต่อด้วยไคลเอนต์ lazer ตัวอื่น](#other-lazer-clients)
 
 **ไคลเอนต์รุ่นเก่า (2008 ถึง 2015) ต่างออกไป:** ล็อกอินได้เฉพาะไคลเอนต์รุ่นเก่าที่เราสร้างใหม่เท่านั้น รุ่นต้นฉบับ (จะใช้ hook หรือไม่ก็ตาม) หรือรุ่นที่คุณดัดแปลงหรือสร้างใหม่เอง จะขึ้น ["This old osu! build can't play on somtum.fun as it is"](#error-old-build) และเชื่อมต่อไม่ได้
 
 ทั้งหมดนี้เพื่อให้อันดับยุติธรรมกับทุกคน ถ้าเครื่องของคุณใช้ตัวไหนของเราไม่ได้เลย บอกเราใน [Discord](https://discord.gg/U6Ztb3mRyz)
 
-## TumThai: นำบีทแมพและรีเพลย์จาก osu!lazer มาใช้ {id=tumthai-import}
+## TumThai: นำบีทแมพและสกินจาก osu!lazer มาใช้ {id=tumthai-import}
 
-TumThai ใช้บีทแมพ สกิน และรีเพลย์ที่คุณมีอยู่แล้วใน osu!lazer ได้ ใน TumThai เปิด **Settings → Maintenance → Change folder location** แล้วเลือกโฟลเดอร์ osu!lazer ของคุณ:
+TumThai ซิงก์บีทแมพ สกิน และคอลเลกชันจาก `osu!lazer` ตัวหลัก รวมถึง fork สาย lazer อย่าง `osu!(tachyon)`, `Torii` และ `g0v0` ได้โดยตรง เปิด **Settings → Maintenance → osu!lazer & forks** (หรือเลือก **Share with osu!lazer or forks** ตอนตั้งค่าครั้งแรก) แล้วเลือกไคลเอนต์ที่ต้องการซิงก์
 
-- Windows: `%AppData%\osu`
-- Linux: `~/.local/share/osu`
-- macOS: `~/Library/Application Support/osu`
+**ห้ามกด "Change folder location" ชี้ไปที่โฟลเดอร์ของไคลเอนต์ lazer ตัวอื่น:** เพราะการใช้โฟลเดอร์สดร่วมกันจะอัปเกรดฐานข้อมูล `client.realm` ทับจนไคลเอนต์อีกตัวเปิดไม่ได้ ดูรายละเอียดที่[การแชร์บีทแมพและสกินกับ osu!lazer และ fork อื่น](/wiki/Lazer_private_server#sync)
 
-จากนั้น TumThai จะอ่านโฟลเดอร์นั้นแทนโฟลเดอร์ของตัวเอง จึงต้องปิด osu!lazer ก่อน ถ้าจะย้ายกลับ ให้เลือกโฟลเดอร์อื่นด้วยวิธีเดียวกัน
+## เล่นรูลเซ็ตเสริมหรือ osu!droid ได้ไหม? {id=custom-rulesets}
 
-## เล่นรูลเซ็ตเสริมได้ไหม? {id=custom-rulesets}
-
-ได้ ใน TumThai บน Windows, Linux และ macOS และใน TumThai!Next บน Android: sentakki, Tau, Rush!, osu!fps และอื่น ๆ แต่ละตัวมีลีดเดอร์บอร์ดและอันดับตามคะแนนของตัวเอง ติดตั้งได้ที่ **Settings → General → Custom rulesets** ดูรายการทั้งหมดและวิธีนับคะแนนได้ที่[รูลเซ็ตเสริม](/wiki/Custom_rulesets)
+ได้ ทั้งใน TumThai และ TumThai!Next (บน Windows, Linux, macOS และ Android) เล่นรูลเซ็ตเสริมอย่าง sentakki, Tau, Rush!, Hishigata และ osu!fps ได้พร้อมระดับดาวและ pp จาก [Pla-ra](/wiki/Custom_rulesets#scores) ติดตั้งได้ที่ **Settings → General → Custom rulesets** ส่วนผู้เล่นมือถือและแท็บเล็ตยังมีโหมด **[osu!droid](/wiki/osu!droid)** (`DR`) แบบคิดอันดับแยกให้ด้วย
 
 ## การเชื่อมต่อด้วยไคลเอนต์ lazer ตัวอื่น {id=other-lazer-clients}
 
@@ -65,7 +61,7 @@ TumThai ใช้บีทแมพ สกิน และรีเพลย์�
 
 มาใหม่และยังไม่ได้ติดตั้งอะไร? คุณสมัครจาก osu!(stable) ที่เปิดด้วย `-devserver somtum.fun` หรือจากไคลเอนต์ lazer ตัวอื่นที่ชี้มาที่ somtum.fun ก็ได้ แต่จำไว้ว่า**ส่งคะแนนไม่ได้เลย**จนกว่าจะเล่นบนไคลเอนต์ทางการของเรา: TumThai, osu!(stable) ผ่าน Somtum Launcher (หรือ Somtum Patcher) หรือไคลเอนต์รุ่นเก่าของเรา ดู[เชื่อมต่ออย่างไร?](#how-do-i-connect)
 
-คุณมีได้**บัญชีเดียว** การสมัครผ่าน VPN พร็อกซี Tor หรือเครือข่ายโฮสติ้งจะถูกบล็อก และแต่ละเครือข่ายสร้างบัญชีได้วันละหนึ่งบัญชี ถ้าข้อนี้ทำให้คุณสมัครอย่างสุจริตไม่ได้ อีเมลมาที่ [accounts@somtum.fun](mailto:accounts@somtum.fun)
+คุณมีได้**บัญชีเดียว** การสมัครผ่าน VPN พร็อกซี Tor หรือเครือข่ายโฮสติ้งจะถูกบล็อก และแต่ละเครือข่ายสร้างบัญชีได้ 1 บัญชีต่อ 24 ชั่วโมง ดูสาเหตุและวิธีแก้ทั้งหมดได้ที่[สมัครบัญชีไม่ได้?](/wiki/Help_centre#registration) หรืออีเมลมาที่ [accounts@somtum.fun](mailto:accounts@somtum.fun)
 
 ## เล่นฟรีไหม? {id=is-it-free}
 

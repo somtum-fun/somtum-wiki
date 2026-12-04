@@ -2,7 +2,9 @@
 
 วิธีแก้ปัญหาที่ผู้เล่นเจอบ่อยที่สุด ถ้าเกมแสดงข้อความแจ้งเตือน ดู[ข้อความแจ้งข้อผิดพลาด](/wiki/FAQ#errors) ยังแก้ไม่ได้ หรือเกมแครช? [รายงานให้เรารู้](/wiki/Help_centre/Reporting_a_bug) พร้อมไฟล์ log
 
-## osu!(stable) และ Somtum Patcher {id=stable}
+## Somtum Client (`osu!(stable)`) {id=stable}
+
+> **ยังใช้ Somtum Patcher อยู่ใช่ไหม?** เราเลิกใช้ Somtum Patcher แล้ว ให้ติดตั้ง **[Somtum Client](/wiki/Stable_client)** ผ่าน **Somtum Launcher** (หรือตัวติดตั้งแยกใน[หน้าดาวน์โหลด](/home/download)) เพื่อแก้ปัญหาเกมค้างและฟีเจอร์ไม่ติดตอนฉีดโค้ด
 
 ### Relax, Autopilot หรือตัวนับ pp ใช้ไม่ได้ {id=patcher-features}
 
@@ -61,9 +63,9 @@ Smart App Control ปกป้องทั้งเครื่อง ไม่�
 
 ## TumThai {id=tumthai}
 
-### บีทแมพ สกิน และรีเพลย์จาก osu!lazer ไม่ขึ้น {id=tumthai-import}
+### บีทแมพและสกินจาก osu!lazer ไม่ขึ้น {id=tumthai-import}
 
-TumThai เก็บไฟล์แยกจาก osu!lazer ดู[การนำบีทแมพและรีเพลย์จาก osu!lazer มาใช้](/wiki/FAQ#tumthai-import)
+TumThai เก็บข้อมูลแยกโฟลเดอร์จาก osu!lazer เพื่อไม่ให้ฐานข้อมูลทับกัน ให้ซิงก์บีทแมพ สกิน และคอลเลกชันอย่างปลอดภัยที่เมนู **Settings → Maintenance → osu!lazer & forks** ดูรายละเอียดที่[การแชร์บีทแมพและสกินกับ osu!lazer และ fork อื่น](/wiki/Lazer_private_server#sync)
 
 ### รูลเซ็ตเสริมไม่ขึ้นหรือเปิดไม่ได้ {id=custom-rulesets}
 
@@ -84,6 +86,10 @@ TumThai!Next คือเวอร์ชันที่เร็วกว่า�
 รุ่นเก่าต้องใช้ **.NET Framework 3.5** (บางรุ่นปี 2015 ใช้ .NET Framework 4) บน Windows 10 และ 11 เปิดได้ที่ **Control Panel → Programs → Turn Windows features on or off → .NET Framework 3.5** และเก็บ `pkms.dll` ไว้ข้าง `osu!.exe` ไม่เช่นนั้นคะแนนจะไม่ถูกส่ง
 
 ## บัญชี {id=accounts}
+
+### สมัครบัญชีไม่ผ่าน {id=registration}
+
+ดู[สมัครบัญชีไม่ได้?](/wiki/Help_centre#registration) สำหรับวิธีแก้กรณีติดจำกัด 1 บัญชีต่อเครือข่ายใน 24 ชั่วโมง ติดบล็อก VPN/พร็อกซี อีเมลไม่ผ่าน หรือชื่อผู้ใช้/รหัสผ่านไม่ตรงเงื่อนไข
 
 ### ขึ้นว่า "This is a new device" ตอนล็อกอิน {id=new-device}
 

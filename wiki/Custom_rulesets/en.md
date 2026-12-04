@@ -1,6 +1,6 @@
 # Custom rulesets
 
-Besides osu!, osu!taiko, osu!catch and osu!mania, you can play **custom rulesets** on somtum.fun: game modes made by the community for osu!lazer, from [rulesets.info](https://rulesets.info/). Each one has its own leaderboards, rankings and profile tab here, ranked **by score**.
+Besides osu!, osu!taiko, osu!catch, osu!mania and [osu!droid](/wiki/osu!droid), you can play **custom rulesets** on somtum.fun: game modes made by the community for osu!lazer, from [rulesets.info](https://rulesets.info/). Each one has its own leaderboards, rankings and profile tab here, with **star ratings and performance points (pp)** powered by **[Pla-ra](https://github.com/somtum-fun/plara)**.
 
 ## Supported rulesets {id=supported}
 
@@ -16,55 +16,62 @@ These are the rulesets somtum.fun ranks right now. Staff add more over time; the
 | [osu!fps](https://github.com/wuaht/osu-fps) | osu! in first person, based on McOsu's FPoSu | wuaht |
 | [FPSosu!](https://github.com/theokrueger/FPSosu) | First-person aim training | theokrueger |
 | [Swing](https://github.com/EVAST9919/lazer-swing) | A rhythm mode of its own | EVAST9919 |
-| [Sandbox](https://github.com/EVAST9919/lazer-sandbox) | Fun things made with osu!framework | EVAST9919 |
+| [Sandbox](https://github.com/EVAST9919/lazer-sandbox) | Fun things made with osu!framework (score-ranked only) | EVAST9919 |
 | [bosu](https://github.com/EVAST9919/bosu) | Based on "I wanna be the Boshy" | EVAST9919 |
 | [touhosu](https://github.com/EVAST9919/touhosu) | Based on Touhou | EVAST9919 |
 
-Each ruleset belongs to its developers. Report a bug in the gameplay itself on that ruleset's page; report a problem with scores or leaderboards here to us.
+Each ruleset belongs to its developers. Report a bug in the gameplay itself on that ruleset's page; report a problem with scores, pp or leaderboards here to us.
 
 ## Installing a ruleset {id=install}
 
-Custom rulesets work in **TumThai** (our osu!lazer client) on Windows, Linux and macOS, and in **TumThai!Next** on Android too (pick TumThai!Next on the [download page](/home/download?stream=next)). They don't work in osu!(stable), the old clients or TumThai's Android app.
+Custom rulesets work in **TumThai** and **TumThai!Next** across Windows, Linux, macOS and Android. They don't work in Somtum Client (`osu!(stable)`) or the 2008–2015 legacy clients.
 
-1. Sign in to TumThai.
+1. Sign in to TumThai or TumThai!Next.
 2. Open **Settings → General → Custom rulesets** and press **Install custom rulesets…**
 3. Press **Install** next to a ruleset. It appears in the ruleset bar at the top of the screen right away.
 
-The same window shows when a ruleset has an **update**: press **Update**, then restart TumThai. Removing a ruleset also takes effect when TumThai restarts.
+The same window shows when a ruleset has an **update**: press **Update**, then restart TumThai. Removing a ruleset also takes effect when TumThai restarts. If you spectate someone playing a ruleset you haven't installed yet, TumThai offers to download it for you.
 
-Only the version somtum.fun ranks submits scores, so install and update rulesets from this window. A ruleset file you put in TumThai's `rulesets` folder yourself still plays, but its scores only submit when it's the same file. If a ruleset says *Doesn't work with this TumThai version*, it needs an update from its developers; until then it can't be played.
+Only the version somtum.fun ranks submits scores, so install and update rulesets from this window. If a ruleset says *Doesn't work with this TumThai version*, it needs an update from its developers; until then it can't be played.
 
 ### On phones and tablets {id=touch}
 
-Custom rulesets are made by their developers for PC first, and **most aren't designed for touchscreens**. On a phone or tablet, some can't be played properly by touch, some controls may be missing or awkward, and some may not work at all. This comes from how each ruleset is made, so we can't fix it on our side: only the ruleset's developers can add touch support.
+Custom rulesets are made by their developers for PC first, and **most aren't designed for touchscreens**. On a phone or tablet, some can't be played properly by touch, some controls may be missing or awkward, and some may not work at all. This comes from how each ruleset is made, so only the ruleset's developers can add touch support.
 
-- **sentakki** is made for touch and is the best one to start with.
-- **osu!fps, FPSosu!, Tau, bosu and touhosu** need a mouse and keyboard. They may load on a phone, but expect them to be hard or impossible to play.
-- A mouse or keyboard plugged into your phone helps with some of them.
-
-If a ruleset crashes or doesn't load on your phone, play it on PC instead, or tell its developers on its page (linked in the table above).
+- **sentakki** is made for touch and is the best one to start with on mobile (alongside [osu!droid](/wiki/osu!droid)).
+- **osu!fps, FPSosu!, Tau, bosu and touhosu** need a mouse and keyboard. They may load on a phone, but expect them to be hard or impossible to play without plugging in a mouse or keyboard.
 
 ## Scores and rankings {id=scores}
 
-- **Ranked by score.** Custom rulesets give no performance points (pp), so there's no pp rank for them.
-- **Which plays count:** a passed play on an osu! map with a leaderboard (ranked, approved, qualified or loved). Plays with Autoplay or Cinema, or a ruleset's own auto-play mod, don't count.
-- **Leaderboards:** each map has a leaderboard per ruleset, with your best score on it. Relax and Autopilot plays have their own boards, as in osu!.
-- **Rankings:** the [custom ruleset rankings](/rankings/rulesets) add up everyone's best score on each ranked map (ranked score).
-- **Your profile** has a tab for each ruleset you've played, with your rank, scores and rank history.
-- **Star ratings** show for rulesets that calculate them (Tau and soyokaze, for example).
+- **pp for custom rulesets:** custom rulesets award **star ratings and performance points (pp)** worked out by **[Pla-ra](https://github.com/somtum-fun/plara)**, our calculator for rulesets that don't have a server pp system of their own. Pla-ra runs both inside TumThai (so you see stars, live pp and results-screen pp right away) and on the server.
+- **Rankings:** the [custom ruleset rankings](/rankings/rulesets) sort by **pp** by default — your best pp on each ranked map, weighted just like osu! (your top play counts 100%, the next 95%, then 90.25%, and so on). You can toggle any ruleset's ranking page between **pp** and **ranked score** (your best score on each ranked map, added up). Each ruleset has global, country and top plays rankings, plus Relax and Autopilot boards when the ruleset supports those mods.
+- **Score-only rulesets:** non-rhythm sandboxes like **Sandbox** (and any ruleset staff set to score-only) don't award pp; their rankings sort by ranked score.
+- **Pla-ra is evolving:** expect star ratings and pp numbers to shift as profiles are tuned. Whenever Pla-ra updates, every play is recalculated automatically.
+- **Map leaderboards** stay sorted by score, with your play's pp shown alongside it.
+- **Which plays count:** a passed play on a map with a leaderboard (ranked, approved, qualified or loved; pp is awarded on ranked and approved maps). Autoplay, Cinema, unreviewed fun mods and a ruleset's own auto-play mod don't give pp. **No Fail** counts, with a small 2% penalty per miss (capped at 10%).
 
-Your new score shows on the website and in the Discord bot as soon as it's submitted. TumThai 2026.1026.1 and newer show your new rank on the results screen too.
+### How Pla-ra works {id=pla-ra}
+
+Rulesets with a real difficulty calculator of their own (`Tau`, `soyokaze`, `osu!fps` and `FPSosu!`) keep their own star ratings; the others are rated by Pla-ra's timing model (density, stamina and rhythm changes on the converted beatmap, calibrated to osu!'s star scale). Every ruleset then uses one pp formula:
+
+```
+pp = 1.2 · stars³ · accuracy⁵ · (1 − misses/notes)⁴ · length · mods
+```
+
+- **Misses** count as a share of the converted map's judged notes, not a raw miss count: missing 10% of the notes keeps about two thirds (`0.9⁴ ≈ 66%`) of the pp, regardless of map length. (osu!'s standard miss curve pushed most custom-ruleset passes close to 0 pp.)
+- **Length:** longer maps give a bit more; very short maps (under 50 notes) scale down proportionally.
+- **No play-count bonus**, unlike standard osu!.
+- Pla-ra is open source, including every ruleset's mod multipliers and calibration details: [github.com/somtum-fun/plara](https://github.com/somtum-fun/plara).
 
 ## What isn't supported {id=not-supported}
 
-- **Performance points**: rankings are by score only.
-- **Multiplayer and spectating.**
-- **Replay renders**: the score page and the Discord bot say a render isn't available for a custom ruleset.
+- **Replay video renders:** score pages and `/render` on Discord can't turn custom-ruleset replays into videos (watch replays inside TumThai instead).
 - **Medals.**
-- **osu!(stable), the old clients and TumThai's Android app** (TumThai!Next on Android works).
+- **Somtum Client (`osu!(stable)`) and the 2008–2015 legacy clients.**
 
 ## See also {id=see-also}
 
-- [FAQ](/wiki/FAQ)
+- [osu!droid](/wiki/osu!droid)
 - [Performance points](/wiki/Performance_points)
+- [Open source](/wiki/Open_source)
 - [rulesets.info](https://rulesets.info/), where these rulesets come from
