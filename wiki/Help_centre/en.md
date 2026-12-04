@@ -2,7 +2,9 @@
 
 Something wrong? Here's where to go.
 
-## Quick answers
+## Quick answers {id=login}
+
+Trouble signing in? Make sure you're using your somtum.fun username and password (see [How to connect](/wiki/FAQ#how-do-i-connect)), or use **Forgot your password?** on the website sign-in box. If you lost access to your email, write to [accounts@somtum.fun](mailto:accounts@somtum.fun).
 
 Most questions are answered in the [FAQ](/wiki/FAQ): connecting, accounts, scores that didn't submit, and more. Something not working? Try [Common problems](/wiki/Help_centre/Common_problems).
 
