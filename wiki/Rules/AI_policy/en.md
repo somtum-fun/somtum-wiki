@@ -1,13 +1,14 @@
 # AI-generated beatmaps
 
-somtum.fun is a place to celebrate human mapping, music and art, while still letting players try whatever maps they enjoy. Our rules for AI-generated content follow the [osu! ranking criteria's AI policy](https://osu.ppy.sh/wiki/en/Ranking_criteria#ai-policy), with one difference: you may still upload AI-generated beatmaps here for casual play.
+somtum.fun is a place to celebrate human mapping, music and art, while still letting players try whatever maps they enjoy. Our rules for AI-generated content follow the [osu! ranking criteria's AI policy](https://osu.ppy.sh/wiki/en/Ranking_criteria#ai-policy), with two differences: you may upload AI-generated beatmaps here for casual play, and they can receive **Approved** status at the discretion of our [Nomination Assessment Team](/groups/nat) and [Beatmap Nominators](/groups/bng).
 
 ::: alert-warning
-AI-generated beatmaps **can be uploaded** (as WIP, pending or graveyard), but **cannot be nominated, qualified, ranked or loved**.
+AI-generated beatmaps **can be uploaded** (as WIP, pending or graveyard), and **cannot be nominated for Ranked, qualified, ranked or loved**. The maximum status an AI-generated beatmap can receive is **Approved**, decided case-by-case by the **NAT** or **Beatmap Nominators**.
 :::
 
 ## How AI-generated beatmaps work here {id=how-it-works}
 
+- **Maximum status — Approved (up to NAT / BNs):** AI-generated beatmaps cannot go through standard Ranked nominations or enter Loved. However, **Full Beatmap Nominators** and the **Nomination Assessment Team** may grant **Approved** status at their discretion. Like classic marathon maps, **Approved** maps have an in-game leaderboard and award pp while keeping a separate status badge from human Ranked and Loved maps.
 - **Hidden by default:** Beatmaps marked as AI-generated are hidden in beatmap search on the website and in-game. Turn on **AI-generated Content → Show** in search filters (or in your account / online settings) if you want to browse them.
 - **Warning and banner:** Opening an AI-generated beatmap shows a notice before you view it, an **AI** badge on cards, and a banner at the top of the beatmap page.
 - **Automatic and manual marking:** Our server automatically marks uploads that carry beatmap or song generator signatures (such as `Mapperatorinator`, `osu!dreamer`, `Melokai`, `DanceGAI`, `Suno` or `Udio`). If you used generative AI and it wasn't caught automatically, tick **AI-generated content** in your beatmap's **Edit** panel.
