@@ -34,7 +34,9 @@ TumThai!Next รันบน **.NET 11** คู่กับ [tumthai-framework](
 - **ปรับปรุงการเรนเดอร์และหน้าเลือกเพลง:** แคชคำสั่งวาดภาพของ Veldrid ลดภาระเอฟเฟกต์เบลอและการอัปโหลดเท็กซ์เจอร์ ลดอาการสะดุดเวลาเลื่อนเปลี่ยนเพลง และทยอยโหลดหน้าโปรไฟล์ให้ลื่นขึ้น
 - **จัดการความร้อนและแบตเตอรี่บนมือถือ:** บน Android (และเครื่องที่ใช้แบตเตอรี่) เกมจะลดเฟรมเรตหน้าเมนูหรือลดสเกลภาพลงเมื่อเครื่องเริ่มร้อน โดยไม่ล็อกเฟรมเรตตอนเล่นจริง ทำเฟรมเรตในโหมด potato ได้ระดับ 350–400+ FPS บนมือถือรุ่นใหม่
 
-<!-- TODO(owner-image): Screenshot of TumThai!Next's First-Run Setup Performance benchmark screen & Spotlight / Rev 11 results screens -->
+![หน้าสรุปผลแบบ Spotlight ใน TumThai!Next](img/results-spotlight.jpg "หน้าสรุปผลแบบ Spotlight")
+
+![หน้าสรุปผลแบบ Rev 11 ใน TumThai!Next](img/results-rev11.jpg "หน้าสรุปผลแบบ Rev 11")
 
 ## ใช้บีทแมพและสกินร่วมกับไคลเอนต์อื่น {id=sharing}
 

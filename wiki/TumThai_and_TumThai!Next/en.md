@@ -34,7 +34,9 @@ TumThai!Next runs on **.NET 11** and our custom [tumthai-framework](https://gith
 - **Rendering & song-select optimizations:** Veldrid pipeline and batch caching, faster FBO blur and texture uploads, reduced stutter when scrolling or switching beatmaps, and progressive profile loading.
 - **Mobile & laptop heat awareness:** on Android (and battery-powered devices), TumThai!Next steps down menu frame rate and render scale if the device gets hot, without capping gameplay FPS — reaching 350–400+ FPS in potato mode on modern phones.
 
-<!-- TODO(owner-image): Screenshot of TumThai!Next's First-Run Setup Performance benchmark screen & Spotlight / Rev 11 results screens -->
+![The Spotlight results screen in TumThai!Next](img/results-spotlight.jpg "Spotlight results screen")
+
+![The Rev 11 results screen in TumThai!Next](img/results-rev11.jpg "Rev 11 results screen")
 
 ## Sharing beatmaps and skins {id=sharing}
 

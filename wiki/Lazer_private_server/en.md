@@ -39,6 +39,10 @@ Open **Settings → Maintenance → osu!lazer & forks** (or pick **Share with os
 
 Official `osu!lazer` only connects to `osu.ppy.sh`. TumThai is set up for somtum.fun and verified by our anti-cheat so your scores count. You can point another lazer client here for chat or multiplayer (see [Connecting with another lazer client](/wiki/FAQ#other-lazer-clients)), but its scores won't submit.
 
+If you run your own [TomYum](https://github.com/somtum-fun/TomYum-OSS) server or want to test another `osu!lazer` private server, you can also save custom server profiles in TumThai under **Settings → Server → Connection → Enable connecting external server (non-somtum.fun)** and switch back to `Default (somtum.fun)` anytime (`osu.ppy.sh` stays blocked).
+
+![Settings -> Server -> Connection -> Enable connecting external server in TumThai!Next](img/external-server-setting.jpg "Optional external private server profiles in Settings → Server → Connection")
+
 TumThai comes in two streams: **TumThai** (steady, follows official lazer releases on `.NET 10`) and **TumThai!Next** (tracks newest lazer master on `.NET 11`, with our performance presets, 5-second benchmark, render scaling and mobile heat tuning). Compare them on [TumThai and TumThai!Next](/wiki/TumThai_and_TumThai!Next).
 
 ## More {id=more}

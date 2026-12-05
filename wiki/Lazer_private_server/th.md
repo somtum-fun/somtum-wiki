@@ -39,6 +39,10 @@ somtum.fun เป็นเซิร์ฟเวอร์ osu! ส่วนตั
 
 `osu!lazer` ทางการเชื่อมต่อได้เฉพาะ `osu.ppy.sh` เท่านั้น ส่วน TumThai ตั้งค่ามาสำหรับ somtum.fun และผ่านการยืนยันจากระบบกันโกงของเราเพื่อให้ส่งคะแนนได้ คุณยังชี้ไคลเอนต์ lazer ตัวอื่นมาเพื่อแชทหรือเล่นมัลติเพลเยอร์ได้ (ดู[การเชื่อมต่อด้วยไคลเอนต์ lazer ตัวอื่น](/wiki/FAQ#other-lazer-clients)) แต่คะแนนจะไม่ถูกส่ง
 
+ถ้าคุณเปิดเซิร์ฟเวอร์ [TomYum](https://github.com/somtum-fun/TomYum-OSS) เอง หรืออยากทดสอบเซิร์ฟเวอร์ส่วนตัวของ `osu!lazer` ที่อื่น ใน TumThai ยังบันทึกโปรไฟล์เซิร์ฟเวอร์ภายนอกได้ที่ **Settings → Server → Connection → Enable connecting external server (non-somtum.fun)** แล้วสลับกลับมาเป็น `Default (somtum.fun)` ได้ทุกเมื่อ (โดยจะยังบล็อก `osu.ppy.sh` ไว้)
+
+![Settings -> Server -> Connection -> Enable connecting external server ใน TumThai!Next](img/external-server-setting.jpg "การตั้งค่าโปรไฟล์เซิร์ฟเวอร์ส่วนตัวภายนอกใน Settings → Server → Connection")
+
 TumThai มีสองสายอัปเดต: **TumThai** (สายหลักที่นิ่ง อัปเดตตาม lazer ทางการบน `.NET 10`) และ **TumThai!Next** (ตามโค้ดล่าสุดของ lazer บน `.NET 11` พร้อมพรีเซ็ตประสิทธิภาพ ทดสอบเครื่อง 5 วินาที ปรับสเกลภาพ และจัดการความร้อนบนมือถือ) ดูตารางเปรียบเทียบได้ที่หน้า [TumThai และ TumThai!Next](/wiki/TumThai_and_TumThai!Next)
 
 ## เพิ่มเติม {id=more}
