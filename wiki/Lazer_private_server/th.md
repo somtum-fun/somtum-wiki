@@ -6,7 +6,7 @@ somtum.fun เป็นเซิร์ฟเวอร์ osu! ส่วนตั
 
 - **เล่นแรงก์และได้ pp:** คะแนน lazer ได้ pp จากระบบคำนวณคะแนนของ osu! เอง เหมือนบน osu.ppy.sh (รวมถึงม็อด Classic `CL`) ดู [Performance points](/wiki/Performance_points)
 - **มัลติเพลเยอร์ ดูคนอื่นเล่น (spectate) และแชท** ร่วมกับผู้เล่นทุกคนบนเซิร์ฟเวอร์ รวมถึงดูคนเล่น `osu!(stable)` จากใน TumThai (**Settings → Online → Show osu!(stable) players**) และดูกลับกันได้ด้วย
-- **รีเพลย์** ทั้งบนหน้าเว็บและในเกม พร้อมหน้าสรุปผลแบบ **Spotlight** และ **Rev 11** และ**ธีมหน้าตา osu!(stable)**
+- **รีเพลย์** ทั้งบนหน้าเว็บและในเกม พร้อมหน้าสรุปผลแบบ **Spotlight**, **Torii-style**, **Rev 11** และ **`osu!stable`** รวมถึง**ธีมหน้าตา osu!(stable)** ซึ่งเลือกดูตัวอย่างและตั้งค่าได้ตั้งแต่หน้า **First-Run Setup** (หรือเปิดใหม่ได้ทุกเมื่อที่ **Settings → General → Run setup wizard…**)
 - **Relax และ Autopilot** มี pp และตารางอันดับแยกของตัวเอง ดู [Relax และ Autopilot](/wiki/Relax_and_Autopilot)
 - **[osu!droid](/wiki/osu!droid)** (`DR`) โหมดจอสัมผัสแบบคิดอันดับสำหรับมือถือและแท็บเล็ต พร้อมลีดเดอร์บอร์ดและอันดับแยก
 - **[รูลเซ็ตเสริม](/wiki/Custom_rulesets)** เช่น sentakki, Tau และ Rush! พร้อมระดับดาวและ pp จาก [Pla-ra](https://github.com/somtum-fun/plara)
@@ -28,7 +28,7 @@ somtum.fun เป็นเซิร์ฟเวอร์ osu! ส่วนตั
 
 เข้าไปที่ **Settings → Maintenance → osu!lazer & forks** (หรือเลือก **Share with osu!lazer or forks** ตอนตั้งค่าครั้งแรก) ถ้ามีไคลเอนต์ lazer หลายตัวในเครื่อง สามารถกดเลือกจากเมนูตัวเลือกได้เลยว่าจะซิงก์จากตัวไหน แม้ fork นั้นจะใช้ฐานข้อมูล Realm เวอร์ชันใหม่กว่าหรือดัดแปลงโครงสร้างไว้ก็ตาม
 
-<!-- TODO(owner-image): Screenshot of Settings -> Maintenance -> osu!lazer & forks showing detected clients dropdown -->
+![การแชร์บีทแมพและสกินกับ g0v0 ในหน้า First-Run Setup](img/firstrun-lazer-share.jpg "ตรวจหาไคลเอนต์ osu!lazer และ fork อื่นอัตโนมัติใน First-Run Setup")
 
 ### ทำไมต้องใช้การซิงก์ — ห้ามใช้ "Change folder location" ชี้โฟลเดอร์เดียวกัน {id=sync-vs-folder}
 

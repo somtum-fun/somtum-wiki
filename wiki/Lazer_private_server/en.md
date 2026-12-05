@@ -6,7 +6,7 @@ somtum.fun is a free osu! private server with full lazer support, open to player
 
 - **Ranked play and pp:** lazer plays get pp from osu!'s own score processor, as on osu.ppy.sh (including Classic `CL`). See [Performance points](/wiki/Performance_points).
 - **Multiplayer, spectating and chat** with every somtum.fun player — including spectating `osu!(stable)` players from TumThai (**Settings → Online → Show osu!(stable) players**) and the other way round.
-- **Replays**, on score pages and in the game, plus **Spotlight** and **Rev 11** results screens and an **osu!(stable) theme**.
+- **Replays**, on score pages and in the game, plus **Spotlight**, **Torii-style**, **Rev 11** and **`osu!stable`** results screens and an **osu!(stable) theme** — all selectable during **First-Run Setup** (or anytime via **Settings → General → Run setup wizard…**).
 - **Relax and Autopilot**, with their own pp and rankings. See [Relax and Autopilot](/wiki/Relax_and_Autopilot).
 - **[osu!droid](/wiki/osu!droid)** (`DR`), ranked touch play on phones and tablets with its own leaderboards and rankings.
 - **[Custom rulesets](/wiki/Custom_rulesets)** such as sentakki, Tau and Rush!, with star ratings and pp via [Pla-ra](https://github.com/somtum-fun/plara).
@@ -28,7 +28,7 @@ If you already play stock **`osu!lazer`** — or a lazer fork such as **`osu!(ta
 
 Open **Settings → Maintenance → osu!lazer & forks** (or pick **Share with osu!lazer or forks** during First-Run Setup). If you have more than one lazer client installed, use the dropdown to pick which client to sync from — TumThai can read it even when that fork uses a newer or custom Realm database schema.
 
-<!-- TODO(owner-image): Screenshot of Settings -> Maintenance -> osu!lazer & forks showing detected clients dropdown -->
+![Sharing beatmaps and skins with g0v0 in First-Run Setup](img/firstrun-lazer-share.jpg "Automatic osu!lazer and fork detection in First-Run Setup")
 
 ### Why you must use Sync — NOT "Change folder location" {id=sync-vs-folder}
 

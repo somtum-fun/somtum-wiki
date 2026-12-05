@@ -14,7 +14,7 @@ You can install either one (or switch between them) in the **Somtum Launcher** o
 | **Stability** | The safe default | Experimental features first; slightly higher chance of small bugs |
 | **Performance features** | Standard lazer settings & potato mode | **First-run 5s benchmark**, presets (*High → Extreme Potato*), separate menu/gameplay render scale & frame caps, Veldrid/FBO optimizations, Android thermal tuning |
 | **osu!(stable) theme** | Yes | Yes |
-| **Results screens** | Lazer, **Spotlight** and **Rev 11** | Lazer, **Spotlight** and **Rev 11** |
+| **Results screens** | `osu!lazer`, `osu!stable`, **Spotlight**, **Torii-style** and **Rev 11** (`Automatic` default) | `osu!lazer`, `osu!stable`, **Spotlight**, **Torii-style** and **Rev 11** (`Automatic` default) |
 | **osu!droid & custom rulesets** | Yes (PC, Mac & Android) | Yes (PC, Mac & Android) |
 | **Lazer & fork sync** | Yes (`osu!lazer`, Tachyon, Torii, g0v0, …) | Yes (`osu!lazer`, Tachyon, Torii, g0v0, …) |
 | **Spectating `osu!(stable)` players** | Yes | Yes |
@@ -34,7 +34,13 @@ TumThai!Next runs on **.NET 11** and our custom [tumthai-framework](https://gith
 - **Rendering & song-select optimizations:** Veldrid pipeline and batch caching, faster FBO blur and texture uploads, reduced stutter when scrolling or switching beatmaps, and progressive profile loading.
 - **Mobile & laptop heat awareness:** on Android (and battery-powered devices), TumThai!Next steps down menu frame rate and render scale if the device gets hot, without capping gameplay FPS — reaching 350–400+ FPS in potato mode on modern phones.
 
+![Running the 5-second live benchmark in TumThai!Next First-Run Setup](img/firstrun-benchmark.jpg "The 5-second live benchmark in First-Run Setup")
+
+![Previewing all results screen styles in First-Run Setup](img/firstrun-results.jpg "Choosing between Automatic, osu!lazer, Torii-style, osu!stable, Spotlight, and Rev 11 in First-Run Setup")
+
 ![The Spotlight results screen in TumThai!Next](img/results-spotlight.jpg "Spotlight results screen")
+
+![The Torii-style results screen in TumThai!Next](img/results-torii.jpg "Torii-style (score ring) results screen")
 
 ![The Rev 11 results screen in TumThai!Next](img/results-rev11.jpg "Rev 11 results screen")
 

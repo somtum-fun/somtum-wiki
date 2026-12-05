@@ -14,7 +14,7 @@
 | **ความเสถียร** | ตัวเลือกหลักที่นิ่งและปลอดภัย | ได้ฟีเจอร์ทดลองก่อน มีโอกาสเจอบั๊กเล็ก ๆ น้อย ๆ มากกว่าเล็กน้อย |
 | **ฟีเจอร์ด้านประสิทธิภาพ** | ตั้งค่ามาตรฐานของ lazer และโหมด potato | **ทดสอบเครื่อง 5 วินาทีตอนเปิดครั้งแรก**, พรีเซ็ต (*High → Extreme Potato*), แยกสเกลภาพและจำกัดเฟรมเรตระหว่างเมนูกับตอนเล่น, ปรับแต่ง Veldrid/FBO, จัดการความร้อนบน Android |
 | **ธีม osu!(stable)** | มี | มี |
-| **หน้าสรุปผล (Results)** | แบบ Lazer, **Spotlight** และ **Rev 11** | แบบ Lazer, **Spotlight** และ **Rev 11** |
+| **หน้าสรุปผล (Results)** | `osu!lazer`, `osu!stable`, **Spotlight**, **Torii-style** และ **Rev 11** (ค่าเริ่มต้น `Automatic`) | `osu!lazer`, `osu!stable`, **Spotlight**, **Torii-style** และ **Rev 11** (ค่าเริ่มต้น `Automatic`) |
 | **osu!droid และรูลเซ็ตเสริม** | รองรับ (PC, Mac และ Android) | รองรับ (PC, Mac และ Android) |
 | **ซิงก์กับ lazer และ fork อื่น** | รองรับ (`osu!lazer`, Tachyon, Torii, g0v0 ฯลฯ) | รองรับ (`osu!lazer`, Tachyon, Torii, g0v0 ฯลฯ) |
 | **ดูคนเล่น `osu!(stable)` (Spectate)** | รองรับ | รองรับ |
@@ -34,7 +34,13 @@ TumThai!Next รันบน **.NET 11** คู่กับ [tumthai-framework](
 - **ปรับปรุงการเรนเดอร์และหน้าเลือกเพลง:** แคชคำสั่งวาดภาพของ Veldrid ลดภาระเอฟเฟกต์เบลอและการอัปโหลดเท็กซ์เจอร์ ลดอาการสะดุดเวลาเลื่อนเปลี่ยนเพลง และทยอยโหลดหน้าโปรไฟล์ให้ลื่นขึ้น
 - **จัดการความร้อนและแบตเตอรี่บนมือถือ:** บน Android (และเครื่องที่ใช้แบตเตอรี่) เกมจะลดเฟรมเรตหน้าเมนูหรือลดสเกลภาพลงเมื่อเครื่องเริ่มร้อน โดยไม่ล็อกเฟรมเรตตอนเล่นจริง ทำเฟรมเรตในโหมด potato ได้ระดับ 350–400+ FPS บนมือถือรุ่นใหม่
 
+![การทดสอบเครื่องสด 5 วินาทีใน First-Run Setup ของ TumThai!Next](img/firstrun-benchmark.jpg "การทดสอบกราฟิก 5 วินาทีใน First-Run Setup")
+
+![ตัวอย่างการเลือกหน้าสรุปผลใน First-Run Setup](img/firstrun-results.jpg "เลือกดูตัวอย่างหน้าสรุปผลทั้ง Automatic, osu!lazer, Torii-style, osu!stable, Spotlight และ Rev 11 ได้ทันทีใน First-Run Setup")
+
 ![หน้าสรุปผลแบบ Spotlight ใน TumThai!Next](img/results-spotlight.jpg "หน้าสรุปผลแบบ Spotlight")
+
+![หน้าสรุปผลแบบ Torii-style ใน TumThai!Next](img/results-torii.jpg "หน้าสรุปผลแบบ Torii-style (score ring)")
 
 ![หน้าสรุปผลแบบ Rev 11 ใน TumThai!Next](img/results-rev11.jpg "หน้าสรุปผลแบบ Rev 11")
 
