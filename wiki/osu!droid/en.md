@@ -1,6 +1,6 @@
 # osu!droid
 
-**osu!droid** (`DR`) is osu! built for **touchscreens**, and it's a ranked mode on somtum.fun — brought to TumThai from an idea by **mrrpmeowfurry**.
+**osu!droid** (`DR`) is osu! built for **touchscreens**, and it's a ranked mode on somtum.fun — brought to TumThai from an idea by **::mrrpmeowfurry::{ user=10 }**.
 
 Instead of treating touch like a nerfed mouse play, osu!droid gives phone and tablet players proper touch gameplay, dedicated beatmap leaderboards, and rankings of their own.
 
