@@ -27,7 +27,7 @@ You can install either one (or switch between them) in the **Somtum Launcher** o
 
 ## What's special in TumThai!Next? {id=next-perf}
 
-TumThai!Next runs on **.NET 11** and our custom [tumthai-framework](https://github.com/somtum-fun/tumthai-framework) branch (with performance work by **::blueskychan_::{ user=2 }**, **::mrrpmeowfurry::{ user=10 }** and contributors), focused on keeping gameplay input and frame pacing fast while cutting heat and GPU load outside gameplay:
+TumThai!Next runs on **.NET 11** and our custom [tumthai-framework](https://github.com/somtum-fun/tumthai-framework) branch (with performance work by **::blueskychan_::{ user=2 }**, **::lily::{ user=10 }** and contributors), focused on keeping gameplay input and frame pacing fast while cutting heat and GPU load outside gameplay:
 
 - **First-run 5-second benchmark & presets:** on first launch (and in **Settings → Graphics**), TumThai!Next checks your hardware, offers an optional 5-second benchmark, and suggests a preset (**High**, **Balanced**, **Battery**, **Potato** or **Extreme Potato**) — customize any individual setting whenever you want.
 - **Separate menu and gameplay controls:** cap menu FPS (for example 60 Hz in song select, uncapped the instant you enter gameplay) and scale menu and gameplay rendering independently (50%–100%, with zero FBO overhead at 100%).

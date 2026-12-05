@@ -12,7 +12,7 @@ somtum.fun ดูแลบิลด์ของเครื่องมือย
 
 ## tosu {id=tosu}
 
-ตั้งแต่เวอร์ชัน `v4.26.3-somtum.3` ขึ้นไป **tosu** บิลด์ของเรารองรับทั้ง **Somtum Client** (`osu!(stable)`) และ **TumThai / TumThai!Next**
+**tosu** บิลด์ของเรา (`v4.26.3-somtum.1` ขึ้นไป) รองรับทั้ง **Somtum Client** (`osu!(stable)`) และ **TumThai / TumThai!Next**
 
 1. ดาวน์โหลด `tosu-windows` (Windows) หรือ `tosu-linux` (Linux) จาก [GitHub Releases](https://github.com/somtum-fun/tosu/releases) แล้วแตกไฟล์ใส่โฟลเดอร์แยกของตัวเอง
 2. เปิด **tosu** ทิ้งไว้ แล้วค่อยเปิด Somtum Client หรือ TumThai

@@ -12,7 +12,7 @@ Use these builds when playing on somtum.fun. Upstream builds of tosu or gosumemo
 
 ## tosu {id=tosu}
 
-From `v4.26.3-somtum.3` onwards, our build of **tosu** supports both **Somtum Client** (`osu!(stable)`) and **TumThai / TumThai!Next**.
+Our build of **tosu** (`v4.26.3-somtum.1` and newer) supports both **Somtum Client** (`osu!(stable)`) and **TumThai / TumThai!Next**.
 
 1. Download `tosu-windows` (Windows) or `tosu-linux` (Linux) from [GitHub Releases](https://github.com/somtum-fun/tosu/releases) and unzip it into its own folder.
 2. Start **tosu** and leave it running, then start Somtum Client or TumThai.
