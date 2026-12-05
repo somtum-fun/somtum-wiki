@@ -42,7 +42,7 @@ layout: main_page
 
 คนที่ดูแล somtum.fun และช่องทางติดต่อ
 
-[ทีมงาน](/wiki/People/Team) • [กลุ่มผู้ใช้](/wiki/People/User_groups) • [ฉายาผู้ใช้](/wiki/People/User_title) • [ผู้ใช้ที่มีฉายาพิเศษ](/wiki/People/Users_with_unique_titles) • [บันทึกทีมงาน](/wiki/People/Staff_log) • [รายงานการกระทำที่ไม่เหมาะสม](/wiki/Reporting_bad_behaviour/Abuse) • [รายงานปัญหาความปลอดภัย](/wiki/Help_centre/Reporting_a_security_problem) • [อัตลักษณ์แบรนด์](/wiki/Brand_identity) • [ประวัติของ somtum.fun](/wiki/History_of_somtum.fun) • [โซเชียลมีเดียและลิงก์](/wiki/Social_media) • [Discord](https://discord.gg/U6Ztb3mRyz)
+[ทีมงาน](/wiki/People/Team) • [กลุ่มผู้ใช้](/wiki/People/User_groups) • [ฉายาผู้ใช้](/wiki/People/User_title) • [ผู้ใช้ที่มีฉายาพิเศษ](/wiki/People/Users_with_unique_titles) • [บันทึกทีมงาน](/wiki/People/Staff_log) • [รายงานการกระทำที่ไม่เหมาะสม](/wiki/Reporting_bad_behaviour/Abuse) • [รายงานปัญหาความปลอดภัย](/wiki/Help_centre/Reporting_a_security_problem) • [อัตลักษณ์แบรนด์](/wiki/Brand_identity) • [ประวัติของ somtum.fun](/wiki/History_of_somtum.fun) • [โซเชียลมีเดียและลิงก์](/wiki/Social_media) • [Discord](https://discord.gg/U6Ztb3mRyz) • [Telegram](https://t.me/somtum_fun)
 
 </div>
 <div class="wiki-main-page-panel">
