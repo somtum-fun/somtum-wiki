@@ -43,9 +43,7 @@ TumThai ไม่ได้เซ็นด้วยใบรับรองนั
 
 ## บน Android {id=android}
 
-ติดตั้งไฟล์ APK จาก[หน้าดาวน์โหลด](/home/download) ได้ทั้ง TumThai และ TumThai!Next ทั้งสองตัวรองรับ [osu!droid](/wiki/osu!droid) และ[รูลเซ็ตเสริม](/wiki/Custom_rulesets) โดยทีมพัฒนาของเรา (**::lily::{ user=10 }** และ **::blueskychan_::{ user=2 }**) ทดสอบและปรับจูนประสิทธิภาพของ **TumThai!Next** บนมือถือจริงอย่างต่อเนื่อง ทั้ง **Samsung Galaxy Note 9** (Exynos 9810), **Samsung Galaxy A23 5G** (Snapdragon 695) และ **Google Pixel** (ชิป Tensor) รวมถึงคอมสเปกเริ่มต้น
-
-![TumThai!Next ทดสอบรันคู่กันบน Samsung Galaxy Note 9 และ Galaxy A23 5G](img/mobile-devices-testing.jpg "ทดสอบประสิทธิภาพ TumThai!Next บนมือถือ Android เครื่องจริง (Samsung Galaxy Note 9 และ Galaxy A23 5G)")
+ติดตั้งไฟล์ APK จาก[หน้าดาวน์โหลด](/home/download) ได้ทั้ง TumThai และ TumThai!Next ทั้งสองตัวรองรับ [osu!droid](/wiki/osu!droid) และ[รูลเซ็ตเสริม](/wiki/Custom_rulesets) โดย TumThai!Next มีพรีเซ็ตประสิทธิภาพสำหรับมือถือ การแยกสเกลความละเอียดระหว่างหน้าเมนูกับตอนเล่น และระบบคุมความร้อนสำหรับมือถือ Android ระดับกลางและรุ่นเก่า
 
 คะแนนจะไม่ถูกส่งขณะที่เปิด **บริการการเข้าถึงพิเศษ (Accessibility service)** ทิ้งไว้ (เพราะแอปช่วยกดอัตโนมัติใช้ช่องทางนี้) ถ้ามีแอปเปิดอยู่ TumThai จะบอกชื่อแอปบนหน้าจอ ให้เข้าไปปิดใน **การตั้งค่า (Settings) → การช่วยเหลือการเข้าถึง (Accessibility)** ของเครื่อง แล้วการส่งคะแนนจะกลับมาทำงานทันที
 
