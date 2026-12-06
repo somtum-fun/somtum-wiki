@@ -8,20 +8,18 @@
 
 ### Relax, Autopilot หรือตัวนับ pp ใช้ไม่ได้ {id=patcher-features}
 
-Somtum Patcher เพิ่มคะแนน Relax และ Autopilot ตัวนับ pp แบบเรียลไทม์ และตัวเลือกของมันเองให้ osu!(stable) โดยแก้เกมขณะที่เกมทำงานอยู่ แต่ละครั้งที่ osu! อัปเดต โค้ดที่มันแก้อาจย้ายที่ไป ทำให้บางเวอร์ชันมีฟีเจอร์ที่เปิดไม่ติด คุณอาจไม่เห็นคะแนน Relax/Autopilot ไม่เห็นตัวนับ pp หรือเห็นข้อความว่าฟีเจอร์ถูกปิดสำหรับ osu! เวอร์ชันของคุณ
+ถ้าคุณยังเปิด `osu!` ตัวปกติผ่าน Somtum Patcher รุ่นเก่าที่เลิกใช้แล้ว ให้เปลี่ยนมาติดตั้ง **[Somtum Client](/wiki/Stable_client)** (`Stable` หรือ `Cutting Edge`) ในแท็บ **Stable** ของ **Somtum Launcher** แทน เพราะลีดเดอร์บอร์ด Relax/Autopilot และตัวนับ pp สดถูกฝังมากับ Somtum Client โดยตรงแล้ว ไม่พังตามอัปเดตของ `osu!` อีกต่อไป
 
-**ลองใช้ release stream แบบ cuttingedge** ใน osu! เปิด **Options → General → Updates** ตั้ง **Release stream** เป็น **Cutting Edge** ปล่อยให้ osu! อัปเดต ปิดเกม แล้วเปิดใหม่ผ่าน Somtum Patcher หรือ Somtum Launcher ถ้ายังไม่ได้ บอกเราใน [Discord](https://discord.gg/U6Ztb3mRyz) ว่าคุณใช้ osu! เวอร์ชันไหน (ดูได้ที่ **Options → General → Updates**) และฟีเจอร์ไหนที่หายไป
+### `osu!(stable)` ค้าง จอดำ หรือปิดไม่ได้หลังเปิดเกม {id=patcher-freeze}
 
-### osu! ค้าง จอดำ หรือปิดไม่ได้หลังเปิดเกม {id=patcher-freeze}
-
-1. ปิด osu! จาก Task Manager (**Ctrl + Shift + Esc** แล้วกด **End task** ที่ osu!)
-2. ดาวน์โหลด Somtum Patcher เวอร์ชันล่าสุดจาก[หน้าดาวน์โหลด](/home/download) หรือปล่อยให้ Somtum Launcher อัปเดตตัวเอง
-3. เปิด osu! ใหม่ผ่าน Patcher
-4. ยังค้างอยู่? ลองใช้ [release stream แบบ cuttingedge](#patcher-features) แล้วบอกเราใน [Discord](https://discord.gg/U6Ztb3mRyz)
+1. ปิด `osu!` จาก Task Manager (**Ctrl + Shift + Esc** แล้วกด **End task**)
+2. ถ้าคุณยังใช้ Somtum Patcher รุ่นเก่าอยู่ ให้เปลี่ยนมาติดตั้ง **[Somtum Client](/wiki/Stable_client)** จาก **Somtum Launcher** หรือ[หน้าดาวน์โหลด](/home/download) เพราะอาการค้างตอนเปิดเกมเกิดจากการฉีด DLL ขณะรัน ซึ่ง Somtum Client ไม่ใช้วิธีนั้นแล้ว
+3. ปล่อยให้ Somtum Client หรือ Somtum Launcher อัปเดตเป็นเวอร์ชันล่าสุดแล้วเปิดใหม่
+4. ยังติดปัญหาอยู่? แจ้งเราใน [Discord](https://discord.gg/U6Ztb3mRyz) พร้อมแนบไฟล์ log (**Settings → Export logs** ใน Somtum Launcher)
 
 ### แอนตี้ไวรัสหรือ Windows บล็อกการดาวน์โหลด หรือลบไฟล์ไป {id=antivirus}
 
-ไฟล์ของเรา**ไม่ได้เซ็นโค้ด (code-signed)** การเซ็นมีค่าใช้จ่ายมากกว่า 11,000 บาทต่อปี ซึ่งมากเกินไปสำหรับเซิร์ฟเวอร์ชุมชนที่เล่นฟรี เมื่อไม่มีลายเซ็น Windows และแอนตี้ไวรัสจึงไม่รู้จักเรา และอาจเตือน บล็อก หรือกักกัน **Somtum Launcher**, **Somtum Patcher**, ระบบกันโกงของเรา (`pkms.dll`), ตัวติดตั้ง **TumThai** หรือ**ไคลเอนต์รุ่นเก่า** แอนตี้ไวรัสบางตัว (รวมถึง Windows Defender) ยังเข้าใจผิดว่าเครื่องมือที่แก้เกมขณะทำงาน เช่น Patcher และระบบกันโกง เป็นอันตรายด้วย
+ไฟล์ของเรา**ไม่ได้เซ็นโค้ด (code-signed)** การเซ็นมีค่าใช้จ่ายมากกว่า 11,000 บาทต่อปี ซึ่งมากเกินไปสำหรับเซิร์ฟเวอร์ชุมชนที่เล่นฟรี เมื่อไม่มีลายเซ็น Windows และแอนตี้ไวรัสจึงไม่รู้จักเรา และอาจเตือน บล็อก หรือกักกัน **Somtum Launcher**, **Somtum Client**, ระบบกันโกงของเรา (`pkms.dll`), ตัวติดตั้ง **TumThai** หรือ**ไคลเอนต์รุ่นเก่า**
 
 **"Windows protected your PC"** (SmartScreen) ตอนเปิดไฟล์: คลิก **More info** แล้วคลิก **Run anyway**
 
@@ -41,7 +39,7 @@ Somtum Patcher เพิ่มคะแนน Relax และ Autopilot ตั�
 
 ![หน้าต่าง Windows Security: "Part of this app has been blocked. Some features of somtum-launcher may not work because we can't confirm who published pkms_injector.exe that the app tried to load."](img/smart-app-control-blocked.png "Smart App Control บล็อกบางส่วนของ Somtum Launcher")
 
-อัปเดตความปลอดภัยล่าสุดของ Windows บล็อกแอปที่ไม่ได้เซ็นโค้ดโดยค่าเริ่มต้น ผ่านฟีเจอร์ชื่อ **Smart App Control** ไฟล์ของเรา[ไม่ได้เซ็น](#antivirus) จึงมีผลกับ**ทุกโปรแกรมของ somtum**: TumThai, ไคลเอนต์รุ่นเก่า และ osu!(stable) ที่เปิดผ่าน Somtum Patcher หรือ Somtum Launcher ชื่อไฟล์ในหน้าต่างอาจต่างไปจากรูป
+อัปเดตความปลอดภัยล่าสุดของ Windows บล็อกแอปที่ไม่ได้เซ็นโค้ดโดยค่าเริ่มต้น ผ่านฟีเจอร์ชื่อ **Smart App Control** ไฟล์ของเรา[ไม่ได้เซ็น](#antivirus) จึงมีผลกับ**ทุกโปรแกรมของ somtum**: TumThai, Somtum Client, Somtum Launcher และไคลเอนต์รุ่นเก่า ชื่อไฟล์ในหน้าต่างอาจต่างไปจากรูป
 
 Smart App Control ไม่มีรายการแอปที่อนุญาต [ข้อยกเว้นในแอนตี้ไวรัส](#antivirus) จึงช่วยไม่ได้ และจะไม่มีปุ่ม **Run anyway** ถ้าจะเล่น ต้องปิดมัน:
 
@@ -55,7 +53,7 @@ Smart App Control ปกป้องทั้งเครื่อง ไม่�
 
 ### ReShade หรือโปรแกรม shader อื่น ๆ {id=reshade}
 
-ไม่อนุญาต เพราะโปรแกรมเหล่านี้วางไฟล์ `opengl32.dll`, `d3d9.dll` หรือ `dxgi.dll` ของตัวเองไว้ข้าง `osu!.exe` แบบเดียวกับที่โปรแกรมโกงบางตัวใช้ ลบไฟล์นั้นออกจากโฟลเดอร์ osu! (ดู[การเล่นกับ Somtum Patcher](/wiki/FAQ#somtum-patcher))
+ไม่อนุญาต เพราะโปรแกรมเหล่านี้วางไฟล์ `opengl32.dll`, `d3d9.dll` หรือ `dxgi.dll` ของตัวเองไว้ข้าง `osu!.exe` แบบเดียวกับที่โปรแกรมโกงบางตัวใช้ ลบไฟล์นั้นออกจากโฟลเดอร์ Somtum Client (ดู[การเล่นกับ Somtum Client](/wiki/FAQ#somtum-patcher))
 
 ### Linux (Wine): osu! ปิดตัวเองตอนกำลังเปิด {id=wine}
 

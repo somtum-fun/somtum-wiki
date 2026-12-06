@@ -53,13 +53,13 @@ You can log in, chat, spectate and play multiplayer, but **score submission neve
 
 ## My antivirus or Windows warns about your downloads {id=antivirus}
 
-Our downloads aren't code-signed: signing them would cost us upwards of 300€ a year, which is too much for a free community server. So Windows may show "Windows protected your PC" (click **More info**, then **Run anyway**), and antiviruses may block or remove the Somtum Launcher, the Somtum Patcher, `pkms.dll`, TumThai or our old clients by mistake. Add an exception for their folders: see [My antivirus or Windows blocks a download](/wiki/Help_centre/Common_problems#antivirus) for the steps. Only do this for files from our [download page](/home/download).
+Our downloads aren't code-signed: signing them would cost us upwards of 300€ a year, which is too much for a free community server. So Windows may show "Windows protected your PC" (click **More info**, then **Run anyway**), and antiviruses may block or remove the Somtum Launcher, Somtum Client, `pkms.dll`, TumThai or our old clients by mistake. Add an exception for their folders: see [My antivirus or Windows blocks a download](/wiki/Help_centre/Common_problems#antivirus) for the steps. Only do this for files from our [download page](/home/download).
 
 ## How do I make an account? {id=registration}
 
 Make it in the game: open TumThai or osu!(stable) on somtum.fun and register there, not on the website. Then sign in to this website with the same name and password.
 
-New here and not set up yet? You can also make your account from osu!(stable) started with `-devserver somtum.fun`, or from another lazer client pointed at somtum.fun. Keep in mind that **you can't submit any scores** until you play on our official builds: TumThai, or osu!(stable) through the Somtum Launcher (or the Somtum Patcher), or one of our legacy clients. See [How do I connect?](#how-do-i-connect)
+New here and not set up yet? You can also make your account from osu!(stable) started with `-devserver somtum.fun`, or from another lazer client pointed at somtum.fun. Keep in mind that **you can't submit any scores** until you play on our official builds: TumThai, [Somtum Client](/wiki/Stable_client) (or through the Somtum Launcher), or one of our legacy clients. See [How do I connect?](#how-do-i-connect)
 
 You can have **one account**. Sign-ups through a VPN, proxy, Tor or a hosting network are blocked, and each network can make one account every 24 hours. See [Can't create an account?](/wiki/Help_centre#registration) for every sign-up error and how to fix it, or email [accounts@somtum.fun](mailto:accounts@somtum.fun).
 
@@ -99,9 +99,9 @@ So a play on an unranked map that gave you nothing *was* submitted; it just does
 A score is really not submitted only when:
 
 - **Your TumThai is out of date.** Update it from the [download page](/home/download) (an installed TumThai updates itself).
-- **Your Somtum Patcher or legacy client is out of date or damaged.** Get it again from the [download page](/home/download) or the Somtum Launcher. The game usually tells you why; see [Error messages](#errors).
+- **Your Somtum Client or legacy client is out of date or damaged.** Let Somtum Client update in-game, or get it again from the [download page](/home/download) or the Somtum Launcher. The game usually tells you why; see [Error messages](#errors).
 - **The beatmap isn't on the server**, for example a map you made yourself and never submitted.
-- **You connected another way** than the Somtum Launcher, the Somtum Patcher, TumThai or our legacy clients (for example `-devserver`, your own modded client, g0v0 or LazerAuthlibInjection). See [How do I connect?](#how-do-i-connect)
+- **You connected another way** than Somtum Client, the Somtum Launcher, TumThai or our legacy clients (for example `-devserver`, retired Somtum Patcher, your own modded client, g0v0 or LazerAuthlibInjection). See [How do I connect?](#how-do-i-connect)
 
 If your account is restricted, your scores are still saved, but they're hidden from everyone else: only you can see them (see [Restrictions & appeals](/legal/en/Restrictions)).
 
@@ -109,16 +109,16 @@ If your account is restricted, your scores are still saved, but they're hidden f
 
 Read [Restrictions & appeals](/legal/en/Restrictions). If you think it's a mistake, email [support@somtum.fun](mailto:support@somtum.fun).
 
-## Playing with the Somtum Patcher {id=somtum-patcher}
+## Playing with Somtum Client (`osu!(stable)`) {id=somtum-patcher}
 
-The Somtum Patcher launches osu!(stable) on somtum.fun and keeps the session fair. While it is running:
+[Somtum Client](/wiki/Stable_client) runs `osu!(stable)` on somtum.fun with our anti-cheat built in (replacing the retired Somtum Patcher). While playing:
 
-- **Don't run memory readers or cheat tools** (Cheat Engine, osu! trainers, pattern scanners, timing-rate hacks, auto-clickers, replay editors and the like). The Patcher watches osu!'s memory and process handles for them, and if it sees one your score will be refused and your account can be restricted.
-- **Don't attach a debugger to osu!.exe.** The Patcher treats debuggers as tamper. If you're just curious, close the debugger before launching.
-- **Overlays like Discord, MSI Afterburner or RivaTuner are fine.** The Patcher only flags programs that read or write osu!'s own memory.
+- **Don't run memory readers or cheat tools** (Cheat Engine, osu! trainers, pattern scanners, timing-rate hacks, auto-clickers, replay editors and the like; for stream overlays, use our whitelisted [tosu or gosumemory builds](/wiki/Tools)). Our anti-cheat watches osu!'s memory and process handles for unauthorized tools, and if it sees one your score will be refused and your account can be restricted.
+- **Don't attach a debugger to osu!.exe.** Debuggers are treated as tamper. If you're just curious, close the debugger before launching.
+- **Overlays like Discord, MSI Afterburner or RivaTuner are fine.** Only programs that read or write osu!'s own memory are flagged.
 - **Streaming and recording software are fine** (OBS, ShadowPlay, NVIDIA/AMD overlay). They don't touch the game.
 - **Tablet drivers are fine** (OpenTabletDriver, Wacom, Huion, XP-Pen), but some OpenTabletDriver filters and plugins aren't allowed. See [Tablet filters](/wiki/Rules/Tablet_filters).
-- **ReShade and other shader injectors aren't allowed**, and neither is anything else you add to the osu! folder. ReShade works by putting its own `opengl32.dll`, `d3d9.dll` or `dxgi.dll` next to `osu!.exe`, the same way some cheats load. With one of those files there, your scores aren't submitted. Delete it and start osu! again. Any other DLL that isn't part of osu! counts as cheating.
+- **ReShade and other shader injectors aren't allowed**, and neither is anything else you add to the Somtum Client folder. ReShade works by putting its own `opengl32.dll`, `d3d9.dll` or `dxgi.dll` next to `osu!.exe`, the same way some cheats load. With one of those files there, your scores aren't submitted. Delete it and start the game again. Any other DLL that isn't part of Somtum Client counts as cheating.
 
 If you weren't using any of those and your score was still refused, email [support@somtum.fun](mailto:support@somtum.fun) from your account's email with your username and roughly when you played, and we'll look into it.
 

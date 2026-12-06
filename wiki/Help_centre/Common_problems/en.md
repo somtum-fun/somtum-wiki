@@ -8,20 +8,18 @@ Quick fixes for the problems players run into most. For a message the game shows
 
 ### Relax, Autopilot or the pp counter don't work {id=patcher-features}
 
-The Somtum Patcher adds Relax and Autopilot scores, the live pp counter and its own options to osu!(stable) by changing the game while it runs. Each osu! update can move the code it changes, so on some builds a feature doesn't switch on. You might see no Relax/Autopilot scores, no pp counter, or a message that a feature has been disabled for your osu! build.
+If you were still launching stock `osu!` through the retired Somtum Patcher, switch to **[Somtum Client](/wiki/Stable_client)** (`Stable` or `Cutting Edge`) on the **Stable** tab of **Somtum Launcher**: Relax/Autopilot leaderboards and the live pp counter are built directly into Somtum Client so `osu!` updates no longer break them.
 
-**Try the cuttingedge release stream.** In osu!, open **Options → General → Updates**, set **Release stream** to **Cutting Edge**, let osu! update, close it, and start it again from the Somtum Patcher or the Somtum Launcher. If it still doesn't work, tell us on [Discord](https://discord.gg/U6Ztb3mRyz) which osu! version you're on (it's shown under **Options → General → Updates**) and which feature is missing.
+### `osu!(stable)` freezes, shows a black screen, or won't close after starting {id=patcher-freeze}
 
-### osu! freezes, shows a black screen, or won't close after starting {id=patcher-freeze}
-
-1. Close osu! from Task Manager (**Ctrl + Shift + Esc**, then **End task** on osu!).
-2. Get the newest Somtum Patcher from the [download page](/home/download), or let the Somtum Launcher update itself.
-3. Start osu! again from the Patcher.
-4. Still freezing? Try the [cuttingedge release stream](#patcher-features), and tell us on [Discord](https://discord.gg/U6Ztb3mRyz).
+1. Close `osu!` from Task Manager (**Ctrl + Shift + Esc**, then **End task**).
+2. If you were still using Somtum Patcher, install **[Somtum Client](/wiki/Stable_client)** from the **Somtum Launcher** or [download page](/home/download) — runtime DLL injection was the #1 cause of startup freezes, and Somtum Client runs without an injector.
+3. Let Somtum Client or Somtum Launcher update to the latest build and launch again.
+4. Still stuck? Tell us on [Discord](https://discord.gg/U6Ztb3mRyz) with your logs (**Settings → Export logs** in Somtum Launcher).
 
 ### My antivirus or Windows blocks a download, or removed a file {id=antivirus}
 
-Our downloads aren't **code-signed**. Signing them would cost us upwards of 300€ a year, which is too much for a free community server. Without a signature, Windows and antiviruses don't know us, so they may warn about, block or quarantine the **Somtum Launcher**, the **Somtum Patcher**, our anti-cheat (`pkms.dll`), **TumThai's** installer or our **old clients**. Some antiviruses (Windows Defender among them) also flag tools that change a running game, such as the Patcher and the anti-cheat, by mistake.
+Our downloads aren't **code-signed**. Signing them would cost us upwards of 300€ a year, which is too much for a free community server. Without a signature, Windows and antiviruses don't know us, so they may warn about, block or quarantine the **Somtum Launcher**, **Somtum Client**, our anti-cheat (`pkms.dll`), **TumThai's** installer or our **old clients**.
 
 **"Windows protected your PC"** (SmartScreen) when you open a download: click **More info**, then **Run anyway**.
 
@@ -41,7 +39,7 @@ Only do this for files from our [download page](/home/download) (dl.somtum.fun):
 
 ![A Windows Security popup: "Part of this app has been blocked. Some features of somtum-launcher may not work because we can't confirm who published pkms_injector.exe that the app tried to load."](img/smart-app-control-blocked.png "Smart App Control blocking part of the Somtum Launcher")
 
-Recent Windows security updates block apps that aren't code-signed by default, through a feature called **Smart App Control**. Ours [aren't signed](#antivirus), so this affects **every somtum build**: TumThai, the old clients, and osu!(stable) with the Somtum Patcher or the Somtum Launcher. The file named in the popup can differ.
+Recent Windows security updates block apps that aren't code-signed by default, through a feature called **Smart App Control**. Ours [aren't signed](#antivirus), so this affects **every somtum build**: TumThai, Somtum Client, Somtum Launcher and the old clients. The file named in the popup can differ.
 
 Smart App Control has no list of allowed apps, so an [antivirus exception](#antivirus) doesn't help here, and **Run anyway** doesn't appear. To play, you need to turn it off:
 
@@ -55,7 +53,7 @@ Smart App Control protects your whole PC, not just the game, so keep your other 
 
 ### ReShade or another shader tool {id=reshade}
 
-They aren't allowed: they put their own `opengl32.dll`, `d3d9.dll` or `dxgi.dll` next to `osu!.exe`, the way some cheats load. Delete that file from your osu! folder (see [Playing with the Somtum Patcher](/wiki/FAQ#somtum-patcher)).
+They aren't allowed: they put their own `opengl32.dll`, `d3d9.dll` or `dxgi.dll` next to `osu!.exe`, the way some cheats load. Delete that file from your Somtum Client folder (see [Playing with Somtum Client](/wiki/FAQ#somtum-patcher)).
 
 ### Linux (Wine): osu! closes while starting {id=wine}
 

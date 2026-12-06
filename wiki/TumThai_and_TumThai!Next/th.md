@@ -17,7 +17,7 @@
 | **หน้าสรุปผล (Results)** | `osu!lazer`, `osu!stable`, **Spotlight**, **Torii-style** และ **Rev 11** (ค่าเริ่มต้น `Automatic`) | `osu!lazer`, `osu!stable`, **Spotlight**, **Torii-style** และ **Rev 11** (ค่าเริ่มต้น `Automatic`) |
 | **osu!droid และรูลเซ็ตเสริม** | รองรับ (PC, Mac และ Android) | รองรับ (PC, Mac และ Android) |
 | **ซิงก์กับ lazer และ fork อื่น** | รองรับ (`osu!lazer`, Tachyon, Torii, g0v0 ฯลฯ) | รองรับ (`osu!lazer`, Tachyon, Torii, g0v0 ฯลฯ) |
-| **ดูคนเล่น `osu!(stable)` (Spectate)** | รองรับ | รองรับ |
+| **ดูคนเล่น `osu!(stable)` (Spectate)** | รองรับ (เซิร์ฟเวอร์ TomYum เช่น somtum.fun) | รองรับ (เซิร์ฟเวอร์ TomYum เช่น somtum.fun) |
 | **แพลตฟอร์ม** | Windows, Linux, macOS (Apple Silicon และ Intel), Android | Windows, Linux, macOS (Apple Silicon และ Intel), Android |
 
 ## เลือกตัวไหนดี? {id=which-one}

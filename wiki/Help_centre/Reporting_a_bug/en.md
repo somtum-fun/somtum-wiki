@@ -16,7 +16,7 @@ For a cheater or a rude player, use the report button instead (see [Help centre]
 1. **What happened**, and what you expected to happen instead.
 2. **How to make it happen again**, step by step, if you can.
 3. **When it happened** (the date and time, and your time zone): we look for it in the server's logs.
-4. **Which client and version**: TumThai or TumThai!Next (shown at the bottom of Settings), osu!(stable) with the Somtum Patcher (the Patcher's version, and osu!'s under **Options → General → Updates**), or which old client (for example b20130606.1).
+4. **Which client and version**: TumThai or TumThai!Next (shown at the bottom of Settings), [Somtum Client](/wiki/Stable_client) (`osu!(stable)`, shown under **Options → General → Updates**), or which old client (for example b20130606.1).
 5. **Your system**: Windows (which version), Linux (which distribution, and if you use Wine), macOS or Android.
 6. **Your username**, and the link to the beatmap or score if it's about one.
 7. **Logs**, for a crash or a client problem (see [below](#logs)). A screenshot or a short video helps too.
@@ -36,9 +36,9 @@ The zip holds the launcher's log, what the games logged, TumThai's own logs, osu
 
 TumThai always keeps logs. In TumThai, open **Settings → General** and press **Export logs**: a zip of them is saved for you to send. **Open TumThai folder** in the same place shows them too, in the `logs` folder.
 
-### osu!(stable) with the Somtum Patcher {id=logs-stable}
+### Somtum Client (`osu!(stable)`) {id=logs-stable}
 
-The Somtum Patcher writes `patcher.log` in the `Logs` folder inside your osu! folder. Send that file, or use the launcher's [Export logs](#logs-launcher), which includes it.
+Somtum Client writes its logs inside the `Logs` folder in your Somtum Client folder. Send those files, or use the launcher's [Export logs](#logs-launcher), which collects them automatically.
 
 ### Old clients (2008 to 2015) {id=logs-legacy}
 

@@ -30,11 +30,22 @@ TumThai ไม่ได้เซ็นด้วยใบรับรองนั
 
 คำสั่ง `xattr -cr` ลบเฉพาะสถานะการดาวน์โหลดของแอปตัวนั้นตัวเดียว ไม่ได้ปิดระบบความปลอดภัยอื่นของ macOS ถ้าคุณดาวน์โหลดไฟล์ `.app` ตัวใหม่จากหน้าเว็บมาลงซ้ำ ค่อยรันคำสั่งนี้อีกครั้ง
 
+### หมายเหตุสำหรับผู้ใช้อุปกรณ์ Apple (`macOS`, `iPhone`, `iPad`) {id=apple}
+
+ปัจจุบันทีมพัฒนาของเรายังไม่มีเครื่อง Mac, iPhone หรือ iPad สำหรับทดสอบจริงด้วยตัวเองมากเท่าฝั่ง Windows, Linux และ Android:
+
+- **macOS:** เล่นได้ทั้งบนชิป Apple Silicon และ Intel หลังจากรันคำสั่ง `xattr -cr` สั้น ๆ ด้านบนก่อนเปิดครั้งแรก
+- **iPhone / iPad (iOS / iPadOS):** ต้องติดตั้งผ่านการ sideload บิลด์แบบไม่เป็นทางการ
+
+ถ้าคุณเล่น somtum.fun บนอุปกรณ์ Apple แล้วเจอบั๊ก เกมเด้ง หรือภาพเพี้ยน ฝาก[แจ้งรายงานบั๊ก](/wiki/Help_centre/Reporting_a_bug)ให้เราด้วย เพราะการแก้ไขฝั่ง Apple อาศัยข้อมูลจากผู้เล่นเป็นหลักในตอนนี้!
+
 <!-- TODO(owner-image): macOS Gatekeeper dialog + Terminal showing xattr -cr /Applications/TumThai.app -->
 
 ## บน Android {id=android}
 
-ติดตั้งไฟล์ APK จาก[หน้าดาวน์โหลด](/home/download) ได้ทั้ง TumThai และ TumThai!Next ทั้งสองตัวรองรับ [osu!droid](/wiki/osu!droid) และ[รูลเซ็ตเสริม](/wiki/Custom_rulesets)
+ติดตั้งไฟล์ APK จาก[หน้าดาวน์โหลด](/home/download) ได้ทั้ง TumThai และ TumThai!Next ทั้งสองตัวรองรับ [osu!droid](/wiki/osu!droid) และ[รูลเซ็ตเสริม](/wiki/Custom_rulesets) โดยทีมพัฒนาของเรา (**::lily::{ user=10 }** และ **::blueskychan_::{ user=2 }**) ทดสอบและปรับจูนประสิทธิภาพของ **TumThai!Next** บนมือถือจริงอย่างต่อเนื่อง ทั้ง **Samsung Galaxy Note 9** (Exynos 9810), **Samsung Galaxy A23 5G** (Snapdragon 695) และ **Google Pixel** (ชิป Tensor) รวมถึงคอมสเปกเริ่มต้น
+
+![TumThai!Next ทดสอบรันคู่กันบน Samsung Galaxy Note 9 และ Galaxy A23 5G](img/mobile-devices-testing.jpg "ทดสอบประสิทธิภาพ TumThai!Next บนมือถือ Android เครื่องจริง (Samsung Galaxy Note 9 และ Galaxy A23 5G)")
 
 คะแนนจะไม่ถูกส่งขณะที่เปิด **บริการการเข้าถึงพิเศษ (Accessibility service)** ทิ้งไว้ (เพราะแอปช่วยกดอัตโนมัติใช้ช่องทางนี้) ถ้ามีแอปเปิดอยู่ TumThai จะบอกชื่อแอปบนหน้าจอ ให้เข้าไปปิดใน **การตั้งค่า (Settings) → การช่วยเหลือการเข้าถึง (Accessibility)** ของเครื่อง แล้วการส่งคะแนนจะกลับมาทำงานทันที
 

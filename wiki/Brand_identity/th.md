@@ -39,7 +39,7 @@
 | :-- | :-- |
 | **somtum.fun**, **Somtum.fun!**, **Somtum** | osu!somtum |
 | **TumThai** (osu!lazer เวอร์ชันของเรา) | osu!tumthai |
-| **Somtum Launcher**, **Somtum Patcher** | osu!somtum launcher, osu!somtum patcher |
+| **Somtum Client**, **Somtum Launcher** | osu!somtum client, osu!somtum launcher |
 
 เมื่อต้องอธิบายว่า somtum.fun คืออะไร: *somtum.fun เป็นเซิร์ฟเวอร์ส่วนตัวของเกม osu! ที่แฟน ๆ ดูแลกันเอง ไม่มีส่วนเกี่ยวข้องกับ ppy Pty Ltd osu! เป็นเครื่องหมายการค้าของ ppy Pty Ltd*
 

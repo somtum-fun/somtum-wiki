@@ -8,7 +8,7 @@ osu!dan คือชุด**คอร์ส**สำหรับ osu!mania: แ�
 
 การเล่นจะนับเป็น**การผ่าน (clear)** ก็ต่อเมื่อครบทุกข้อ:
 
-- **osu!mania** ใน **osu!(stable)** (osu! ปัจจุบันผ่าน Somtum Patcher หรือไคลเอนต์รุ่นเก่าที่แพตช์แล้วตั้งแต่กลางปี 2013 ขึ้นไป) หรือใน **TumThai** (osu!lazer ของเรา) พร้อมม็อด Classic: ดู[ด้านล่าง](#lazer)
+- **osu!mania** ใน **[Somtum Client](/wiki/Stable_client)** (`osu!(stable)` หรือไคลเอนต์รุ่นเก่าที่แพตช์แล้วตั้งแต่กลางปี 2013 ขึ้นไป) หรือใน **TumThai** (osu!lazer ของเรา) พร้อมม็อด Classic: ดู[ด้านล่าง](#lazer)
 - **ห้ามหยุดเกม** LimeBot จะดูคุณเล่นระหว่างเล่นแมพในคอร์ส (จะเห็นข้อความ "LimeBot is spectating") เพื่อให้รู้ว่าคุณหยุดหรือไม่
 - **ความแม่นยำ:** 96% ขึ้นไป หรือ 95% สำหรับคอร์ส intro ใช้ค่าความแม่นยำที่เกมแสดง ทศนิยมสองตำแหน่ง
 - **เฉพาะม็อดที่อนุญาต:** Mirror, Hidden, Fade In, Flashlight, Hard Rock, Double Time และ Nightcore เว้นแต่คอร์สจะกำหนดเป็นอย่างอื่น
@@ -27,7 +27,7 @@ osu!dan คือชุด**คอร์ส**สำหรับ osu!mania: แ�
 | *it needs 96% accuracy* | เล่นใหม่ให้แม่นยำขึ้น |
 | *it wasn't played in osu!mania* | เล่นคอร์สในโหมด osu!mania ไม่ใช่แปลงเป็นโหมดอื่น |
 | *LimeBot couldn't watch the play* | คุณเริ่มแมพก่อนที่ LimeBot จะเริ่มดูได้ หรือการเชื่อมต่อหลุด เล่นใหม่อีกครั้ง |
-| *this osu! version can't be watched for pauses* | รุ่นก่อนพฤษภาคม 2013 ดูการหยุดเกมไม่ได้ ใช้ Somtum Patcher หรือไคลเอนต์ที่แพตช์แล้วรุ่นที่ใหม่กว่าจาก[หน้าดาวน์โหลด](/home/download) |
+| *this osu! version can't be watched for pauses* | รุ่นก่อนพฤษภาคม 2013 ดูการหยุดเกมไม่ได้ ใช้ [Somtum Client](/wiki/Stable_client) หรือไคลเอนต์รุ่นเก่าที่ใหม่กว่าจาก[หน้าดาวน์โหลด](/home/download) |
 
 ## คำสั่งแชท {id=commands}
 

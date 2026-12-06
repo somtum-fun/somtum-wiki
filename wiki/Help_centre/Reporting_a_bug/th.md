@@ -16,7 +16,7 @@
 1. **เกิดอะไรขึ้น** และคุณคาดว่าควรเกิดอะไรแทน
 2. **ทำให้เกิดซ้ำได้อย่างไร** ทีละขั้น ถ้าทำได้
 3. **เกิดเมื่อไร** (วันที่ เวลา และเขตเวลาของคุณ) เราจะหาใน log ของเซิร์ฟเวอร์
-4. **ไคลเอนต์และเวอร์ชัน**: TumThai หรือ TumThai!Next (แสดงที่ด้านล่างของ Settings), osu!(stable) กับ Somtum Patcher (เวอร์ชันของ Patcher และของ osu! ที่ **Options → General → Updates**) หรือไคลเอนต์รุ่นเก่ารุ่นไหน (เช่น b20130606.1)
+4. **ไคลเอนต์และเวอร์ชัน**: TumThai หรือ TumThai!Next (แสดงที่ด้านล่างของ Settings), [Somtum Client](/wiki/Stable_client) (`osu!(stable)` ดูเวอร์ชันได้ที่ **Options → General → Updates**) หรือไคลเอนต์รุ่นเก่ารุ่นไหน (เช่น b20130606.1)
 5. **ระบบของคุณ**: Windows (เวอร์ชันไหน), Linux (distribution ไหน และใช้ Wine หรือไม่), macOS หรือ Android
 6. **ชื่อผู้ใช้ของคุณ** และลิงก์ของบีทแมพหรือคะแนน ถ้าเกี่ยวข้อง
 7. **ไฟล์ log** สำหรับการแครชหรือปัญหาของไคลเอนต์ (ดู[ด้านล่าง](#logs)) ภาพหน้าจอหรือวิดีโอสั้น ๆ ก็ช่วยได้
@@ -36,9 +36,9 @@
 
 TumThai เก็บ log ไว้เสมอ ใน TumThai เปิด **Settings → General** แล้วกด **Export logs** ระบบจะบันทึกไฟล์ zip ให้คุณส่ง ปุ่ม **Open TumThai folder** ที่เดียวกันจะแสดงไฟล์เหล่านั้นในโฟลเดอร์ `logs`
 
-### osu!(stable) กับ Somtum Patcher {id=logs-stable}
+### Somtum Client (`osu!(stable)`) {id=logs-stable}
 
-Somtum Patcher เขียน `patcher.log` ในโฟลเดอร์ `Logs` ภายในโฟลเดอร์ osu! ส่งไฟล์นั้นมา หรือใช้ [Export logs](#logs-launcher) ของ launcher ซึ่งรวมไฟล์นี้ไว้แล้ว
+Somtum Client เขียนไฟล์ log ไว้ในโฟลเดอร์ `Logs` ภายในโฟลเดอร์ของ Somtum Client ส่งไฟล์เหล่านั้นมา หรือใช้ปุ่ม [Export logs](#logs-launcher) ของ launcher ซึ่งรวบรวมให้โดยอัตโนมัติ
 
 ### ไคลเอนต์รุ่นเก่า (2008 ถึง 2015) {id=logs-legacy}
 

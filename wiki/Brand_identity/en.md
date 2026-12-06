@@ -39,7 +39,7 @@ Call us what you like: **somtum.fun**, **Somtum.fun!**, **Somtum** or **somtum**
 | :-- | :-- |
 | **somtum.fun**, **Somtum.fun!**, **Somtum** | osu!somtum |
 | **TumThai** (our version of osu!lazer) | osu!tumthai |
-| **Somtum Launcher**, **Somtum Patcher** | osu!somtum launcher, osu!somtum patcher |
+| **Somtum Client**, **Somtum Launcher** | osu!somtum client, osu!somtum launcher |
 
 When you need to say what somtum.fun is: *somtum.fun is a fan-run private server for the osu! game. It is not affiliated with ppy Pty Ltd. osu! is a trademark of ppy Pty Ltd.*
 

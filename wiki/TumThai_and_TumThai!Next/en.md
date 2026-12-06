@@ -17,7 +17,7 @@ You can install either one (or switch between them) in the **Somtum Launcher** o
 | **Results screens** | `osu!lazer`, `osu!stable`, **Spotlight**, **Torii-style** and **Rev 11** (`Automatic` default) | `osu!lazer`, `osu!stable`, **Spotlight**, **Torii-style** and **Rev 11** (`Automatic` default) |
 | **osu!droid & custom rulesets** | Yes (PC, Mac & Android) | Yes (PC, Mac & Android) |
 | **Lazer & fork sync** | Yes (`osu!lazer`, Tachyon, Torii, g0v0, …) | Yes (`osu!lazer`, Tachyon, Torii, g0v0, …) |
-| **Spectating `osu!(stable)` players** | Yes | Yes |
+| **Spectating `osu!(stable)` players** | Yes (TomYum servers like somtum.fun) | Yes (TomYum servers like somtum.fun) |
 | **Platforms** | Windows, Linux, macOS (Apple Silicon & Intel), Android | Windows, Linux, macOS (Apple Silicon & Intel), Android |
 
 ## Which one should I pick? {id=which-one}

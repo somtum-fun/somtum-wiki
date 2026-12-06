@@ -5,14 +5,14 @@ somtum.fun เป็นเซิร์ฟเวอร์ osu! ส่วนตั
 ## มีอะไรใช้งานได้บ้าง {id=what-works}
 
 - **เล่นแรงก์และได้ pp:** คะแนน lazer ได้ pp จากระบบคำนวณคะแนนของ osu! เอง เหมือนบน osu.ppy.sh (รวมถึงม็อด Classic `CL`) ดู [Performance points](/wiki/Performance_points)
-- **มัลติเพลเยอร์ ดูคนอื่นเล่น (spectate) และแชท** ร่วมกับผู้เล่นทุกคนบนเซิร์ฟเวอร์ รวมถึงดูคนเล่น `osu!(stable)` จากใน TumThai (**Settings → Online → Show osu!(stable) players**) และดูกลับกันได้ด้วย
+- **มัลติเพลเยอร์ ดูคนอื่นเล่น (spectate) และแชท** ร่วมกับผู้เล่นทุกคนบนเซิร์ฟเวอร์ รวมถึงดูคนเล่น `osu!(stable)` จากใน TumThai (**Settings → Online → Show osu!(stable) players**) และดูกลับกันได้ด้วย *(หมายเหตุ: การดูผู้เล่น `osu!(stable)` จากฝั่ง lazer ใช้ได้เฉพาะบนเซิร์ฟเวอร์ที่ใช้ TomYum เช่น somtum.fun เท่านั้น)*
 - **รีเพลย์** ทั้งบนหน้าเว็บและในเกม พร้อมหน้าสรุปผลแบบ **Spotlight**, **Torii-style**, **Rev 11** และ **`osu!stable`** รวมถึง**ธีมหน้าตา osu!(stable)** ซึ่งเลือกดูตัวอย่างและตั้งค่าได้ตั้งแต่หน้า **First-Run Setup** (หรือเปิดใหม่ได้ทุกเมื่อที่ **Settings → General → Run setup wizard…**)
 - **Relax และ Autopilot** มี pp และตารางอันดับแยกของตัวเอง ดู [Relax และ Autopilot](/wiki/Relax_and_Autopilot)
 - **[osu!droid](/wiki/osu!droid)** (`DR`) โหมดจอสัมผัสแบบคิดอันดับสำหรับมือถือและแท็บเล็ต พร้อมลีดเดอร์บอร์ดและอันดับแยก
 - **[รูลเซ็ตเสริม](/wiki/Custom_rulesets)** เช่น sentakki, Tau และ Rush! พร้อมระดับดาวและ pp จาก [Pla-ra](https://github.com/somtum-fun/plara)
 - **[ภารกิจรายวัน (Daily challenge)](/wiki/Daily_challenge)**
 
-![Settings -> Online -> Show osu!(stable) players (experimental) ใน TumThai!Next](img/stable-spectate-setting.jpg "เปิด Show osu!(stable) players ใน Settings → Online เพื่อดูรายชื่อและกด spectate ผู้เล่นฝั่ง stable จากใน TumThai")
+![Settings -> Online -> Show osu!(stable) players (experimental) ใน TumThai!Next](img/stable-spectate-setting.jpg "เปิด Show osu!(stable) players ใน Settings → Online เพื่อดูรายชื่อและกด spectate ผู้เล่นฝั่ง stable จากใน TumThai (เฉพาะเซิร์ฟเวอร์ที่ใช้ TomYum)")
 
 ## เริ่มต้นใช้งาน {id=getting-started}
 
@@ -39,11 +39,15 @@ somtum.fun เป็นเซิร์ฟเวอร์ osu! ส่วนตั
 
 `osu!lazer` ทางการเชื่อมต่อได้เฉพาะ `osu.ppy.sh` เท่านั้น ส่วน TumThai ตั้งค่ามาสำหรับ somtum.fun และผ่านการยืนยันจากระบบกันโกงของเราเพื่อให้ส่งคะแนนได้ คุณยังชี้ไคลเอนต์ lazer ตัวอื่นมาเพื่อแชทหรือเล่นมัลติเพลเยอร์ได้ (ดู[การเชื่อมต่อด้วยไคลเอนต์ lazer ตัวอื่น](/wiki/FAQ#other-lazer-clients)) แต่คะแนนจะไม่ถูกส่ง
 
-ถ้าคุณเปิดเซิร์ฟเวอร์ [TomYum](https://github.com/somtum-fun/TomYum-OSS) เอง หรืออยากทดสอบเซิร์ฟเวอร์ส่วนตัวของ `osu!lazer` ที่อื่น ใน TumThai ยังบันทึกโปรไฟล์เซิร์ฟเวอร์ภายนอกได้ที่ **Settings → Server → Connection → Enable connecting external server (non-somtum.fun)** แล้วสลับกลับมาเป็น `Default (somtum.fun)` ได้ทุกเมื่อ (โดยจะยังบล็อก `osu.ppy.sh` ไว้)
-
-![Settings -> Server -> Connection -> Enable connecting external server ใน TumThai!Next](img/external-server-setting.jpg "การตั้งค่าโปรไฟล์เซิร์ฟเวอร์ส่วนตัวภายนอกใน Settings → Server → Connection")
-
 TumThai มีสองสายอัปเดต: **TumThai** (สายหลักที่นิ่ง อัปเดตตาม lazer ทางการบน `.NET 10`) และ **TumThai!Next** (ตามโค้ดล่าสุดของ lazer บน `.NET 11` พร้อมพรีเซ็ตประสิทธิภาพ ทดสอบเครื่อง 5 วินาที ปรับสเกลภาพ และจัดการความร้อนบนมือถือ) ดูตารางเปรียบเทียบได้ที่หน้า [TumThai และ TumThai!Next](/wiki/TumThai_and_TumThai!Next)
+
+## การเชื่อมต่อ TumThai ไปยังเซิร์ฟเวอร์ส่วนตัวอื่น {id=external-server}
+
+ถ้าคุณเปิดเซิร์ฟเวอร์ [TomYum](https://github.com/somtum-fun/TomYum-OSS) เอง หรืออยากลองเชื่อมต่อเซิร์ฟเวอร์ส่วนตัวของ `osu!lazer` ที่อื่น ให้เปิด **Settings → Server → Connection** ติ๊กเปิด **Enable connecting external server (non-somtum.fun)** แล้วบันทึกโปรไฟล์เซิร์ฟเวอร์ไว้ได้เลย (`osu.ppy.sh` จะยังถูกบล็อกไว้) และสลับกลับมาเป็น `Default (somtum.fun)` ได้ทุกเมื่อ
+
+> **ข้อควรทราบเมื่อเล่นบนเซิร์ฟเวอร์ส่วนตัวอื่น:** การล็อกอินเข้าเซิร์ฟเวอร์ส่วนตัวอื่น (เช่น `g0v0`, `Torii` และอื่น ๆ) ผ่าน TumThai อาจทำให้ส่งคะแนนไม่ได้ หรือไม่มีฟีเจอร์เฉพาะของเซิร์ฟเวอร์นั้น เพราะแต่ละเซิร์ฟเวอร์มีข้อกำหนดด้านไคลเอนต์และระบบกันโกงไม่เหมือนกัน ถ้าต้องการเล่นแบบส่งคะแนนบนเซิร์ฟเวอร์อื่น แนะนำให้ดูไคลเอนต์ของเซิร์ฟเวอร์นั้นจากหน้าเว็บไซต์ของเขาโดยตรง นอกจากนี้ฟีเจอร์ **Show osu!(stable) players** จะใช้งานได้เฉพาะกับเซิร์ฟเวอร์ที่ใช้ TomYum เช่น somtum.fun เท่านั้น
+
+![Settings -> Server -> Connection -> Enable connecting external server ใน TumThai!Next](img/external-server-setting.jpg "การเพิ่มโปรไฟล์เซิร์ฟเวอร์ส่วนตัวภายนอกใน Settings → Server → Connection")
 
 ## เพิ่มเติม {id=more}
 

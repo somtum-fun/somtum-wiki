@@ -8,7 +8,7 @@ See every course, its maps and who has cleared it on the [osu!dan page](/communi
 
 A play counts as a **clear** only when all of these are true:
 
-- **osu!mania**, in **osu!(stable)** (today's osu! through the Somtum Patcher, or one of our patched old clients from mid-2013 on) or in **TumThai** (our osu!lazer) with the Classic mod: see [below](#lazer).
+- **osu!mania**, in **[Somtum Client](/wiki/Stable_client)** (`osu!(stable)`, or one of our patched old clients from mid-2013 on) or in **TumThai** (our osu!lazer) with the Classic mod: see [below](#lazer).
 - **No pausing.** LimeBot spectates you while you play a course map (you'll see "LimeBot is spectating"), so it can tell if you pause.
 - **Accuracy:** 96% or more, or 95% for intro courses. The accuracy is the one the game shows you, to two decimals.
 - **Only allowed mods:** Mirror, Hidden, Fade In, Flashlight, Hard Rock, Double Time and Nightcore, unless a course says otherwise.
@@ -27,7 +27,7 @@ In osu!(stable), it's still a **normal score**: it stays on the leaderboard and 
 | *it needs 96% accuracy* | Play again for higher accuracy. |
 | *it wasn't played in osu!mania* | Play the course in osu!mania, not converted to another mode. |
 | *LimeBot couldn't watch the play* | You started the map before LimeBot could start watching, or lost connection. Play it again. |
-| *this osu! version can't be watched for pauses* | Builds from before May 2013 can't be watched. Use the Somtum Patcher or a newer patched client from the [download page](/home/download). |
+| *this osu! version can't be watched for pauses* | Builds from before May 2013 can't be watched. Use [Somtum Client](/wiki/Stable_client) or a newer legacy client from the [download page](/home/download). |
 
 ## Chat commands {id=commands}
 

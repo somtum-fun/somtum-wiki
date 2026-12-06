@@ -30,11 +30,22 @@ To clear that flag once:
 
 `xattr -cr` only clears the download flag on that single app; it doesn't turn off macOS security for anything else. Run it again if you download a new `.app` zip from the website.
 
+### A note for Apple users (`macOS`, `iPhone`, `iPad`) {id=apple}
+
+Right now, nobody on our dev team owns a Mac, iPhone or iPad, so we can't test Apple hardware hands-on as much as Windows, Linux and Android:
+
+- **macOS:** builds run natively on Apple Silicon and Intel after the one-line `xattr -cr` command above.
+- **iPhone / iPad (iOS / iPadOS):** requires sideloading an unofficial build.
+
+If you play somtum.fun on any Apple device and run into a bug, crash or rendering quirk, please [report it to us](/wiki/Help_centre/Reporting_a_bug) — Apple fixes rely on player reports for now!
+
 <!-- TODO(owner-image): macOS Gatekeeper dialog + Terminal showing xattr -cr /Applications/TumThai.app -->
 
 ## On Android {id=android}
 
-Install the APK from the [download page](/home/download) for either TumThai or TumThai!Next. Both support [osu!droid](/wiki/osu!droid) and [custom rulesets](/wiki/Custom_rulesets).
+Install the APK from the [download page](/home/download) for either TumThai or TumThai!Next. Both support [osu!droid](/wiki/osu!droid) and [custom rulesets](/wiki/Custom_rulesets), and our developers (**::lily::{ user=10 }** and **::blueskychan_::{ user=2 }**) actively test and tune **TumThai!Next** on real mid-range and older phones — including the **Samsung Galaxy Note 9** (Exynos 9810), **Samsung Galaxy A23 5G** (Snapdragon 695), and **Google Pixel** (Tensor) — alongside low-end PCs.
+
+![TumThai!Next running side-by-side on Samsung Galaxy Note 9 and Galaxy A23 5G](img/mobile-devices-testing.jpg "Testing TumThai!Next on real Android hardware (Samsung Galaxy Note 9 & Galaxy A23 5G)")
 
 Scores aren't submitted while an **accessibility service** is turned on (auto-tappers use them). If one is active, TumThai shows its name on screen — turn that service off in Android's **Settings → Accessibility**, and score submission turns back on right away.
 

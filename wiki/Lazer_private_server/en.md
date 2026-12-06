@@ -5,14 +5,14 @@ somtum.fun is a free osu! private server with full lazer support, open to player
 ## What works {id=what-works}
 
 - **Ranked play and pp:** lazer plays get pp from osu!'s own score processor, as on osu.ppy.sh (including Classic `CL`). See [Performance points](/wiki/Performance_points).
-- **Multiplayer, spectating and chat** with every somtum.fun player — including spectating `osu!(stable)` players from TumThai (**Settings → Online → Show osu!(stable) players**) and the other way round.
+- **Multiplayer, spectating and chat** with every somtum.fun player — including spectating `osu!(stable)` players from TumThai (**Settings → Online → Show osu!(stable) players**) and the other way round *(note: watching `osu!(stable)` players from lazer only works on TomYum-based servers such as somtum.fun)*.
 - **Replays**, on score pages and in the game, plus **Spotlight**, **Torii-style**, **Rev 11** and **`osu!stable`** results screens and an **osu!(stable) theme** — all selectable during **First-Run Setup** (or anytime via **Settings → General → Run setup wizard…**).
 - **Relax and Autopilot**, with their own pp and rankings. See [Relax and Autopilot](/wiki/Relax_and_Autopilot).
 - **[osu!droid](/wiki/osu!droid)** (`DR`), ranked touch play on phones and tablets with its own leaderboards and rankings.
 - **[Custom rulesets](/wiki/Custom_rulesets)** such as sentakki, Tau and Rush!, with star ratings and pp via [Pla-ra](https://github.com/somtum-fun/plara).
 - **[Daily challenge](/wiki/Daily_challenge)** rooms.
 
-![Settings -> Online -> Show osu!(stable) players (experimental) in TumThai!Next](img/stable-spectate-setting.jpg "Turn on Show osu!(stable) players in Settings → Online to see and spectate stable players from TumThai")
+![Settings -> Online -> Show osu!(stable) players (experimental) in TumThai!Next](img/stable-spectate-setting.jpg "Turn on Show osu!(stable) players in Settings → Online to see and spectate stable players from TumThai (TomYum-based servers only)")
 
 ## Getting started {id=getting-started}
 
@@ -39,11 +39,15 @@ Open **Settings → Maintenance → osu!lazer & forks** (or pick **Share with os
 
 Official `osu!lazer` only connects to `osu.ppy.sh`. TumThai is set up for somtum.fun and verified by our anti-cheat so your scores count. You can point another lazer client here for chat or multiplayer (see [Connecting with another lazer client](/wiki/FAQ#other-lazer-clients)), but its scores won't submit.
 
-If you run your own [TomYum](https://github.com/somtum-fun/TomYum-OSS) server or want to test another `osu!lazer` private server, you can also save custom server profiles in TumThai under **Settings → Server → Connection → Enable connecting external server (non-somtum.fun)** and switch back to `Default (somtum.fun)` anytime (`osu.ppy.sh` stays blocked).
-
-![Settings -> Server -> Connection -> Enable connecting external server in TumThai!Next](img/external-server-setting.jpg "Optional external private server profiles in Settings → Server → Connection")
-
 TumThai comes in two streams: **TumThai** (steady, follows official lazer releases on `.NET 10`) and **TumThai!Next** (tracks newest lazer master on `.NET 11`, with our performance presets, 5-second benchmark, render scaling and mobile heat tuning). Compare them on [TumThai and TumThai!Next](/wiki/TumThai_and_TumThai!Next).
+
+## Connecting TumThai to another private server {id=external-server}
+
+If you host your own [TomYum](https://github.com/somtum-fun/TomYum-OSS) server or want to try another `osu!lazer` private server, open **Settings → Server → Connection**, turn on **Enable connecting external server (non-somtum.fun)**, and save a custom server profile (`osu.ppy.sh` stays blocked). You can switch back to `Default (somtum.fun)` at any time.
+
+> **Note on other private servers:** logging into another `osu!` private server (such as `g0v0`, `Torii`, and others) through TumThai may disable score submission or lack server-specific features, because each private server has its own client and anti-cheat requirements. If you want your scores to submit on another private server, check that server's own website for its official client. Also note that **Show osu!(stable) players** only works on TomYum-based servers like somtum.fun.
+
+![Settings -> Server -> Connection -> Enable connecting external server in TumThai!Next](img/external-server-setting.jpg "Saving an external private server profile in Settings → Server → Connection")
 
 ## More {id=more}
 

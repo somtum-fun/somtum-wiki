@@ -10,7 +10,7 @@ somtum.fun เป็นเซิร์ฟเวอร์ส่วนตัวข
 - **Relax และ Autopilot:** มี pp ลีดเดอร์บอร์ด และอันดับของตัวเอง
 - **รูลเซ็ตเสริม:** เล่น Sentakki, Tau, Rush!, Soyokaze และอื่น ๆ ใน TumThai
 - **เพิ่มเติม:** คอร์ส [osu!dan](/wiki/osu!dan), [ภารกิจรายวัน](/wiki/Daily_challenge), [แมพประจำวัน](/wiki/Map_of_the_day) และเหรียญที่ชุมชนขอเพิ่ม
-- **ระบบกันโกง:** คะแนนจะนับเมื่อเล่นผ่าน TumThai, Somtum Launcher, Somtum Patcher หรือไคลเอนต์เก่าของเราเท่านั้น
+- **ระบบกันโกง:** คะแนนจะนับเมื่อเล่นผ่าน TumThai, [Somtum Client](/wiki/Stable_client) (หรือเปิดผ่าน Somtum Launcher) หรือไคลเอนต์เก่าของเราเท่านั้น
 - **ฟรีตลอดไป**
 
 ## เริ่มเล่น {id=getting-started}
