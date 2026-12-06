@@ -16,7 +16,7 @@ somtum.fun is a free osu! private server with full lazer support, open to player
 
 ## Getting started {id=getting-started}
 
-1. Download **TumThai** or **TumThai!Next** from the [download page](/home/download) (Windows, Linux, macOS and Android). On Windows and Linux, the **Somtum Launcher** can install and update either stream for you. On macOS, see [removing the quarantine warning](/wiki/Lazer_private_server/Platforms#macos).
+1. Download **TumThai** or **TumThai!Next** from the [download page](/home/download) (Windows, Linux, macOS and Android). On Windows and Linux, the **Somtum Launcher** can install and update either stream for you. On macOS, see the [macOS quarantine workaround](/wiki/Lazer_private_server/Platforms#macos).
 2. Start TumThai and create your account in the game (not on the website), or sign in if you already play here. Having trouble registering? Check [Can't create an account?](/wiki/Help_centre#registration).
 3. Play! TumThai updates itself whenever a new build comes out.
 

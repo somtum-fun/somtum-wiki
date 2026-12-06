@@ -14,7 +14,7 @@ TumThai runs on both **Apple Silicon** (M1 and newer) and **Intel** Macs. Pick t
 
 TumThai isn't signed with an Apple developer certificate (that costs money every year, and we'd rather spend it on the server). Because of that, the first time you open it, macOS says **"TumThai" is damaged and can't be opened** or **can't be opened because Apple cannot check it for malicious software**. It isn't damaged: macOS puts a quarantine flag on every app downloaded from a browser that Apple hasn't notarized.
 
-To clear that flag once:
+One-time workaround to clear that flag:
 
 1. Unzip the download and drag **TumThai** (or **TumThai!Next**) into **Applications**.
 2. Open **Terminal** (Applications → Utilities).
@@ -34,7 +34,7 @@ To clear that flag once:
 
 Right now, nobody on our dev team owns a Mac, iPhone or iPad, so we can't test Apple hardware hands-on as much as Windows, Linux and Android:
 
-- **macOS:** builds run natively on Apple Silicon and Intel after the one-line `xattr -cr` command above.
+- **macOS:** builds run natively on Apple Silicon and Intel using the one-line `xattr -cr` workaround above.
 - **iPhone / iPad (iOS / iPadOS):** requires sideloading an unofficial build.
 
 If you play somtum.fun on any Apple device and run into a bug, crash or rendering quirk, please [report it to us](/wiki/Help_centre/Reporting_a_bug) — Apple fixes rely on player reports for now!
@@ -44,6 +44,8 @@ If you play somtum.fun on any Apple device and run into a bug, crash or renderin
 ## On Android {id=android}
 
 Install the APK from the [download page](/home/download) for either TumThai or TumThai!Next. Both support [osu!droid](/wiki/osu!droid) and [custom rulesets](/wiki/Custom_rulesets), and TumThai!Next includes mobile performance presets, separate menu and gameplay render scaling, and thermal management for mid-range and older Android phones.
+
+> **Workaround when upgrading from an older TumThai APK:** because our original Android APK signing key was lost, newer TumThai and TumThai!Next APKs are signed with a new key under the same package ID (`fun.somtum.tumthai`). If Android says *"App not installed as package conflicts with an existing package"*, open your old TumThai install to export any local skins or unsubmitted beatmaps first, uninstall the old app once, and then install the new APK from the [download page](/home/download). Future updates will install normally after that.
 
 Scores aren't submitted while an **accessibility service** is turned on (auto-tappers use them). If one is active, TumThai shows its name on screen — turn that service off in Android's **Settings → Accessibility**, and score submission turns back on right away.
 

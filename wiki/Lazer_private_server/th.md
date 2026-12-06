@@ -16,7 +16,7 @@ somtum.fun เป็นเซิร์ฟเวอร์ osu! ส่วนตั
 
 ## เริ่มต้นใช้งาน {id=getting-started}
 
-1. ดาวน์โหลด **TumThai** หรือ **TumThai!Next** จาก[หน้าดาวน์โหลด](/home/download) (มีทั้ง Windows, Linux, macOS และ Android) บน Windows และ Linux ใช้ **Somtum Launcher** ติดตั้งและอัปเดตให้ได้เลย ส่วนบน macOS ดู[วิธีปลดล็อกคำเตือนตอนเปิดครั้งแรก](/wiki/Lazer_private_server/Platforms#macos)
+1. ดาวน์โหลด **TumThai** หรือ **TumThai!Next** จาก[หน้าดาวน์โหลด](/home/download) (มีทั้ง Windows, Linux, macOS และ Android) บน Windows และ Linux ใช้ **Somtum Launcher** ติดตั้งและอัปเดตให้ได้เลย ส่วนบน macOS ดู[วิธีแก้คำเตือนกักกันแอป (workaround) ตอนเปิดครั้งแรก](/wiki/Lazer_private_server/Platforms#macos)
 2. เปิด TumThai แล้วสมัครบัญชีในตัวเกม (ไม่ใช่บนหน้าเว็บ) หรือล็อกอินถ้ามีบัญชีอยู่แล้ว ถ้าสมัครไม่ผ่าน ดูวิธีแก้ที่[สมัครบัญชีไม่ได้?](/wiki/Help_centre#registration)
 3. เริ่มเล่นได้เลย TumThai จะอัปเดตตัวเองเมื่อมีเวอร์ชันใหม่
 
