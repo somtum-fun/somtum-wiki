@@ -33,19 +33,23 @@ tumthai.exe --tournament
 - **Stable** เหมาะสำหรับใช้คู่กับ **[tosu](/wiki/Tools#tosu)** (`v4.26.3-somtum.1` ขึ้นไป) สำหรับทำสตรีมโอเวอร์เลย์
 - **Cutting Edge** รองรับการเขียนไฟล์ `ipc-state.txt`, `ipc-scores.txt` และ `ipc-channel.txt` เพิ่มเติมเผื่อโอเวอร์เลย์ของคุณอ่านข้อมูลจากไฟล์ IPC
 
-### 2. สร้างไฟล์ `tournament.cfg` ในโฟลเดอร์ `osu!` ของคุณ {id=setup}
+### 2. ล็อกอินปกติก่อนหนึ่งครั้งโดยติ๊ก "Remember username" และ "Remember password" {id=sign-in}
+
+ก่อนเปิดโหมดทัวร์นาเมนต์ ให้เปิด **Somtum Client** แบบปกติก่อนหนึ่งครั้ง ล็อกอินบัญชี somtum.fun โดยติ๊กเลือก **Remember username** และ **Remember password** แล้วปิดเกม หน้าต่างผู้เล่นทุกบานที่ tournament manager เปิดขึ้นมาจะใช้ข้อมูลล็อกอินที่จำไว้นี้ให้อัตโนมัติ
+
+### 3. สร้างไฟล์ `tournament.cfg` ในโฟลเดอร์ `osu!` ของคุณ {id=setup}
 
 Somtum Client อ่านไฟล์ `tournament.cfg` (รวมถึงโฟลเดอร์สกิน `tournament/`) จาก **โฟลเดอร์ `osu!` ที่ใช้ร่วมกัน** ซึ่งเป็นโฟลเดอร์เดียวกับที่เก็บ `Songs` และ `Skins` ของคุณ การเก็บไว้ที่นี่ทำให้เวลาอัปเดตหรือติดตั้ง Somtum Client ใหม่ ค่าตั้งทัวร์นาเมนต์จะไม่หาย
 
-สร้างไฟล์ `tournament.cfg` ในโฟลเดอร์ `osu!` ของคุณ (ดูตัวเลือกทั้งหมดได้ใน[คู่มือ osu!tourney ของ osu!](https://osu.ppy.sh/wiki/osu!_tournament_client/osu!tourney)) ตัวอย่างเช่น:
+สร้างไฟล์ `tournament.cfg` ในโฟลเดอร์ `osu!` ของคุณ (แม้เป็นไฟล์ว่างก็เปิดโหมดทัวร์นาเมนต์ได้ — ดูตัวเลือกทั้งหมดได้ใน[หน้า Setup ของ osu!tourney](https://osu.ppy.sh/wiki/en/osu!_tournament_client/osu!tourney/Setup)) ตัวอย่างเช่น:
 
 ```ini
+acronym = STC
 TeamSize = 2
-Username = your_somtum_username
-Password = your_somtum_password
+Height = 720
 ```
 
-### 3. เปิดใช้งาน tournament client {id=start}
+### 4. เปิดใช้งาน tournament client {id=start}
 
 1. กดเปิด **Somtum Client** จาก Somtum Launcher (หรือรัน `somtum-stable.exe` โดยตรง)
 2. เมื่อมีไฟล์ `tournament.cfg` อยู่ Somtum Client จะเข้าสู่โหมด tournament manager และเปิดหน้าต่างผู้เล่น (`somtum-stable.exe -spectateclient ...`) ให้อัตโนมัติ (รองรับสูงสุด 16 หน้าต่างต่อหนึ่งบัญชี)

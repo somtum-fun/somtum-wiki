@@ -33,19 +33,23 @@ Install **Somtum Client** from the **Stable** tab of the Somtum Launcher (or the
 - **Stable** works great when pairing with **[tosu](/wiki/Tools#tosu)** (`v4.26.3-somtum.1+`) for stream overlays.
 - **Cutting Edge** also writes `osu!`'s `ipc-state.txt`, `ipc-scores.txt`, and `ipc-channel.txt` files if your overlay reads text IPC files.
 
-### 2. Create `tournament.cfg` in your `osu!` folder {id=setup}
+### 2. Sign in once with "Remember username" and "Remember password" {id=sign-in}
+
+Before turning on tournament mode, launch **Somtum Client** normally once, sign in to your somtum.fun account with **Remember username** and **Remember password** ticked, and close the game. Every player window the tournament manager spawns logs in automatically with those saved credentials.
+
+### 3. Create `tournament.cfg` in your `osu!` folder {id=setup}
 
 Somtum Client reads `tournament.cfg` (and any `tournament/` skin elements) from your **shared `osu!` folder** — the same folder where your `Songs` and `Skins` live. Keeping it there means updating or reinstalling Somtum Client never overwrites your tournament setup.
 
-Create `tournament.cfg` in your `osu!` folder (see [osu!'s tournament client guide](https://osu.ppy.sh/wiki/osu!_tournament_client/osu!tourney) for all options), for example:
+Create `tournament.cfg` in your `osu!` folder (even an empty `tournament.cfg` enables tournament mode — see [osu!tourney Setup](https://osu.ppy.sh/wiki/en/osu!_tournament_client/osu!tourney/Setup) for all options), for example:
 
 ```ini
+acronym = STC
 TeamSize = 2
-Username = your_somtum_username
-Password = your_somtum_password
+Height = 720
 ```
 
-### 3. Launch the tournament client {id=start}
+### 4. Launch the tournament client {id=start}
 
 1. Start **Somtum Client** from the Somtum Launcher (or run `somtum-stable.exe` directly).
 2. Because `tournament.cfg` is present, Somtum Client starts in tournament manager mode and spawns the player spectator windows (`somtum-stable.exe -spectateclient ...`), up to 16 windows per account.
