@@ -1,73 +1,62 @@
 # Tournament client
 
-tournament client แสดงผู้เล่นทุกคนในแมตช์มัลติเพลเยอร์เคียงกันสำหรับสตรีม มีสองแบบ: ของ TumThai และของ osu!(stable) ทั้งสองใช้บัญชี somtum.fun ของคุณ
+Tournament client ใช้แสดงหน้าจอของผู้เล่นทุกคนในห้องมัลติเพลเยอร์เคียงกันสำหรับถ่ายทอดสดการแข่งขัน บน somtum.fun คุณเลือกใช้ได้ทั้ง **TumThai** (`osu!lazer`) และ **Somtum Client** (`osu!(stable)`) โดยทั้งคู่เชื่อมต่อเข้า somtum.fun โดยตรง ไม่ต้องใส่ `-devserver` และไม่ต้องตั้งค่า Fiddler หรือพร็อกซีใด ๆ
 
-## TumThai {id=tumthai}
+## สิทธิ์การเข้าดูห้องแข่ง & กรรมการ (Referee) {id=permissions}
 
-tournament client ของ TumThai ใช้บน somtum.fun ได้เลย เปิด TumThai ด้วย `--tournament`:
+บัญชีที่ใช้ล็อกอินใน tournament client เพื่อติดตามห้องแข่งจะต้องเป็นหนึ่งในข้อต่อไปนี้:
 
-```
+- ถูกเพิ่มเป็น **กรรมการ (referee)** ของห้องนั้น (`!mp addref <ชื่อผู้ใช้>` ในเกมหรือผ่าน IRC)
+- เป็น **โฮสต์ (host)** หรือผู้เล่นที่อยู่ในห้องนั้น หรือ
+- เป็นสมาชิกกลุ่ม **Tournament Committee (`TC`)** หรือ **ทีมงาน (staff)**
+
+หากคุณจัดทัวร์นาเมนต์บน somtum.fun และต้องการยศ `TC` ทักแจ้งทีมงานได้ใน [Discord](https://discord.gg/U6Ztb3mRyz) ของเรา
+
+## TumThai (`osu!lazer`) {id=tumthai}
+
+Tournament client ในตัวของ TumThai ใช้งานกับ somtum.fun ได้ทันที เพียงเปิด TumThai (หรือ TumThai!Next) พร้อมพารามิเตอร์ `--tournament`:
+
+```sh
 tumthai.exe --tournament
 ```
 
-บน Windows สร้าง shortcut ไปที่ `tumthai.exe` แล้วเติม ` --tournament` ท้าย target ได้ มันใช้เซิร์ฟเวอร์เดียวกับเกม จึงไม่ต้องตั้งค่าอะไรเพิ่ม วิธีใช้อยู่ใน [wiki ของ osu!](https://osu.ppy.sh/wiki/osu!_tournament_client)
+บน Windows สามารถสร้าง shortcut ไปยัง `tumthai.exe` แล้วเติม ` --tournament` ต่อท้ายช่อง **Target** ได้เลย วิธีใช้งาน การตั้งค่าสายแข่ง (`bracket.json`) และการสลับฉากดูได้จาก[คู่มือ tournament client ของ osu!](https://osu.ppy.sh/wiki/osu!_tournament_client)
 
-## osu!(stable) {id=osu-stable}
+## Somtum Client (`osu!(stable)`) {id=osu-stable}
 
-tournament client ของ osu!(stable) เปิดหน้าต่างเกมหนึ่งหน้าต่างต่อผู้เล่นหนึ่งคน มันเปิดหน้าต่างเหล่านั้นเอง โดยไม่มี `-devserver somtum.fun` ที่ปกติใช้เปิด osu! หน้าต่างเหล่านั้นจึงจะเชื่อมต่อ osu! แทนที่จะเป็นเรา จนกว่า patcher ของเราจะทำให้ได้ ให้ส่งมันมาที่ somtum.fun ด้วย [Fiddler Classic](https://www.telerik.com/fiddler/fiddler-classic) เครื่องมือฟรีบน Windows ที่เปลี่ยนปลายทางของคำขอเว็บในคอมของคุณได้
+เนื่องจาก **[Somtum Client](/wiki/Stable_client)** (`somtum-stable.exe`) สร้างมาเพื่อเชื่อมต่อกับ somtum.fun โดยเฉพาะ ทั้งหน้าต่างควบคุมหลักและหน้าต่างผู้เล่นทุกบานที่โปรแกรมเปิดแยกออกมาจะเชื่อมต่อเข้า somtum.fun ให้อัตโนมัติ **ไม่ต้องใส่ `-devserver` และไม่ต้องใช้ Fiddler อีกต่อไป**
 
-::: alert-warning
-ระหว่างที่ Fiddler ทำงานด้วยกฎนี้ **ทุกอย่างในคอมที่ไปที่ ppy.sh จะไปที่ somtum.fun แทน** รวมถึงเว็บไซต์ osu! ในเบราว์เซอร์ เปิดเฉพาะตอนใช้ tournament client และปิดเมื่อเลิกใช้
-:::
+### 1. เลือกสายอัปเดต (Stream) {id=stream}
 
-::: alert-warning
-**Discord:** ระหว่างที่ Fiddler เปิดอยู่ อย่าเข้าเซิร์ฟเวอร์ใหม่หรือทำอะไรสำคัญบน Discord (เช่น เปลี่ยนการตั้งค่าบัญชี อีเมล หรือรหัสผ่าน หรือซื้ออะไร) Fiddler ส่งข้อมูลทั้งหมดของ Discord ผ่านตัวมันเอง และ Discord อาจมองว่าเป็นบัญชีที่ถูกแฮกแล้ว**แบนบัญชี** แชทเสียงและข้อความปกติใช้ได้ ปิด Fiddler ก่อนถ้าต้องทำอย่างอื่นบน Discord
-:::
+ติดตั้ง **Somtum Client** จากแท็บ **Stable** ใน Somtum Launcher (หรือจาก[หน้าดาวน์โหลด](/home/download)):
 
-### 1. ตั้งค่า Fiddler {id=set-up-fiddler}
+- **Stable** เหมาะสำหรับใช้คู่กับ **[tosu](/wiki/Tools#tosu)** (`v4.26.3-somtum.1` ขึ้นไป) สำหรับทำสตรีมโอเวอร์เลย์
+- **Cutting Edge** รองรับการเขียนไฟล์ `ipc-state.txt`, `ipc-scores.txt` และ `ipc-channel.txt` เพิ่มเติมเผื่อโอเวอร์เลย์ของคุณอ่านข้อมูลจากไฟล์ IPC
 
-1. ดาวน์โหลดและติดตั้ง [Fiddler Classic](https://www.telerik.com/fiddler/fiddler-classic)
-2. เปิดโปรแกรม แล้วไปที่ **Tools → Options → HTTPS**
-3. ติ๊ก **Capture HTTPS CONNECTs** และ **Decrypt HTTPS traffic** กด **Yes** เมื่อ Windows ถามว่าจะเชื่อถือใบรับรองของ Fiddler หรือไม่
+### 2. สร้างไฟล์ `tournament.cfg` ในโฟลเดอร์ `osu!` ของคุณ {id=setup}
 
-ใบรับรองนี้ทำให้ Fiddler อ่านและเปลี่ยนคำขอ HTTPS ในคอมของคุณได้ ซึ่งจำเป็นต่อการส่งคำขอของ osu! มาที่เรา ทำแบบนี้บนคอมของคุณเองเท่านั้น
+Somtum Client อ่านไฟล์ `tournament.cfg` (รวมถึงโฟลเดอร์สกิน `tournament/`) จาก **โฟลเดอร์ `osu!` ที่ใช้ร่วมกัน** ซึ่งเป็นโฟลเดอร์เดียวกับที่เก็บ `Songs` และ `Skins` ของคุณ การเก็บไว้ที่นี่ทำให้เวลาอัปเดตหรือติดตั้ง Somtum Client ใหม่ ค่าตั้งทัวร์นาเมนต์จะไม่หาย
 
-### 2. เพิ่มกฎ {id=add-the-rule}
+สร้างไฟล์ `tournament.cfg` ในโฟลเดอร์ `osu!` ของคุณ (ดูตัวเลือกทั้งหมดได้ใน[คู่มือ osu!tourney ของ osu!](https://osu.ppy.sh/wiki/osu!_tournament_client/osu!tourney)) ตัวอย่างเช่น:
 
-1. ไปที่ **Rules → Customize Rules...** (หรือแท็บ **FiddlerScript**)
-2. หา `static function OnBeforeRequest(oSession: Session) {` แล้ววางโค้ดนี้ต่อจากบรรทัดนั้น:
-
-```js
-        if (oSession.RequestMethod != "CONNECT") {
-            var h = oSession.hostname.ToLower();
-            if (h == "ppy.sh" || h.EndsWith(".ppy.sh")) {
-                var newHost = h.Substring(0, h.Length - 6) + "somtum.fun";
-                oSession.utilCreateResponseAndBypassServer();
-                oSession.oResponse.headers.HTTPResponseCode = 307;
-                oSession.oResponse.headers.HTTPResponseStatus = "307 Temporary Redirect";
-                oSession.oResponse["Location"] = "https://" + newHost + oSession.PathAndQuery;
-                oSession.oResponse["Cache-Control"] = "no-cache";
-            }
-        }
+```ini
+TeamSize = 2
+Username = your_somtum_username
+Password = your_somtum_password
 ```
 
-3. บันทึก (**Ctrl+S**) Fiddler จะตรวจสคริปต์ตอนบันทึก
+### 3. เปิดใช้งาน tournament client {id=start}
 
-### 3. เปิด tournament client {id=start}
+1. กดเปิด **Somtum Client** จาก Somtum Launcher (หรือรัน `somtum-stable.exe` โดยตรง)
+2. เมื่อมีไฟล์ `tournament.cfg` อยู่ Somtum Client จะเข้าสู่โหมด tournament manager และเปิดหน้าต่างผู้เล่น (`somtum-stable.exe -spectateclient ...`) ให้อัตโนมัติ (รองรับสูงสุด 16 หน้าต่างต่อหนึ่งบัญชี)
+3. เลือกหรือเข้าห้อง `#mp_<id>` หลังจากได้รับสิทธิ์ผ่าน `!mp addref`
 
-1. ตรวจว่า Fiddler เปิดอยู่และกำลังดักข้อมูล (**File → Capture Traffic** หรือ **F12**)
-2. ตั้งค่า `tournament.cfg` ในโฟลเดอร์ osu! ตามปกติ (ดู [wiki ของ osu!](https://osu.ppy.sh/wiki/osu!_tournament_client))
-3. เปิด `osu!.exe` **โดยไม่ใส่** `-devserver` เมื่อ Fiddler ทำงานอยู่ osu! และทุกหน้าต่างที่มันเปิดจะเชื่อมต่อ somtum.fun
-4. ล็อกอินด้วยชื่อผู้ใช้และรหัสผ่าน somtum.fun
+### การสลับกลับไปเล่นโหมดปกติ {id=normal-play}
 
-### เมื่อใช้เสร็จ {id=when-done}
+ตราบใดที่ยังมีไฟล์ `tournament.cfg` อยู่ในโฟลเดอร์ `osu!` ทั้ง Somtum Client และ `osu!` ปกติจะเปิดเข้าโหมดทัวร์นาเมนต์เสมอ เมื่อถ่ายทอดสดเสร็จแล้ว ให้เปลี่ยนชื่อไฟล์เป็น `tournament.cfg.off` (หรือย้ายออกจากโฟลเดอร์ `osu!`) เพื่อกลับไปเล่นตามปกติ
 
-1. ปิด tournament client แล้วปิด Fiddler การปิด Fiddler จะทำให้การเชื่อมต่อของคอมกลับเป็นปกติ
-2. ถ้าจะไม่ใช้อีก ให้ลบใบรับรองของ Fiddler: **Tools → Options → HTTPS → Actions → Reset All Certificates**
+## สตรีมโอเวอร์เลย์ (Stream overlays) {id=overlays}
 
-## ปัญหา {id=problems}
+แนะนำให้ใช้ **[tosu](/wiki/Tools#tosu)** เวอร์ชันของ somtum.fun จากหน้า[เครื่องมือเสริม](/wiki/Tools) ซึ่งรองรับทั้ง `somtum-stable.exe` (รวมถึงโหมดหลายหน้าต่างของทัวร์นาเมนต์) และ TumThai พร้อมคำนวณค่า pp ตรงตามเซิร์ฟเวอร์ somtum.fun
 
-- **หน้าต่างขึ้นว่าเชื่อมต่อไม่ได้ หรือไปล็อกอิน osu! แทน** ตรวจว่า Fiddler เปิดอยู่และกำลังดักข้อมูล และเปิดการถอดรหัส HTTPS แล้ว
-- **เว็บไซต์ osu! หรือเกมอื่นใช้ไม่ได้ระหว่างเปิด Fiddler** นั่นคือผลของกฎ ปิด Fiddler เมื่อไม่ได้ใช้ tournament client
-
-ยังติดอยู่? ถามใน [Discord](https://discord.gg/U6Ztb3mRyz) ของเรา
+ติดปัญหาตรงไหน? ทักถามได้ใน [Discord](https://discord.gg/U6Ztb3mRyz) ของเรา
