@@ -45,11 +45,31 @@ TumThai ไม่ได้เซ็นด้วยใบรับรองนั
 
 ติดตั้งไฟล์ APK จาก[หน้าดาวน์โหลด](/home/download) ได้ทั้ง TumThai และ TumThai!Next ทั้งสองตัวรองรับ [osu!droid](/wiki/osu!droid) และ[รูลเซ็ตเสริม](/wiki/Custom_rulesets) โดย TumThai!Next มีพรีเซ็ตประสิทธิภาพสำหรับมือถือ การแยกสเกลความละเอียดระหว่างหน้าเมนูกับตอนเล่น และระบบคุมความร้อนสำหรับมือถือ Android ระดับกลางและรุ่นเก่า
 
-> **วิธีแก้เบื้องต้น (workaround) เมื่ออัปเดตทับแอป TumThai รุ่นเก่าบน Android ไม่ได้:** เนื่องจากคีย์เซ็นไฟล์ APK ตัวเก่าของเราสูญหาย ไฟล์ APK ของ TumThai และ TumThai!Next รุ่นใหม่จึงเปลี่ยนมาเซ็นด้วยคีย์ใหม่ภายใต้ชื่อแพ็กเกจเดิม (`fun.somtum.tumthai`) หากติดตั้งทับแล้ว Android แจ้งว่า *"App not installed as package conflicts with an existing package"* จะต้อง**ถอนการติดตั้งแอปตัวเก่าออก 1 ครั้ง**ก่อนติดตั้งไฟล์ APK ตัวใหม่จาก[หน้าดาวน์โหลด](/home/download) (บัญชี คะแนนออนไลน์ ค่า pp และแมพโปรดอยู่บนเซิร์ฟเวอร์ครบทุกอย่าง):
-> - **ถ้าต้องการเก็บบีทแมพ สกิน คอลเลกชัน และการตั้งค่าทั้งหมดไว้:** ตัวเกมบน Android ไม่มีปุ่มส่งออกบีทแมพทั้งหมดพร้อมกัน และการลบแอปจะล้างโฟลเดอร์ `Android/data/fun.somtum.tumthai/` ทิ้งไปด้วย ก่อนลบแอปให้เสียบสาย USB เข้ากับคอมพิวเตอร์ในโหมด **ถ่ายโอนไฟล์ (File transfer / MTP)** (หรือทำบนมือถือผ่านแอป **Files** ของระบบด้วย *Files by Marc* หรือใช้ **ZArchiver คู่กับ Shizuku**) เข้าไปที่ `Android/data/fun.somtum.tumthai/files/` แล้วคัดลอกไฟล์ **`client.realm`**, โฟลเดอร์ **`files/`** และไฟล์ **`*.ini`** (`game.ini`, `input.ini` ฯลฯ — ข้าม `cache/` กับ `AuthNative.so`) ไปเก็บพักไว้ก่อน จากนั้นถอนการติดตั้งแอปตัวเก่า ติดตั้งไฟล์ APK ตัวใหม่ **กดเข้าเกม 1 ครั้ง**เพื่อให้ระบบสร้างโฟลเดอร์แล้วปัดปิดแอปให้สนิท แล้วคัดลอก `client.realm`, `files/` และ `*.ini` กลับเข้าไปที่เดิม
-> - **ถ้าต้องการเก็บแค่สกินบนมือถือ (ไม่ต้องใช้คอม):** ไปที่ **Settings → Skin** เลือกสกิน กด **Export** แล้ว**รีบแตะแถบแจ้งเตือน `"Finished exporting..."` ทันที**เพื่อกดแชร์/บันทึกไฟล์ `.osk` ลงโฟลเดอร์ **Downloads** ก่อนลบแอป (หากปล่อยทิ้งไว้ใน `exports/` ของแอปจะถูกลบทิ้งตอนถอนการติดตั้ง)
->
-> หลังจากลงใหม่ครั้งนี้แล้ว การอัปเดตครั้งถัดไปจะติดตั้งทับได้ตามปกติ
+### วิธีแก้เบื้องต้น (workaround) เมื่ออัปเดตทับแอป TumThai รุ่นเก่าบน Android ไม่ได้ {id=android-workaround}
+
+เนื่องจากคีย์เซ็นไฟล์ APK ตัวเก่าของเราสูญหาย ไฟล์ APK ของ TumThai และ TumThai!Next รุ่นใหม่จึงเปลี่ยนมาเซ็นด้วยคีย์ใหม่ภายใต้ชื่อแพ็กเกจเดิม (`fun.somtum.tumthai`) หากติดตั้งทับแล้ว Android แจ้งว่า *"App not installed as package conflicts with an existing package"* จะต้อง**ถอนการติดตั้งแอปตัวเก่าแบบสะอาด 1 ครั้ง**ก่อนติดตั้งไฟล์ APK ตัวใหม่จาก[หน้าดาวน์โหลด](/home/download) (บัญชี คะแนนออนไลน์ ค่า pp และแมพโปรดอยู่บนเซิร์ฟเวอร์ครบทุกอย่าง)
+
+> **ข้อควรระวัง — ห้ามใช้ `adb shell pm uninstall -k` หรือติ๊ก *"Keep app data"* ใน Shizuku (*Install with Options*):** แฟล็ก `-k` จะทิ้งโฟลเดอร์ `/data/data/fun.somtum.tumthai` ที่ยังผูกอยู่กับใบรับรองคีย์ตัวเก่าไว้ ทำให้ลง APK ตัวใหม่ไม่ผ่านเหมือนเดิม (`INSTALL_FAILED_UPDATE_INCOMPATIBLE`) ให้สำรองข้อมูลใน `/sdcard/Android/data/fun.somtum.tumthai/files/` (ที่เก็บ `client.realm`, บีทแมพ, สกิน และการตั้งค่าทั้งหมด 100%) ออกมาก่อน แล้วลบแอปตามปกติแทน:
+
+- **วิธีที่ 1 — ทำบนมือถือด้วย `Shizuku` + `ZArchiver` (ไม่ต้องใช้คอม ใช้ได้บน Android 13–16):**
+  1. เปิด **Shizuku** (ผ่าน **Developer options → Wireless debugging**) แล้วเข้าไปตั้งค่าใน **ZArchiver → Settings → ROOT → Type of root access → Shizuku**
+  2. คัดลอกไฟล์ **`client.realm`**, โฟลเดอร์ **`files/`** และไฟล์ **`*.ini`** (ข้าม `cache/` กับ `AuthNative.so`) จาก `Android/data/fun.somtum.tumthai/files/` ออกไปพักไว้ที่ **`Download/tumthai-backup/`** *(ต้องวางไว้นอก `Android/data` เพราะ Android 13+ บล็อกการเปลี่ยนชื่อโฟลเดอร์เป็น `.bak` ข้างใน `Android/data`)*
+  3. ถอนการติดตั้งแอป TumThai ตัวเก่าตามปกติ (**ห้าม**ติ๊ก *"Keep app data"*), ติดตั้งไฟล์ APK ตัวใหม่ **กดเข้าเกม 1 ครั้ง**เพื่อให้ระบบสร้างโฟลเดอร์ใหม่ แล้วปัดปิดแอปให้สนิท
+  4. คัดลอก `client.realm`, `files/` และ `*.ini` กลับเข้าไปที่ `Android/data/fun.somtum.tumthai/files/` *(หรือจะคัดลอกโฟลเดอร์เดียวกันผ่านสาย USB โหมด `File transfer` / MTP ก็ได้)*
+- **วิธีที่ 2 — สั่งผ่าน `adb` จากคอมพิวเตอร์ (เร็วกว่าสาย USB โหมด MTP มาก):**
+  ```sh
+  adb shell mkdir -p /sdcard/Download/tumthai-backup
+  adb shell cp -rf /sdcard/Android/data/fun.somtum.tumthai/files/. /sdcard/Download/tumthai-backup/
+  adb shell rm -rf /sdcard/Download/tumthai-backup/cache /sdcard/Download/tumthai-backup/AuthNative.so
+  adb uninstall fun.somtum.tumthai
+  adb install TumThai.apk
+  adb shell monkey -p fun.somtum.tumthai 1 && sleep 5 && adb shell am force-stop fun.somtum.tumthai
+  adb shell cp -rf /sdcard/Download/tumthai-backup/. /sdcard/Android/data/fun.somtum.tumthai/files/
+  adb shell rm -rf /sdcard/Download/tumthai-backup
+  ```
+- **วิธีที่ 3 — เก็บเฉพาะสกินบนมือถือ (ไม่ต้องใช้แอปเสริม):** ไปที่ **Settings → Skin** เลือกสกิน กด **Export** แล้ว**รีบแตะแถบแจ้งเตือน `"Finished exporting..."` ทันที**เพื่อกดแชร์/บันทึกไฟล์ `.osk` ลงโฟลเดอร์ **Downloads** ก่อนลบแอป (ไฟล์ที่ค้างอยู่ใน `exports/` ของแอปจะถูกลบตอนถอนการติดตั้ง)
+
+หลังจากลงใหม่ครั้งนี้แล้ว การอัปเดตครั้งถัดไปจะติดตั้งทับได้ตามปกติ
 
 คะแนนจะไม่ถูกส่งขณะที่เปิด **บริการการเข้าถึงพิเศษ (Accessibility service)** ทิ้งไว้ (เพราะแอปช่วยกดอัตโนมัติใช้ช่องทางนี้) ถ้ามีแอปเปิดอยู่ TumThai จะบอกชื่อแอปบนหน้าจอ ให้เข้าไปปิดใน **การตั้งค่า (Settings) → การช่วยเหลือการเข้าถึง (Accessibility)** ของเครื่อง แล้วการส่งคะแนนจะกลับมาทำงานทันที
 

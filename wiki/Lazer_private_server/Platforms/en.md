@@ -45,11 +45,31 @@ If you play somtum.fun on any Apple device and run into a bug, crash or renderin
 
 Install the APK from the [download page](/home/download) for either TumThai or TumThai!Next. Both support [osu!droid](/wiki/osu!droid) and [custom rulesets](/wiki/Custom_rulesets), and TumThai!Next includes mobile performance presets, separate menu and gameplay render scaling, and thermal management for mid-range and older Android phones.
 
-> **Workaround when upgrading from an older TumThai APK:** because our original Android APK signing key was lost, newer TumThai and TumThai!Next APKs are signed with a new key under the same package ID (`fun.somtum.tumthai`). If Android says *"App not installed as package conflicts with an existing package"*, you must **uninstall the old TumThai app once** before installing the new APK from the [download page](/home/download) (your account, online scores, pp, and favourites are safe on the server):
-> - **To keep all beatmaps, skins, collections, and settings:** `osu!lazer` on Android has no bulk beatmap export button, and uninstalling deletes `Android/data/fun.somtum.tumthai/`. Before uninstalling, plug your phone into a PC via USB (**File transfer / MTP** mode — or on-phone via Android's built-in system **Files** app using *Files by Marc*, or **ZArchiver + Shizuku**), open `Android/data/fun.somtum.tumthai/files/`, and copy **`client.realm`**, the **`files/`** folder, and **`*.ini`** (`game.ini`, `input.ini`, etc. — skip `cache/` and `AuthNative.so`) somewhere safe. Uninstall the old app, install the new APK, launch it **once** (so Android creates the folder) and swipe it closed, then copy `client.realm`, `files/`, and `*.ini` back into `Android/data/fun.somtum.tumthai/files/`.
-> - **To save only a custom skin on-phone (no PC):** in **Settings → Skin**, select your skin, tap **Export**, and **tap the `"Finished exporting..."` notification right away** to Share/Save the `.osk` into **Downloads** before uninstalling (files left inside `exports/` are wiped on uninstall).
->
-> After this one-time reinstall, future updates will install over the top normally.
+### Workaround when upgrading from an older TumThai APK {id=android-workaround}
+
+Because our original Android APK signing key was lost, newer TumThai and TumThai!Next APKs are signed with a new key under the same package ID (`fun.somtum.tumthai`). If Android says *"App not installed as package conflicts with an existing package"*, you must do a **clean one-time uninstall** before installing the new APK from the [download page](/home/download) (your account, online scores, pp, and favourites are safe on the server).
+
+> **Important — don't use `adb shell pm uninstall -k` or Shizuku *"Keep app data"* (*Install with Options*):** `-k` leaves `/data/data/fun.somtum.tumthai` bound to the old signing certificate in Android's PackageManager, so installing the new APK will still fail with `INSTALL_FAILED_UPDATE_INCOMPATIBLE`. Instead, back up `/sdcard/Android/data/fun.somtum.tumthai/files/` (where TumThai keeps 100% of `client.realm`, beatmaps, skins, and settings) and run a normal full uninstall:
+
+- **Option 1 — On-phone with `Shizuku` + `ZArchiver` (no PC, works on Android 13–16):**
+  1. Start **Shizuku** (via **Developer options → Wireless debugging**), then open **ZArchiver → Settings → ROOT → Type of root access → Shizuku**.
+  2. Copy **`client.realm`**, **`files/`**, and **`*.ini`** (skip `cache/` and `AuthNative.so`) out of `Android/data/fun.somtum.tumthai/files/` into **`Download/tumthai-backup/`** *(keep the backup outside `Android/data` — Android 13+ blocks renaming folders to `.bak` inside `Android/data`)*.
+  3. Uninstall the old TumThai app normally (do **not** tick *"Keep app data"*), install the new APK, **open it once** so Android creates the new folder, and swipe it closed.
+  4. Copy `client.realm`, `files/`, and `*.ini` back into `Android/data/fun.somtum.tumthai/files/`. *(You can also copy that same folder over a USB cable in `File transfer` / MTP mode.)*
+- **Option 2 — From a PC with `adb` (much faster than USB MTP):**
+  ```sh
+  adb shell mkdir -p /sdcard/Download/tumthai-backup
+  adb shell cp -rf /sdcard/Android/data/fun.somtum.tumthai/files/. /sdcard/Download/tumthai-backup/
+  adb shell rm -rf /sdcard/Download/tumthai-backup/cache /sdcard/Download/tumthai-backup/AuthNative.so
+  adb uninstall fun.somtum.tumthai
+  adb install TumThai.apk
+  adb shell monkey -p fun.somtum.tumthai 1 && sleep 5 && adb shell am force-stop fun.somtum.tumthai
+  adb shell cp -rf /sdcard/Download/tumthai-backup/. /sdcard/Android/data/fun.somtum.tumthai/files/
+  adb shell rm -rf /sdcard/Download/tumthai-backup
+  ```
+- **Option 3 — Save only a custom skin (no tools needed):** in **Settings → Skin**, select your skin, tap **Export**, and **tap the `"Finished exporting..."` notification right away** to Share/Save the `.osk` into **Downloads** before uninstalling (files left inside `exports/` are wiped on uninstall).
+
+After this one-time reinstall, future updates will install over the top normally.
 
 Scores aren't submitted while an **accessibility service** is turned on (auto-tappers use them). If one is active, TumThai shows its name on screen — turn that service off in Android's **Settings → Accessibility**, and score submission turns back on right away.
 
