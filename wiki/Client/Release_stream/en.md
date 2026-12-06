@@ -60,7 +60,7 @@ See [Somtum Client (osu!(stable))](/wiki/Stable_client) for setup, Linux `osu-wi
 
 ## Classic builds: Legacy (2008–2015) {id=legacy}
 
-In the **Legacy** tab of the Somtum Launcher, you can pick from **73 classic `osu!` builds** spanning 2008 to late 2015 (`b1700` up to `b20151228.3`), patched to play and submit scores on somtum.fun without an injector and set up to open our classic website ([old.somtum.fun](https://old.somtum.fun)) by default.
+In the **Legacy** tab of the Somtum Launcher, you can pick from **73 classic `osu!` builds** spanning 2008 to late 2015 (`b1700` up to `b20151228.3`), patched to play and submit scores on somtum.fun and set up to open our classic website ([old.somtum.fun](https://old.somtum.fun)) by default.
 
 > **Linux note:** running 2008–2015 builds under Wine is experimental — some older DirectX / GDI+ builds need extra Wine tweaks compared to Somtum Client.
 
