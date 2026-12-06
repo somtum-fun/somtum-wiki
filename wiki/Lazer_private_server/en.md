@@ -47,7 +47,7 @@ If you host your own [TomYum](https://github.com/somtum-fun/TomYum-OSS) server o
 
 > **Note on other private servers:** logging into another `osu!` private server (such as `g0v0`, `Torii`, and others) through TumThai may disable score submission or lack server-specific features, because each private server has its own client and anti-cheat requirements. If you want your scores to submit on another private server, check that server's own website for its official client. Also note that **Show osu!(stable) players** only works on TomYum-based servers like somtum.fun.
 
-![Settings -> Server -> Connection -> Enable connecting external server in TumThai!Next](img/external-server-setting.jpg "Saving an external private server profile in Settings → Server → Connection")
+![Settings -> Server -> Connection -> Enable connecting external server in TumThai!Next](img/external-server-profile.jpg "Saving an external private server profile in Settings → Server → Connection")
 
 ## More {id=more}
 

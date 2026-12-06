@@ -47,7 +47,7 @@ TumThai มีสองสายอัปเดต: **TumThai** (สายหล
 
 > **ข้อควรทราบเมื่อเล่นบนเซิร์ฟเวอร์ส่วนตัวอื่น:** การล็อกอินเข้าเซิร์ฟเวอร์ส่วนตัวอื่น (เช่น `g0v0`, `Torii` และอื่น ๆ) ผ่าน TumThai อาจทำให้ส่งคะแนนไม่ได้ หรือไม่มีฟีเจอร์เฉพาะของเซิร์ฟเวอร์นั้น เพราะแต่ละเซิร์ฟเวอร์มีข้อกำหนดด้านไคลเอนต์และระบบกันโกงไม่เหมือนกัน ถ้าต้องการเล่นแบบส่งคะแนนบนเซิร์ฟเวอร์อื่น แนะนำให้ดูไคลเอนต์ของเซิร์ฟเวอร์นั้นจากหน้าเว็บไซต์ของเขาโดยตรง นอกจากนี้ฟีเจอร์ **Show osu!(stable) players** จะใช้งานได้เฉพาะกับเซิร์ฟเวอร์ที่ใช้ TomYum เช่น somtum.fun เท่านั้น
 
-![Settings -> Server -> Connection -> Enable connecting external server ใน TumThai!Next](img/external-server-setting.jpg "การเพิ่มโปรไฟล์เซิร์ฟเวอร์ส่วนตัวภายนอกใน Settings → Server → Connection")
+![Settings -> Server -> Connection -> Enable connecting external server ใน TumThai!Next](img/external-server-profile.jpg "การเพิ่มโปรไฟล์เซิร์ฟเวอร์ส่วนตัวภายนอกใน Settings → Server → Connection")
 
 ## เพิ่มเติม {id=more}
 
