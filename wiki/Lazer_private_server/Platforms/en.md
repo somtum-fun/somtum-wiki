@@ -45,9 +45,11 @@ If you play somtum.fun on any Apple device and run into a bug, crash or renderin
 
 Install the APK from the [download page](/home/download) for either TumThai or TumThai!Next. Both support [osu!droid](/wiki/osu!droid) and [custom rulesets](/wiki/Custom_rulesets), and TumThai!Next includes mobile performance presets, separate menu and gameplay render scaling, and thermal management for mid-range and older Android phones.
 
-### Workaround when upgrading from an older TumThai APK {id=android-workaround}
+### Workaround when upgrading from an older TumThai APK (one-time December 2026 key migration) {id=android-workaround}
 
-Because our original Android APK signing key was lost, newer TumThai and TumThai!Next APKs are signed with a new key under the same package ID (`fun.somtum.tumthai`). If Android says *"App not installed as package conflicts with an existing package"*, you must do a **clean one-time uninstall** before installing the new APK from the [download page](/home/download) (your account, online scores, pp, and favourites are safe on the server).
+This uninstall-and-reinstall workaround is a **one-time step for the December 2026 update only**, as we migrate to our permanent release signing key under the same package ID (`fun.somtum.tumthai`) after the original key was lost. Once you are on a build signed with the permanent key, future updates will install normally in-place without reinstalling unless an update fails or gets corrupted.
+
+If Android says *"App not installed as package conflicts with an existing package"*, do a **clean one-time uninstall** before installing the new APK from the [download page](/home/download) (your account, online scores, pp, and favourites are safe on the server).
 
 > **Important — don't use `adb shell pm uninstall -k` or Shizuku *"Keep app data"* (*Install with Options*):** `-k` leaves `/data/data/fun.somtum.tumthai` bound to the old signing certificate in Android's PackageManager, so installing the new APK will still fail with `INSTALL_FAILED_UPDATE_INCOMPATIBLE`. Instead, back up `/sdcard/Android/data/fun.somtum.tumthai/files/` (where TumThai keeps 100% of `client.realm`, beatmaps, skins, and settings) and run a normal full uninstall:
 
@@ -69,7 +71,7 @@ Because our original Android APK signing key was lost, newer TumThai and TumThai
   ```
 - **Option 3 — Save only a custom skin (no tools needed):** in **Settings → Skin**, select your skin, tap **Export**, and **tap the `"Finished exporting..."` notification right away** to Share/Save the `.osk` into **Downloads** before uninstalling (files left inside `exports/` are wiped on uninstall).
 
-After this one-time reinstall, future updates will install over the top normally.
+After this one-time reinstall onto the permanent signing key, future updates will install normally in-place (you will only ever need to reinstall again if an update fails or gets corrupted).
 
 Scores aren't submitted while an **accessibility service** is turned on (auto-tappers use them). If one is active, TumThai shows its name on screen — turn that service off in Android's **Settings → Accessibility**, and score submission turns back on right away.
 
