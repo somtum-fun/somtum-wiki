@@ -6,6 +6,7 @@ If you want to see how our pp formulas work, build a plugin, fix a bug, or run p
 
 ## Clients, framework & wiki {id=clients}
 
+- **[Somtum Launcher](https://github.com/somtum-fun/somtum-launcher)** — cross-platform Rust launcher for Windows and Linux (also on [AUR](https://aur.archlinux.org/packages/somtum-launcher-bin) and NixOS Flakes) that installs and updates TumThai, TumThai!Next, osu!(stable) and 2008–2015 legacy clients.
 - **[TumThai](https://github.com/somtum-fun/TumThai)** — our `osu!lazer` fork for somtum.fun: osu!(stable) interface theme, Spotlight and Rev 11 results screens, ranked [osu!droid](/wiki/osu!droid), [custom rulesets](/wiki/Custom_rulesets), `osu!lazer` & fork beatmap/skin sync, and cross-client spectating.
 - **[tumthai-framework](https://github.com/somtum-fun/tumthai-framework)** — our `osu-framework` fork powering [TumThai!Next](/wiki/TumThai_and_TumThai!Next), with `.NET 11` support, independent menu/gameplay frame caps, zero-overhead FBO bypass, Veldrid & upload optimizations, and Android thermal awareness.
 - **[somtum-wiki](https://github.com/somtum-fun/somtum-wiki)** — the markdown pages for this wiki and our rules. Spotted a typo or outdated step? Pull requests are welcome.

@@ -77,7 +77,18 @@ Scores aren't submitted while an **accessibility service** is turned on (auto-ta
 
 ## On Linux {id=linux}
 
-The **Somtum Launcher** installs and updates TumThai and TumThai!Next for you — using the AppImage when FUSE is available, or unpacking the tarball automatically on systems without FUSE (such as NixOS). You can also set a launch prefix (like `gamemoderun`) in the launcher's Settings.
+The **[Somtum Launcher](https://github.com/somtum-fun/somtum-launcher)** installs and updates TumThai, TumThai!Next, osu!(stable) (via osu-winello or Somtum's Wine), and 2008–2015 legacy clients for you — using the AppImage when FUSE is available, or unpacking the tarball automatically on systems without FUSE (such as NixOS). You can also set a launch prefix (like `gamemoderun`) in the launcher's Settings.
+
+- **Any distro:** download from the [download page](/home/download) or run the one-line installer shown there.
+- **Arch Linux (AUR):** install the prebuilt binary package (`somtum-launcher-bin`) or build from source (`somtum-launcher`):
+  ```sh
+  yay -S somtum-launcher-bin
+  # or: paru -S somtum-launcher-bin
+  ```
+- **NixOS (Flake):** run directly or add `github:somtum-fun/somtum-launcher` to your `flake.nix` (wrapped in an FHS environment with Vulkan, PipeWire, FUSE, and Wine libraries included):
+  ```sh
+  nix run github:somtum-fun/somtum-launcher
+  ```
 
 ## Keep TumThai as it came {id=as-it-came}
 

@@ -51,7 +51,7 @@ The people who run somtum.fun, and how to reach them.
 
 Open-source projects, chat bots, the API and the IRC server.
 
-[Open source](/wiki/Open_source) • [Tools](/wiki/Tools) • [Bot accounts](/wiki/Bot_account) • [API (v2 and bancho.py)](/wiki/API) • [API v2 reference](/docs/)
+[TomYum (server)](/wiki/TomYum_(server)) • [Open source](/wiki/Open_source) • [Tools](/wiki/Tools) • [Bot accounts](/wiki/Bot_account) • [API (v2 and bancho.py)](/wiki/API) • [API v2 reference](/docs/)
 
 </div>
 <div class="wiki-main-page-panel">
