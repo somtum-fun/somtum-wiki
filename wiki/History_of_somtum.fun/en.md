@@ -26,7 +26,7 @@ blueskychan_ also asked about a private server in the osu! Thailand Facebook gro
 
 ![The 2024 somtum.fun homepage with the original three-lime logo, showing 7 online users and 90 registered users](img/somtum-2024-homepage.jpg "somtum.fun's homepage in 2024")
 
-Even though our player base was still small, `somtum.fun` launched without a client anti-cheat, and people tried to cheat on the leaderboards almost immediately. After a cheating incident in 2024, our lead developers decided to build a dedicated anti-cheat of our own — stronger than what typical private servers ran — so legitimate plays here would stay protected.
+Even though our player base was still small, `somtum.fun` launched without any anti-cheat, and people tried to cheat on the leaderboards almost immediately. After a cheating incident in 2024, we started working on proper anti-cheat protections — beginning with server-side checks in v2.0 and eventually growing into our own client- and server-side anti-cheat stack during the TomYum era.
 
 The idea of supporting **osu!lazer** also started in 2024. As early as March 2024, blueskychan_ was already experimenting with lazer ideas and talking with other private server owners about how a single server could handle both `osu!(stable)` Bancho and `osu!lazer` side by side.
 
@@ -42,7 +42,7 @@ With blueskychan_ working as the sole developer, burnout, personal life, and a f
 
 On **[7 June 2026](/home/news/2026-06-07-somtum-v2-0-is-here)** — after two years without a major update and a full year offline — `somtum.fun` reopened with **somtum v2.0** (then stylized as *osu!somtum v2.0*), running our `bancho.py` fork behind the new custom frontend built from scratch:
 
-- **First dedicated anti-cheat & client verification:** background score checks and client verification to block old injection-prone builds and PP-cap bypasses.
+- **Server-side anti-cheat with Circleguard:** background server-side replay checks powered by Circleguard alongside basic client-version verification (dedicated client-side anti-cheat came later in the TomYum era).
 - **Guilds:** clan tags, leader/co-leader roles, guild profiles, total member playtime and guild rankings.
 - **Experimental [osu!dan](/wiki/osu!dan):** 4K `osu!mania` Dan courses adapted from `danreform.com`.
 - **Custom Beatmap Server & Custom Medals:** players could upload their own beatmaps in-game or on the web, and submit custom medal ideas for everyone to earn.
@@ -65,7 +65,7 @@ On **12 October 2026** (announced in **[A-a another somtum update](/home/news/20
 
 - **Shared leaderboards across lazer and stable:** **[TumThai](/wiki/Lazer_private_server)** launched for Windows, Linux, macOS and Android — able to see `osu!(stable)` scores on the exact same beatmap leaderboards, just like official osu!, alongside multiplayer, spectating, Ranked Play and the Daily Challenge.
 - **75 rebuilt 2008–2015 osu! clients:** inspired by [Titanic!](https://osu.titanic.sh/)'s preservation work, we rebuilt 75 historical osu! releases (complete with pre-2014 TCP Bancho) so legacy builds play on the same server and leaderboards too.
-- **The first Somtum Launcher & osu-web:** one desktop launcher to install and update clients, paired with `osu-web` profiles, forums, wiki, beatmap discussions and BN/NAT/Medal Team panels.
+- **The first Somtum Launcher, client-side anti-cheat & osu-web:** our dedicated client-side anti-cheat debuted in the TomYum era alongside a desktop launcher to install and update clients, paired with `osu-web` profiles, forums, wiki, beatmap discussions and BN/NAT/Medal Team panels.
 
 ![somtum.fun running on osu-web in October 2026 with @aeonvi's lime logo](img/2026-10-website.jpg "somtum.fun after moving to osu-web in October 2026")
 
@@ -98,6 +98,7 @@ After a month of late-night rewrites, **[6 December 2026](/home/news/2026-12-06-
 - **Goodbye Somtum Patcher, hello [Somtum Client](/wiki/Stable_client):** retired runtime DLL injection altogether in favour of a standalone `osu!(stable)` client (`Stable` and `Cutting Edge`, including the tournament client), managed by a brand-new **Somtum Launcher** for Windows and Linux (also available on Arch Linux AUR and NixOS).
 - **Weighted PP for custom rulesets (`Pla-ra`), [osu!droid](/wiki/osu!droid), and mod rankings:** custom rulesets gained star ratings and weighted pp via **Pla-ra**, Android touchscreen play arrived with ranked **osu!droid (`DR`)**, and Rankings gained dedicated **Easy (`EZ`)**, **Flashlight (`FL`)**, **Touch Device (`TD`)** and **osu!droid (`DR`)** boards alongside Vanilla, Relax and Autopilot.
 - **Classic website ([old.somtum.fun](https://old.somtum.fun)) & `[TEAM]` tags:** a classic osu! web frontend adapted from Titanic! for stable and legacy players, plus optional `[TEAM]` clan tags on in-game `osu!(stable)` leaderboards.
+- **Next-generation anti-cheat (server & lazer client):** server-side replay detection upgraded to a model trained on **100,000+ replays**, while `osu!lazer` (**TumThai** / **TumThai!Next**) gained its own dedicated client-side anti-cheat alongside `Somtum Client`.
 - **TumThai & TumThai!Next upgrades:** `.NET 11` runtime upgrade, a guided First-Run Setup with built-in benchmark, selectable **Spotlight / Torii-style / Rev 11** results screens, spectating `osu!(stable)` players from inside TumThai, and `somtum-pp` builds of **[tosu, gosumemory and danser](/wiki/Tools)**.
 
 ![The classic old.somtum.fun website showing news, online users graph, #osu chat and most played beatmaps](img/2026-12-old-web.jpg "old.somtum.fun — our classic web frontend")
