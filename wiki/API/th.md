@@ -5,7 +5,7 @@ somtum.fun มี API สองแบบสำหรับเครื่อง�
 | | ที่อยู่ | สำหรับ |
 | :-- | :-- | :-- |
 | [API v2](#api-v2) | `https://osu.somtum.fun/api/v2` | ทุกอย่างที่เขียนสำหรับ API v2 ของ osu! |
-| [bancho.py API](#bancho-py-api) | `https://api.somtum.fun/v1` | เครื่องมือและบอตที่เขียนสำหรับเซิร์ฟเวอร์ bancho.py |
+| [bancho.py API (v1 & v2)](#bancho-py-api) | `https://api.somtum.fun/v1` และ `https://api.somtum.fun/v2` | เครื่องมือ บอต และเว็บรายชื่อเซิร์ฟเวอร์ที่เขียนสำหรับ bancho.py |
 
 **API v1** เก่าของ osu! (`/api/get_user?k=...` และอื่น ๆ) ไม่มีบน somtum.fun ให้ใช้ API v2 หรือ bancho.py API ซึ่งครอบคลุมสิ่งที่ v1 ทำได้เกือบทั้งหมด
 
@@ -46,21 +46,26 @@ somtum.fun มี API สองแบบสำหรับเครื่อง�
 - คะแนน Relax และ Autopilot ไม่อยู่ในอันดับหรือรายการคะแนนของ API v2 ซึ่งรู้จักแค่ม็อดของ osu! เอง ให้ใช้ [bancho.py API](#bancho-py-api) แทน
 - อันดับจะไม่รวมผู้เล่นที่ไม่ได้ทำคะแนนในโหมดนั้นมา 180 วัน จนกว่าจะเล่นครั้งถัดไป
 
-## bancho.py API {id=bancho-py-api}
+## bancho.py API (v1 & v2) {id=bancho-py-api}
 
-API สาธารณะของ [bancho.py](https://github.com/osuAkatsuki/bancho.py) (เซิร์ฟเวอร์ที่ somtum.fun เคยใช้) ด้วย path พารามิเตอร์ และผลลัพธ์เหมือนเดิม เครื่องมือที่ทำสำหรับเซิร์ฟเวอร์ bancho.py จึงใช้ต่อได้ ไม่ต้องใช้ key และอ่านได้อย่างเดียว
+API สาธารณะทั้ง **v1** และ **v2 แบบอ่านอย่างเดียว** ของ [bancho.py](https://github.com/osuAkatsuki/bancho.py) (เซิร์ฟเวอร์ที่ somtum.fun เคยใช้) ด้วย path พารามิเตอร์ และผลลัพธ์เหมือนเดิม เครื่องมือ บอต และเว็บรายชื่อเซิร์ฟเวอร์ที่ทำสำหรับ bancho.py จึงใช้ต่อได้ทันที ไม่ต้องใช้ key และอ่านได้อย่างเดียวทั้งหมด
 
-| | |
-| :-- | :-- |
-| ที่อยู่ | `https://api.somtum.fun/v1` |
-| อีกที่อยู่ | `https://osu.somtum.fun/bpy-api/v1` |
+| | v1 | v2 (อ่านอย่างเดียว) |
+| :-- | :-- | :-- |
+| ที่อยู่ | `https://api.somtum.fun/v1` | `https://api.somtum.fun/v2` |
+| อีกที่อยู่ | `https://osu.somtum.fun/bpy-api/v1` | `https://osu.somtum.fun/bpy-api/v2` |
+| เอกสารอ้างอิงฉบับเต็ม | [docs.somtum.fun/reference/bpy-api](https://docs.somtum.fun/reference/bpy-api) | [docs.somtum.fun/reference/bpy-api](https://docs.somtum.fun/reference/bpy-api) |
 
 โหมดเป็นแบบ bancho.py: `0` ถึง `3` คือ osu!, taiko, catch และ mania; `4` ถึง `6` คือ Relax (osu!, taiko, catch); `8` คือ Autopilot
 
 ```sh
 curl "https://api.somtum.fun/v1/get_player_info?id=2&scope=all"
 curl "https://api.somtum.fun/v1/get_leaderboard?mode=4&sort=pp&limit=50"
+curl "https://api.somtum.fun/v2/server/stats"
+curl "https://api.somtum.fun/v2/leaderboards/4?sort=pp&page_size=50"
 ```
+
+### v1 endpoints (`/v1/...`)
 
 | Endpoint | ให้ข้อมูลอะไร |
 | :-- | :-- |
@@ -86,4 +91,19 @@ curl "https://api.somtum.fun/v1/get_leaderboard?mode=4&sort=pp&limit=50"
 | `GET /get_recent_players`, `GET /get_all_users`, `GET /special_players` | ผู้เล่น: ล่าสุด ทั้งหมด และทีมงาน |
 | `GET /statistics`, `GET /get_total_scores` | ยอดรวมของเซิร์ฟเวอร์ |
 
-บางอย่างทำงานต่างจาก bancho.py เล็กน้อย: ค้นหาผู้เล่นที่ถูกจำกัดไม่เจอเลย คะแนน osu! รวมการเล่นจาก osu!(stable) และ TumThai (`score` ของการเล่นใน TumThai เป็นคะแนนแบบ lazer) และ Relax กับ Autopilot ไม่มีเวลาเล่น
+### v2 read-only endpoints (`/v2/...`)
+
+ทุก endpoint ของ v2 ตอบในรูป `{"status": "success", "data": ..., "meta": {...}}` โดยไม่เปิด endpoint สำหรับแก้ไขข้อมูล ล็อกอิน หรือสมัครสมาชิก
+
+| Endpoint | ให้ข้อมูลอะไร |
+| :-- | :-- |
+| `GET /server/stats` | `online_players` และ `total_players` |
+| `GET /clans`, `GET /clans/{clan_id}` | รายชื่อทีม (`page`, `page_size`, `meta.total`) และข้อมูลทีมรายตัว |
+| `GET /maps`, `GET /maps/{map_id}`, `GET /maps/{map_id}/rating`, `GET /maps/{map_id}/scores` | บีทแมพ (`meta.total`), คะแนนโหวต และลีดเดอร์บอร์ดของบีทแมพ |
+| `GET /scores`, `GET /scores/{score_id}`, `GET /scores/{score_id}/replay` | คะแนนทั้งหมดทั้ง osu!(stable) และ TumThai (`meta.total`), รายละเอียดคะแนน และไฟล์รีเพลย์ `.osr` |
+| `GET /players`, `GET /players/search`, `GET /players/{id_or_name}` | โปรไฟล์สาธารณะของผู้เล่น (`meta.total`), ค้นหา (`q`) และดูข้อมูลผู้เล่นรายคน |
+| `GET /players/{id}/status`, `GET /players/{id}/stats`, `GET /players/{id}/stats/{mode}` | สถานะออนไลน์สดและสถิติของทุกโหมด |
+| `GET /players/{id}/scores`, `GET /players/{id}/most_played`, `GET /players/{id}/favourites` | คะแนนของผู้เล่น บีทแมพที่เล่นบ่อยที่สุด และเซ็ตบีทแมพที่กดถูกใจ |
+| `GET /leaderboards/{mode}` | อันดับผู้เล่นของโหมด (`sort`, `country`, `page`, `page_size`) |
+
+บางอย่างทำงานต่างจาก bancho.py เล็กน้อย: ค้นหาผู้เล่นที่ถูกจำกัดไม่เจอเลย คะแนน osu! รวมการเล่นจาก osu!(stable) และ TumThai (`score` ของการเล่นใน TumThai เป็นคะแนนแบบ lazer) และเวลาเล่นของ Relax กับ Autopilot คำนวณจากความยาวแมพที่เล่นผ่าน

@@ -5,7 +5,7 @@ somtum.fun has two APIs for tools, bots and websites. Both only see somtum.fun's
 | | Address | For |
 | :-- | :-- | :-- |
 | [API v2](#api-v2) | `https://osu.somtum.fun/api/v2` | Anything written for osu!'s API v2 |
-| [bancho.py API](#bancho-py-api) | `https://api.somtum.fun/v1` | Tools and bots written for bancho.py servers |
+| [bancho.py API (v1 & v2)](#bancho-py-api) | `https://api.somtum.fun/v1` and `https://api.somtum.fun/v2` | Tools, bots and server lists written for bancho.py servers |
 
 osu!'s old **API v1** (`/api/get_user?k=...` and the rest) isn't available on somtum.fun. Use API v2, or the bancho.py API, which covers most of what v1 did.
 
@@ -46,21 +46,26 @@ What's different from osu.ppy.sh:
 - Relax and Autopilot scores aren't in API v2's rankings or score lists, which only know osu!'s own mods; use the [bancho.py API](#bancho-py-api) for them.
 - Rankings leave out players who haven't set a score in that mode for 180 days, until their next one.
 
-## bancho.py API {id=bancho-py-api}
+## bancho.py API (v1 & v2) {id=bancho-py-api}
 
-The public API of [bancho.py](https://github.com/osuAkatsuki/bancho.py) (the server somtum.fun ran on before), with the same paths, parameters and answers, so tools made for bancho.py servers keep working. No key is needed, and it only reads.
+The public **v1** and **read-only v2** APIs of [bancho.py](https://github.com/osuAkatsuki/bancho.py) (the server somtum.fun ran on before), with the same paths, parameters and answers, so tools, bots and server lists made for bancho.py servers keep working. No key is needed, and both are strictly read-only.
 
-| | |
-| :-- | :-- |
-| Address | `https://api.somtum.fun/v1` |
-| Also at | `https://osu.somtum.fun/bpy-api/v1` |
+| | v1 | v2 (read-only) |
+| :-- | :-- | :-- |
+| Address | `https://api.somtum.fun/v1` | `https://api.somtum.fun/v2` |
+| Also at | `https://osu.somtum.fun/bpy-api/v1` | `https://osu.somtum.fun/bpy-api/v2` |
+| Full reference | [docs.somtum.fun/reference/bpy-api](https://docs.somtum.fun/reference/bpy-api) | [docs.somtum.fun/reference/bpy-api](https://docs.somtum.fun/reference/bpy-api) |
 
 Modes are bancho.py's: `0` to `3` osu!, taiko, catch and mania; `4` to `6` Relax (osu!, taiko, catch); `8` Autopilot.
 
 ```sh
 curl "https://api.somtum.fun/v1/get_player_info?id=2&scope=all"
 curl "https://api.somtum.fun/v1/get_leaderboard?mode=4&sort=pp&limit=50"
+curl "https://api.somtum.fun/v2/server/stats"
+curl "https://api.somtum.fun/v2/leaderboards/4?sort=pp&page_size=50"
 ```
+
+### v1 endpoints (`/v1/...`)
 
 | Endpoint | What it gives |
 | :-- | :-- |
@@ -86,4 +91,19 @@ curl "https://api.somtum.fun/v1/get_leaderboard?mode=4&sort=pp&limit=50"
 | `GET /get_recent_players`, `GET /get_all_users`, `GET /special_players` | Players: the newest, all of them, and staff |
 | `GET /statistics`, `GET /get_total_scores` | Server totals |
 
-A few things work a little differently from bancho.py: restricted players aren't found at all, osu! scores mix osu!(stable) and TumThai plays (a TumThai play's `score` is lazer's score), and Relax and Autopilot have no play time.
+### v2 read-only endpoints (`/v2/...`)
+
+Every v2 endpoint answers `{"status": "success", "data": ..., "meta": {...}}`. Write, session and account endpoints are not exposed.
+
+| Endpoint | What it gives |
+| :-- | :-- |
+| `GET /server/stats` | `online_players` and `total_players` |
+| `GET /clans`, `GET /clans/{clan_id}` | Teams (`page`, `page_size`, `meta.total`) and single team lookup |
+| `GET /maps`, `GET /maps/{map_id}`, `GET /maps/{map_id}/rating`, `GET /maps/{map_id}/scores` | Beatmaps (`meta.total`), ratings and map leaderboards |
+| `GET /scores`, `GET /scores/{score_id}`, `GET /scores/{score_id}/replay` | Scores across osu!(stable) and TumThai (`meta.total`), score details and `.osr` replays |
+| `GET /players`, `GET /players/search`, `GET /players/{id_or_name}` | Public player profiles (`meta.total`), search (`q`) and single player lookup |
+| `GET /players/{id}/status`, `GET /players/{id}/stats`, `GET /players/{id}/stats/{mode}` | Live online status and stats across modes |
+| `GET /players/{id}/scores`, `GET /players/{id}/most_played`, `GET /players/{id}/favourites` | A player's scores, most-played maps and favourite beatmapsets |
+| `GET /leaderboards/{mode}` | Mode rankings (`sort`, `country`, `page`, `page_size`) |
+
+A few things work a little differently from bancho.py: restricted players aren't found at all, osu! scores mix osu!(stable) and TumThai plays (a TumThai play's `score` is lazer's score), and Relax and Autopilot play time is estimated from passed maps' lengths.
