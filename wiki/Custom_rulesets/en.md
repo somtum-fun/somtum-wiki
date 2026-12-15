@@ -19,12 +19,13 @@ These are the rulesets somtum.fun ranks right now. Staff add more over time; the
 | [Sandbox](https://github.com/EVAST9919/lazer-sandbox) | Fun things made with osu!framework (score-ranked only) | EVAST9919 |
 | [bosu](https://github.com/EVAST9919/bosu) | Based on "I wanna be the Boshy" | EVAST9919 |
 | [touhosu](https://github.com/EVAST9919/touhosu) | Based on Touhou | EVAST9919 |
+| [keybosu!](https://github.com/egehankara/keybosu) | Turns your physical keyboard into the playfield — press each key as its square fills up (converts any osu! beatmap automatically) | egehankara |
 
 Each ruleset belongs to its developers. Report a bug in the gameplay itself on that ruleset's page; report a problem with scores, pp or leaderboards here to us.
 
 ## Installing a ruleset {id=install}
 
-Custom rulesets work in **TumThai** and **TumThai!Next** across Windows, Linux, macOS and Android. They don't work in Somtum Client (`osu!(stable)`) or the 2008–2015 legacy clients.
+Custom rulesets work in **TumThai** (on Windows, Linux, macOS, Android, iOS and iPadOS) and **TumThai!Next** (on Windows, Linux, macOS and Android). They don't work in Somtum Client (`osu!(stable)`) or the 2008–2015 legacy clients.
 
 1. Sign in to TumThai or TumThai!Next.
 2. Open **Settings → General → Custom rulesets** and press **Install custom rulesets…**
@@ -39,7 +40,7 @@ Only the version somtum.fun ranks submits scores, so install and update rulesets
 Custom rulesets are made by their developers for PC first, and **most aren't designed for touchscreens**. On a phone or tablet, some can't be played properly by touch, some controls may be missing or awkward, and some may not work at all. This comes from how each ruleset is made, so only the ruleset's developers can add touch support.
 
 - **sentakki** is made for touch and is the best one to start with on mobile (alongside [osu!droid](/wiki/osu!droid)).
-- **osu!fps, FPSosu!, Tau, bosu and touhosu** need a mouse and keyboard. They may load on a phone, but expect them to be hard or impossible to play without plugging in a mouse or keyboard.
+- **osu!fps, FPSosu!, Tau, bosu, touhosu and keybosu!** need a mouse and/or physical keyboard. They may load on a phone or tablet, but expect them to be hard or impossible to play without plugging in a mouse or keyboard.
 
 ## Scores and rankings {id=scores}
 

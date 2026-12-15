@@ -10,7 +10,7 @@ somtum.fun is a fan-run private server for the rhythm game osu!. It has its own 
 
 All downloads are on the [download page](/home/download). The easiest way is the **Somtum Launcher**: it installs and updates everything below and starts the game for you.
 
-- **TumThai** (and **TumThai!Next**) is our version of osu!lazer, for Windows, Linux, macOS and Android. Install it (or let the Somtum Launcher install it) and sign in. It updates itself.
+- **TumThai** (and **TumThai!Next**) is our version of osu!lazer, for Windows, Linux, macOS, Android, and iOS / iPadOS (unsigned **TumThai** `.ipa` — see [sideloading on iOS & iPadOS](/wiki/Lazer_private_server/Platforms#ios)). Install it (or let the Somtum Launcher install it) and sign in.
 - **Somtum Client (`osu!(stable)`):** install **Somtum Client** (`Stable` or `Cutting Edge`) from the **Somtum Launcher** or its standalone installer (Somtum Patcher is retired). See [Somtum Client](/wiki/Stable_client).
 - **Old clients (2008 to 2015):** install one from the **Legacy** tab of the Somtum Launcher, or download a zip, extract it anywhere and run `osu!.exe`. Keep `pkms.dll` (our anti-cheat) next to `osu!.exe`: without it your scores aren't submitted. They need Windows and .NET Framework 3.5 (a few 2015 builds need .NET Framework 4). Can't find the build you want? Ask for it in our [Discord server](https://discord.gg/U6Ztb3mRyz) or on the [forum](/community/forums/4).
 
@@ -31,7 +31,7 @@ TumThai can sync your beatmaps, skins and collections from official `osu!lazer` 
 
 ## Can I play custom rulesets or osu!droid? {id=custom-rulesets}
 
-Yes! In both TumThai and TumThai!Next (on Windows, Linux, macOS and Android) you can play custom rulesets like sentakki, Tau, Rush!, Hishigata and osu!fps — each with star ratings and pp powered by [Pla-ra](/wiki/Custom_rulesets#scores). Install them from **Settings → General → Custom rulesets**. Phone and tablet players also get ranked **[osu!droid](/wiki/osu!droid)** (`DR`) with its own leaderboards and rankings.
+Yes! In TumThai (Windows, Linux, macOS, Android, iOS & iPadOS) and TumThai!Next (Windows, Linux, macOS & Android) you can play 12 ranked custom rulesets like sentakki, Tau, Rush!, Hishigata, osu!fps and keybosu! — each with star ratings and pp powered by [Pla-ra](/wiki/Custom_rulesets#scores). Install them from **Settings → General → Custom rulesets**. Phone and tablet players also get ranked **[osu!droid](/wiki/osu!droid)** (`DR`) with its own leaderboards and rankings.
 
 ## Connecting with another lazer client {id=other-lazer-clients}
 

@@ -9,14 +9,14 @@ somtum.fun เป็นเซิร์ฟเวอร์ osu! ส่วนตั
 - **รีเพลย์** ทั้งบนหน้าเว็บและในเกม พร้อมหน้าสรุปผลแบบ **Spotlight**, **Torii-style**, **Rev 11** และ **`osu!stable`** รวมถึง**ธีมหน้าตา osu!(stable)** ซึ่งเลือกดูตัวอย่างและตั้งค่าได้ตั้งแต่หน้า **First-Run Setup** (หรือเปิดใหม่ได้ทุกเมื่อที่ **Settings → General → Run setup wizard…**)
 - **Relax และ Autopilot** มี pp และตารางอันดับแยกของตัวเอง ดู [Relax และ Autopilot](/wiki/Relax_and_Autopilot)
 - **[osu!droid](/wiki/osu!droid)** (`DR`) โหมดจอสัมผัสแบบคิดอันดับสำหรับมือถือและแท็บเล็ต พร้อมลีดเดอร์บอร์ดและอันดับแยก
-- **[รูลเซ็ตเสริม](/wiki/Custom_rulesets)** เช่น sentakki, Tau และ Rush! พร้อมระดับดาวและ pp จาก [Pla-ra](https://github.com/somtum-fun/plara)
+- **[รูลเซ็ตเสริม](/wiki/Custom_rulesets)** เช่น sentakki, Tau, Rush! และ keybosu! พร้อมระดับดาวและ pp จาก [Pla-ra](https://github.com/somtum-fun/plara)
 - **[ภารกิจรายวัน (Daily challenge)](/wiki/Daily_challenge)**
 
 ![Settings -> Online -> Show osu!(stable) players (experimental) ใน TumThai!Next](img/stable-spectate-setting.jpg "เปิด Show osu!(stable) players ใน Settings → Online เพื่อดูรายชื่อและกด spectate ผู้เล่นฝั่ง stable จากใน TumThai (เฉพาะเซิร์ฟเวอร์ที่ใช้ TomYum)")
 
 ## เริ่มต้นใช้งาน {id=getting-started}
 
-1. ดาวน์โหลด **TumThai** หรือ **TumThai!Next** จาก[หน้าดาวน์โหลด](/home/download) (มีทั้ง Windows, Linux, macOS และ Android) บน Windows และ Linux ใช้ **Somtum Launcher** ติดตั้งและอัปเดตให้ได้เลย ส่วนบน macOS ดู[วิธีแก้คำเตือนกักกันแอป (workaround) ตอนเปิดครั้งแรก](/wiki/Lazer_private_server/Platforms#macos)
+1. ดาวน์โหลด **TumThai** หรือ **TumThai!Next** จาก[หน้าดาวน์โหลด](/home/download) (มีทั้ง Windows, Linux, macOS, Android และไฟล์ `.ipa` ของ **TumThai** สำหรับ iOS / iPadOS) บน Windows และ Linux ใช้ **Somtum Launcher** ติดตั้งและอัปเดตให้ได้เลย ส่วนบน macOS ดู[วิธีแก้คำเตือนกักกันแอป (workaround) ตอนเปิดครั้งแรก](/wiki/Lazer_private_server/Platforms#macos) และบน iPhone / iPad ดู[วิธี sideload บน iOS และ iPadOS](/wiki/Lazer_private_server/Platforms#ios)
 2. เปิด TumThai แล้วสมัครบัญชีในตัวเกม (ไม่ใช่บนหน้าเว็บ) หรือล็อกอินถ้ามีบัญชีอยู่แล้ว ถ้าสมัครไม่ผ่าน ดูวิธีแก้ที่[สมัครบัญชีไม่ได้?](/wiki/Help_centre#registration)
 3. เริ่มเล่นได้เลย TumThai จะอัปเดตตัวเองเมื่อมีเวอร์ชันใหม่
 
@@ -52,7 +52,7 @@ TumThai มีสองสายอัปเดต: **TumThai** (สายหล
 ## เพิ่มเติม {id=more}
 
 - [TumThai และ TumThai!Next](/wiki/TumThai_and_TumThai!Next)
-- [TumThai บนทุกแพลตฟอร์ม (macOS, Android, Linux)](/wiki/Lazer_private_server/Platforms)
+- [TumThai บนทุกแพลตฟอร์ม (macOS, iOS / iPadOS, Android, Linux)](/wiki/Lazer_private_server/Platforms)
 - [osu!droid](/wiki/osu!droid)
 - [รูลเซ็ตเสริม](/wiki/Custom_rulesets)
 - [เครื่องมือเสริม (tosu สำหรับทำสตรีม)](/wiki/Tools)

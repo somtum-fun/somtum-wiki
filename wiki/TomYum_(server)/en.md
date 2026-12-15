@@ -21,7 +21,7 @@ One somtum.fun account works across every client TomYum speaks to:
 
 | Client | Protocol | Notes |
 | --- | --- | --- |
-| **[TumThai & TumThai!Next](/wiki/TumThai_and_TumThai!Next)** | osu! API v2 + SignalR (`tomyum-spectator`) | Modern osu!lazer fork (Windows, Linux, macOS, Android) with full Relax/AP, osu!droid, and custom rulesets. |
+| **[TumThai & TumThai!Next](/wiki/TumThai_and_TumThai!Next)** | osu! API v2 + SignalR (`tomyum-spectator`) | Modern osu!lazer fork (Windows, Linux, macOS, Android, iOS & iPadOS) with full Relax/AP, osu!droid, and custom rulesets. |
 | **[Somtum Client](/wiki/Stable_client)** (`osu!(stable)`) | Classic Bancho binary protocol + `/web/*` | Standalone osu!(stable) client for Windows and Linux (via Wine / osu-winello). |
 | **[2008–2015 legacy clients](/wiki/Old_clients)** | Legacy Bancho protocol revisions | Classic builds from 2008 through 2015, paired with [old.somtum.fun](https://old.somtum.fun). |
 

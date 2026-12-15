@@ -8,6 +8,7 @@
 - **Linux:** AppImage ใน[หน้าดาวน์โหลด](/home/download)
 - **macOS:** ไฟล์ zip ใน[หน้าดาวน์โหลด](/home/download)
 - **Android:** APK ใน[หน้าดาวน์โหลด](/home/download) แนะนำ TumThai!Next
+- **iOS และ iPadOS:** ไฟล์ `.ipa` แบบ unsigned ของ TumThai ใน[หน้าดาวน์โหลด](/home/download) (ดู[วิธี sideload บน iOS และ iPadOS](/wiki/Lazer_private_server/Platforms#ios))
 
 TumThai อัปเดตตัวเองเสมอ: เมื่อมีเวอร์ชันใหม่ มันจะแจ้งและอัปเดตเมื่อคุณรีสตาร์ต
 

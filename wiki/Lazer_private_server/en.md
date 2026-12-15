@@ -9,14 +9,14 @@ somtum.fun is a free osu! private server with full lazer support, open to player
 - **Replays**, on score pages and in the game, plus **Spotlight**, **Torii-style**, **Rev 11** and **`osu!stable`** results screens and an **osu!(stable) theme** — all selectable during **First-Run Setup** (or anytime via **Settings → General → Run setup wizard…**).
 - **Relax and Autopilot**, with their own pp and rankings. See [Relax and Autopilot](/wiki/Relax_and_Autopilot).
 - **[osu!droid](/wiki/osu!droid)** (`DR`), ranked touch play on phones and tablets with its own leaderboards and rankings.
-- **[Custom rulesets](/wiki/Custom_rulesets)** such as sentakki, Tau and Rush!, with star ratings and pp via [Pla-ra](https://github.com/somtum-fun/plara).
+- **[Custom rulesets](/wiki/Custom_rulesets)** such as sentakki, Tau, Rush! and keybosu!, with star ratings and pp via [Pla-ra](https://github.com/somtum-fun/plara).
 - **[Daily challenge](/wiki/Daily_challenge)** rooms.
 
 ![Settings -> Online -> Show osu!(stable) players (experimental) in TumThai!Next](img/stable-spectate-setting.jpg "Turn on Show osu!(stable) players in Settings → Online to see and spectate stable players from TumThai (TomYum-based servers only)")
 
 ## Getting started {id=getting-started}
 
-1. Download **TumThai** or **TumThai!Next** from the [download page](/home/download) (Windows, Linux, macOS and Android). On Windows and Linux, the **Somtum Launcher** can install and update either stream for you. On macOS, see the [macOS quarantine workaround](/wiki/Lazer_private_server/Platforms#macos).
+1. Download **TumThai** or **TumThai!Next** from the [download page](/home/download) (Windows, Linux, macOS, Android, plus an unsigned **TumThai** `.ipa` for iOS & iPadOS). On Windows and Linux, the **Somtum Launcher** can install and update either stream for you. On macOS, see the [macOS quarantine workaround](/wiki/Lazer_private_server/Platforms#macos); on iPhone or iPad, see [sideloading on iOS & iPadOS](/wiki/Lazer_private_server/Platforms#ios).
 2. Start TumThai and create your account in the game (not on the website), or sign in if you already play here. Having trouble registering? Check [Can't create an account?](/wiki/Help_centre#registration).
 3. Play! TumThai updates itself whenever a new build comes out.
 
@@ -52,7 +52,7 @@ If you host your own [TomYum](https://github.com/somtum-fun/TomYum-OSS) server o
 ## More {id=more}
 
 - [TumThai and TumThai!Next](/wiki/TumThai_and_TumThai!Next)
-- [TumThai on every platform (macOS, Android, Linux)](/wiki/Lazer_private_server/Platforms)
+- [TumThai on every platform (macOS, iOS / iPadOS, Android, Linux)](/wiki/Lazer_private_server/Platforms)
 - [osu!droid](/wiki/osu!droid)
 - [Custom rulesets](/wiki/Custom_rulesets)
 - [Tools (tosu stream overlays)](/wiki/Tools)

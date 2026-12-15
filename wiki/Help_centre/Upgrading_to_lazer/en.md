@@ -8,7 +8,9 @@ osu!(stable); both use the same somtum.fun account.
 - **Windows:** download it from the [download page](/home/download), or use
   [Somtum Launcher](/home/download), which installs and starts it for you.
 - **Linux:** the AppImage on the [download page](/home/download).
+- **macOS:** the `.app` zip on the [download page](/home/download) (see [macOS setup](/wiki/Lazer_private_server/Platforms#macos)).
 - **Android:** the APK on the [download page](/home/download).
+- **iOS & iPadOS:** the unsigned TumThai `.ipa` on the [download page](/home/download) (see [sideloading on iOS & iPadOS](/wiki/Lazer_private_server/Platforms#ios)).
 
 TumThai keeps itself up to date: when there's a new version, it tells you and updates when you restart it.
 

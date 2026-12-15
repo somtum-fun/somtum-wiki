@@ -10,7 +10,7 @@ somtum.fun เป็นเซิร์ฟเวอร์ส่วนตัวข
 
 ไฟล์ทั้งหมดอยู่ใน[หน้าดาวน์โหลด](/home/download) วิธีที่ง่ายที่สุดคือ **Somtum Launcher** ซึ่งติดตั้งและอัปเดตทุกอย่างด้านล่าง และเปิดเกมให้คุณ
 
-- **TumThai** (และ **TumThai!Next**) คือ osu!lazer เวอร์ชันของเรา สำหรับ Windows, Linux, macOS และ Android ติดตั้ง (หรือให้ Somtum Launcher ติดตั้งให้) แล้วล็อกอิน มันอัปเดตตัวเอง
+- **TumThai** (และ **TumThai!Next**) คือ osu!lazer เวอร์ชันของเรา สำหรับ Windows, Linux, macOS, Android รวมถึง iOS / iPadOS (ไฟล์ `.ipa` ของสาย **TumThai** — ดู[วิธี sideload บน iOS และ iPadOS](/wiki/Lazer_private_server/Platforms#ios)) ติดตั้ง (หรือให้ Somtum Launcher ติดตั้งให้) แล้วล็อกอินได้เลย
 - **Somtum Client (`osu!(stable)`):** ติดตั้ง **Somtum Client** (`Stable` หรือ `Cutting Edge`) ผ่าน **Somtum Launcher** หรือไฟล์ติดตั้งแยก (เลิกใช้ Somtum Patcher แล้ว) ดู [Somtum Client](/wiki/Stable_client)
 - **ไคลเอนต์รุ่นเก่า (2008 ถึง 2015):** ติดตั้งจากแท็บ **Legacy** ใน Somtum Launcher หรือดาวน์โหลดไฟล์ zip แตกไฟล์ไว้ที่ไหนก็ได้ แล้วเปิด `osu!.exe` เก็บ `pkms.dll` (ระบบกันโกงของเรา) ไว้ข้าง `osu!.exe` ไม่เช่นนั้นคะแนนจะไม่ถูกส่ง ต้องใช้ Windows และ .NET Framework 3.5 (บางรุ่นปี 2015 ใช้ .NET Framework 4) หารุ่นที่ต้องการไม่เจอ? ขอได้ใน [Discord](https://discord.gg/U6Ztb3mRyz) หรือใน[ฟอรัม](/community/forums/4)
 
@@ -31,7 +31,7 @@ TumThai ซิงก์บีทแมพ สกิน และคอลเล�
 
 ## เล่นรูลเซ็ตเสริมหรือ osu!droid ได้ไหม? {id=custom-rulesets}
 
-ได้ ทั้งใน TumThai และ TumThai!Next (บน Windows, Linux, macOS และ Android) เล่นรูลเซ็ตเสริมอย่าง sentakki, Tau, Rush!, Hishigata และ osu!fps ได้พร้อมระดับดาวและ pp จาก [Pla-ra](/wiki/Custom_rulesets#scores) ติดตั้งได้ที่ **Settings → General → Custom rulesets** ส่วนผู้เล่นมือถือและแท็บเล็ตยังมีโหมด **[osu!droid](/wiki/osu!droid)** (`DR`) แบบคิดอันดับแยกให้ด้วย
+ได้ ทั้งใน TumThai (Windows, Linux, macOS, Android, iOS และ iPadOS) และ TumThai!Next (Windows, Linux, macOS และ Android) เล่นรูลเซ็ตเสริมจัดอันดับทั้ง 12 โหมดอย่าง sentakki, Tau, Rush!, Hishigata, osu!fps และ keybosu! ได้พร้อมระดับดาวและ pp จาก [Pla-ra](/wiki/Custom_rulesets#scores) ติดตั้งได้ที่ **Settings → General → Custom rulesets** ส่วนผู้เล่นมือถือและแท็บเล็ตยังมีโหมด **[osu!droid](/wiki/osu!droid)** (`DR`) แบบคิดอันดับแยกให้ด้วย
 
 ## การเชื่อมต่อด้วยไคลเอนต์ lazer ตัวอื่น {id=other-lazer-clients}
 

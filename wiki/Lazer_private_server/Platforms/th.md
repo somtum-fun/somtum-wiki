@@ -1,6 +1,6 @@
 # TumThai บนทุกแพลตฟอร์ม
 
-TumThai และ TumThai!Next เล่นได้บน Windows, Linux, macOS (ทั้ง Apple Silicon และ Intel) และ Android ทุกแพลตฟอร์มเล่นบน somtum.fun ด้วยบัญชีเดียวกัน ลีดเดอร์บอร์ดเดียวกัน และได้ pp เหมือนกัน
+TumThai เล่นได้บน Windows, Linux, macOS (ทั้ง Apple Silicon และ Intel), Android รวมถึง iOS / iPadOS (ส่วน TumThai!Next เล่นได้บน Windows, Linux, macOS และ Android) ทุกแพลตฟอร์มเล่นบน somtum.fun ด้วยบัญชีเดียวกัน ลีดเดอร์บอร์ดเดียวกัน และได้ pp เหมือนกัน
 
 ## แพลตฟอร์มของฉันรองรับเต็มที่ไหม? {id=fully-supported}
 
@@ -35,11 +35,28 @@ TumThai ไม่ได้เซ็นด้วยใบรับรองนั
 ปัจจุบันทีมพัฒนาของเรายังไม่มีเครื่อง Mac, iPhone หรือ iPad สำหรับทดสอบจริงด้วยตัวเองมากเท่าฝั่ง Windows, Linux และ Android:
 
 - **macOS:** เล่นได้ทั้งบนชิป Apple Silicon และ Intel ด้วยวิธีแก้เบื้องต้น (workaround) รันคำสั่ง `xattr -cr` สั้น ๆ ด้านบนก่อนเปิดครั้งแรก
-- **iPhone / iPad (iOS / iPadOS):** ต้องติดตั้งผ่านการ sideload บิลด์แบบไม่เป็นทางการ
+- **iPhone / iPad (iOS / iPadOS):** มีไฟล์ `.ipa` แบบยังไม่เซ็นโค้ด (unsigned) ของสาย **TumThai** ให้ดาวน์โหลดใน[หน้าดาวน์โหลด](/home/download)สำหรับนำไป sideload (ดู[ด้านล่าง](#ios))
 
 ถ้าคุณเล่น somtum.fun บนอุปกรณ์ Apple แล้วเจอบั๊ก เกมเด้ง หรือภาพเพี้ยน ฝาก[แจ้งรายงานบั๊ก](/wiki/Help_centre/Reporting_a_bug)ให้เราด้วย เพราะการแก้ไขฝั่ง Apple อาศัยข้อมูลจากผู้เล่นเป็นหลักในตอนนี้!
 
 <!-- TODO(owner-image): macOS Gatekeeper dialog + Terminal showing xattr -cr /Applications/TumThai.app -->
+
+## บน iPhone และ iPad (iOS และ iPadOS) {id=ios}
+
+เรามีไฟล์ `.ipa` แบบยังไม่เซ็นโค้ด (unsigned) ของสายหลัก **TumThai** (`.NET 10`) ให้ดาวน์โหลดที่[หน้าดาวน์โหลด](/home/download) (`TumThai-<version>-ios-unsigned.ipa`) รองรับทั้งโหมดจอสัมผัส **[osu!droid (`DR`)](/wiki/osu!droid)** และ**[รูลเซ็ตเสริม](/wiki/Custom_rulesets)** *(ส่วนสาย TumThai!Next ยังไม่มีบิลด์สำหรับ iOS / iPadOS ในตอนนี้)*
+
+เนื่องจากตัวเกมไม่ได้อยู่บน App Store และไม่ได้เซ็นด้วยใบรับรองนักพัฒนาแบบเสียเงินของ Apple คุณจึงต้องติดตั้งไฟล์ `.ipa` ด้วยวิธี **sideload** ตามขั้นตอนต่อไปนี้:
+
+1. ดาวน์โหลดไฟล์ **`TumThai-<version>-ios-unsigned.ipa`** จาก[หน้าดาวน์โหลด](/home/download)
+2. นำไฟล์ `.ipa` ไปติดตั้งผ่านเครื่องมือ sideload ตัวที่คุณสะดวก:
+   - **SideStore หรือ AltStore (ใช้ Apple ID ฟรี ต่ออายุทุก 7 วัน):** ล็อกอินด้วย Apple ID ฟรีเพื่อติดตั้งแอปได้ทันที ใบรับรองของ Apple ID ฟรีจะมีอายุ **7 วัน** จึงต้องกดต่ออายุ (refresh) ก่อนครบ 7 วันผ่าน SideStore บนเครื่องโดยตรงผ่าน Wi-Fi หรือผ่าน AltStore คู่กับ AltServer บน PC/Mac โดยบีทแมพ สกิน และการตั้งค่าทั้งหมดจะยังอยู่ครบ
+   - **Sideloadly (Windows / macOS):** เสียบสายหรือต่อ Wi-Fi กับ iPhone / iPad ลากไฟล์ `TumThai-<version>-ios-unsigned.ipa` เข้าโปรแกรม Sideloadly แล้วเซ็นด้วย Apple ID ฟรีหรือแบบเสียเงิน (หากใช้ Apple ID ฟรี แนะนำให้เปิดระบบต่ออายุอัตโนมัติผ่าน Wi-Fi ของ Sideloadly ไว้ด้วย)
+   - **TrollStore หรือแอปเซ็นด้วยใบรับรองนักพัฒนาแบบเสียเงิน:** หากเวอร์ชัน iOS / iPadOS ของเครื่องคุณรองรับ **TrollStore** หรือมีใบรับรองนักพัฒนาแบบรายปี (ติดตั้งผ่านแอปอย่าง Feather, ESign หรือ Scarlet) ก็ติดตั้งไฟล์ `.ipa` ได้โดยตรงโดยไม่ติดจำกัดเวลา 7 วัน
+3. **เปิดโหมดนักพัฒนา (Developer Mode บน iOS 16 ขึ้นไป):** เมื่อ sideload แอปด้วย Apple ID ครั้งแรก ระบบจะให้เปิด Developer Mode ก่อน:
+   - เข้าไปที่ **การตั้งค่า (Settings) → ความเป็นส่วนตัวและความปลอดภัย (Privacy & Security) → โหมดนักพัฒนา (Developer Mode)** แล้วกดเปิดสวิตช์
+   - รีสตาร์ต iPhone หรือ iPad 1 ครั้ง เมื่อเครื่องเปิดขึ้นมาแล้วให้กดยืนยัน **เปิดใช้ (Turn On)** บนหน้าจอ
+   - หากเปิดแอปแล้วขึ้นว่า *นักพัฒนาที่ไม่ได้รับความเชื่อถือ (Untrusted Developer)* ให้เข้าไปกดเชื่อถือ Apple ID ของตัวเอง 1 ครั้งที่ **การตั้งค่า (Settings) → ทั่วไป (General) → การจัดการ VPN และอุปกรณ์ (VPN & Device Management)**
+4. **การอัปเดต TumThai บน iOS / iPadOS:** แอปที่ sideload บน iOS จะอัปเดตตัวเองจากในเกมโดยตรงไม่ได้ เมื่อมี TumThai เวอร์ชันใหม่ออกมา ให้ดาวน์โหลดไฟล์ `TumThai-<version>-ios-unsigned.ipa` ตัวล่าสุดจาก[หน้าดาวน์โหลด](/home/download) แล้วกดติดตั้ง**ทับ**แอปเดิมผ่านเครื่องมือ sideload และ Apple ID เดิม เพื่อให้บีทแมพ สกิน และการตั้งค่าทั้งหมดอยู่ครบเหมือนเดิม
 
 ## บน Android {id=android}
 

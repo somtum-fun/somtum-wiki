@@ -2,7 +2,7 @@
 
 **TumThai** และ **TumThai!Next** คือไคลเอนต์ osu!lazer ของ somtum.fun ทั้งคู่ใช้บัญชี ลีดเดอร์บอร์ด pp และอันดับเดียวกันทั้งหมด ต่างกันแค่ความถี่ในการอัปเดตและงานปรับแต่งประสิทธิภาพตัวเกมที่ได้ก่อนหลัง
 
-ติดตั้งตัวไหนก็ได้ (หรือสลับไปมาได้) ผ่าน **Somtum Launcher** บน Windows และ Linux ดาวน์โหลดจาก[หน้าดาวน์โหลด](/home/download) บน macOS และ Android หรือเปลี่ยนสายอัปเดตในเกมที่ **Settings → General → Updates → Release stream**
+ติดตั้งตัวไหนก็ได้ (หรือสลับไปมาได้) ผ่าน **Somtum Launcher** บน Windows และ Linux ดาวน์โหลดจาก[หน้าดาวน์โหลด](/home/download) บน macOS, Android และ iOS / iPadOS (ไฟล์ `.ipa` แบบ unsigned ของสาย **TumThai**) หรือเปลี่ยนสายอัปเดตในเกมที่ **Settings → General → Updates → Release stream**
 
 ## เปรียบเทียบกันชัด ๆ {id=comparison}
 
@@ -15,10 +15,10 @@
 | **ฟีเจอร์ด้านประสิทธิภาพ** | ตั้งค่ามาตรฐานของ lazer และโหมด potato | **ทดสอบเครื่อง 5 วินาทีตอนเปิดครั้งแรก**, พรีเซ็ต (*High → Extreme Potato*), แยกสเกลภาพและจำกัดเฟรมเรตระหว่างเมนูกับตอนเล่น, ปรับแต่ง Veldrid/FBO, จัดการความร้อนบน Android |
 | **ธีม osu!(stable)** | มี | มี |
 | **หน้าสรุปผล (Results)** | `osu!lazer`, `osu!stable`, **Spotlight**, **Torii-style** และ **Rev 11** (ค่าเริ่มต้น `Automatic`) | `osu!lazer`, `osu!stable`, **Spotlight**, **Torii-style** และ **Rev 11** (ค่าเริ่มต้น `Automatic`) |
-| **osu!droid และรูลเซ็ตเสริม** | รองรับ (PC, Mac และ Android) | รองรับ (PC, Mac และ Android) |
+| **osu!droid และรูลเซ็ตเสริม** | รองรับ (PC, Mac, Android, iOS และ iPadOS) | รองรับ (PC, Mac และ Android) |
 | **ซิงก์กับ lazer และ fork อื่น** | รองรับ (`osu!lazer`, Tachyon, Torii, g0v0 ฯลฯ) | รองรับ (`osu!lazer`, Tachyon, Torii, g0v0 ฯลฯ) |
 | **ดูคนเล่น `osu!(stable)` (Spectate)** | รองรับ (เซิร์ฟเวอร์ TomYum เช่น somtum.fun) | รองรับ (เซิร์ฟเวอร์ TomYum เช่น somtum.fun) |
-| **แพลตฟอร์ม** | Windows, Linux, macOS (Apple Silicon และ Intel), Android | Windows, Linux, macOS (Apple Silicon และ Intel), Android |
+| **แพลตฟอร์ม** | Windows, Linux, macOS (Apple Silicon และ Intel), Android, **iOS และ iPadOS** (ไฟล์ `.ipa` แบบ unsigned) | Windows, Linux, macOS (Apple Silicon และ Intel), Android |
 
 ## เลือกตัวไหนดี? {id=which-one}
 
@@ -57,6 +57,6 @@ TumThai!Next รันบน **.NET 11** คู่กับ [tumthai-framework](
 ## ดูเพิ่มเติม {id=see-also}
 
 - [เล่น osu!lazer บนเซิร์ฟเวอร์ส่วนตัว](/wiki/Lazer_private_server)
-- [TumThai บนทุกแพลตฟอร์ม (macOS, Android, Linux)](/wiki/Lazer_private_server/Platforms)
+- [TumThai บนทุกแพลตฟอร์ม (macOS, iOS / iPadOS, Android, Linux)](/wiki/Lazer_private_server/Platforms)
 - [osu!droid](/wiki/osu!droid)
 - [รูลเซ็ตเสริม](/wiki/Custom_rulesets)

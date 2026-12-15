@@ -2,13 +2,13 @@
 
 บน somtum.fun มีตัวเกมให้เลือกเล่น 3 ตระกูล แบ่งออกเป็น **5 สายอัปเดต (release streams)** ทุกสายใช้**บัญชี somtum.fun เดียวกัน** และส่งคะแนนขึ้น**ลีดเดอร์บอร์ดและตารางอันดับชุดเดียวกันทั้งหมด**
 
-บน Windows และ Linux คุณติดตั้ง อัปเดต และสลับสายตัวเกมทั้ง 5 สายได้จากหน้าต่างเดียวใน **[Somtum Launcher](/home/download)** ส่วนบน macOS และ Android ดาวน์โหลด **TumThai** หรือ **TumThai!Next** ได้จาก[หน้าดาวน์โหลด](/home/download)โดยตรง
+บน Windows และ Linux คุณติดตั้ง อัปเดต และสลับสายตัวเกมทั้ง 5 สายได้จากหน้าต่างเดียวใน **[Somtum Launcher](/home/download)** ส่วนบน macOS, Android และ iOS / iPadOS (ไฟล์ `.ipa` แบบ unsigned ของสาย **TumThai**) ดาวน์โหลด **TumThai** หรือ **TumThai!Next** ได้จาก[หน้าดาวน์โหลด](/home/download)โดยตรง
 
 ## เปรียบเทียบภาพรวม {id=comparison}
 
 | ตระกูลตัวเกม | สายอัปเดต | อ้างอิงโค้ดจาก | รันไทม์และระบบที่รองรับ | เหมาะกับใคร |
 | :-- | :-- | :-- | :-- | :-- |
-| **osu!lazer** | **[TumThai](#tumthai)** | `osu!lazer` รุ่นออกปกติ (releases) | `.NET 10` — Windows, Linux, macOS, Android | เล่น lazer ทั่วไป: อัปเดตนิ่ง มีรูลเซ็ตเสริม `osu!droid` และธีม `osu!(stable)` |
+| **osu!lazer** | **[TumThai](#tumthai)** | `osu!lazer` รุ่นออกปกติ (releases) | `.NET 10` — Windows, Linux, macOS, Android, iOS และ iPadOS (`.ipa`) | เล่น lazer ทั่วไป: อัปเดตนิ่ง มีรูลเซ็ตเสริม `osu!droid` และธีม `osu!(stable)` |
 | **osu!lazer** | **[TumThai!Next](#tumthai-next)** | `osu!lazer` สาย `master` + โค้ดเร่งประสิทธิภาพของเรา | **`.NET 11`** — Windows, Linux, macOS, Android | เน้น FPS สูงสุด มีระบบทดสอบเครื่อง 5 วินาที ปรับสเกลภาพ จัดการความร้อนบนมือถือ และได้ฟีเจอร์ใหม่ก่อนใคร |
 | **osu!(stable)** | **[Stable](#stable)** | `osu!` สาย `stable40` | `.NET Framework 4.7.2+` — Windows, Linux (Wine) | คนที่ชอบความรู้สึกของ `osu!(stable)` แบบดั้งเดิม |
 | **osu!(stable)** | **[Cutting Edge](#cutting-edge)** | `osu!` สาย `cuttingedge` | `.NET Framework 4.7.2+` — Windows, Linux (Wine) | ได้อัปเดตฝั่ง `osu!(stable)` เร็วกว่า และใช้จัดแข่งด้วย Tournament Client |
@@ -81,4 +81,4 @@
 - [TumThai และ TumThai!Next](/wiki/TumThai_and_TumThai!Next)
 - [Somtum Client (osu!(stable))](/wiki/Stable_client)
 - [ไคลเอนต์รุ่นเก่า (2008–2015)](/wiki/Old_clients)
-- [TumThai บนทุกแพลตฟอร์ม (macOS, Android, Linux)](/wiki/Lazer_private_server/Platforms)
+- [TumThai บนทุกแพลตฟอร์ม (macOS, iOS / iPadOS, Android, Linux)](/wiki/Lazer_private_server/Platforms)

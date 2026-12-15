@@ -1,6 +1,6 @@
 # TumThai on every platform
 
-TumThai and TumThai!Next run on Windows, Linux, macOS (Apple Silicon and Intel) and Android, and every one of them plays on somtum.fun with the same account, the same leaderboards and the same pp.
+TumThai runs on Windows, Linux, macOS (Apple Silicon and Intel), Android, and iOS / iPadOS — and TumThai!Next runs on Windows, Linux, macOS and Android. Every one of them plays on somtum.fun with the same account, the same leaderboards and the same pp.
 
 ## Is my platform fully supported? {id=fully-supported}
 
@@ -35,11 +35,28 @@ One-time workaround to clear that flag:
 Right now, nobody on our dev team owns a Mac, iPhone or iPad, so we can't test Apple hardware hands-on as much as Windows, Linux and Android:
 
 - **macOS:** builds run natively on Apple Silicon and Intel using the one-line `xattr -cr` workaround above.
-- **iPhone / iPad (iOS / iPadOS):** requires sideloading an unofficial build.
+- **iPhone / iPad (iOS / iPadOS):** available as an unsigned **TumThai** `.ipa` on the [download page](/home/download) for sideloading (see [below](#ios)).
 
 If you play somtum.fun on any Apple device and run into a bug, crash or rendering quirk, please [report it to us](/wiki/Help_centre/Reporting_a_bug) — Apple fixes rely on player reports for now!
 
 <!-- TODO(owner-image): macOS Gatekeeper dialog + Terminal showing xattr -cr /Applications/TumThai.app -->
+
+## On iPhone and iPad (iOS & iPadOS) {id=ios}
+
+We publish an unsigned `.ipa` for the steady **TumThai** (`.NET 10`) stream on the [download page](/home/download) (`TumThai-<version>-ios-unsigned.ipa`). It supports both **[osu!droid (`DR`)](/wiki/osu!droid)** touch play and **[custom rulesets](/wiki/Custom_rulesets)**. *(TumThai!Next isn't built for iOS / iPadOS yet.)*
+
+Because TumThai isn't on the App Store or signed with a paid Apple distribution certificate, you install the `.ipa` by **sideloading** it:
+
+1. Download **`TumThai-<version>-ios-unsigned.ipa`** from the [download page](/home/download).
+2. Sideload the `.ipa` using one of these tools:
+   - **SideStore or AltStore (free Apple ID, 7-day refresh):** sign in with any free Apple ID to install TumThai. Free Apple ID certificates expire after **7 days**, so let SideStore (on-device over Wi-Fi) or AltStore (with AltServer on your PC or Mac) refresh the app before the 7 days are up — your beatmaps, skins and settings stay intact.
+   - **Sideloadly (Windows / macOS):** connect your iPhone or iPad, drag `TumThai-<version>-ios-unsigned.ipa` into Sideloadly, and sign with a free or paid Apple ID (enable Sideloadly's automatic Wi-Fi refresh if you use a free 7-day Apple ID).
+   - **TrollStore or a paid certificate signer:** if your device supports **TrollStore**, or you sign with a paid Apple Developer certificate / signing app (such as Feather, ESign or Scarlet), install the `.ipa` directly without the 7-day refresh limit.
+3. **Turn on Developer Mode (iOS 16 and newer):** if you sideload with an Apple ID for the first time, iOS requires Developer Mode:
+   - Open **Settings → Privacy & Security → Developer Mode** and toggle it **On**.
+   - Restart your iPhone or iPad, then tap **Turn On** on the prompt after unlocking.
+   - If iOS says *Untrusted Developer*, trust your Apple ID once under **Settings → General → VPN & Device Management**.
+4. **Updating TumThai on iOS / iPadOS:** sideloaded iOS apps can't update themselves directly. When a new TumThai release comes out, grab the latest `TumThai-<version>-ios-unsigned.ipa` from the [download page](/home/download) and install it **over** your existing TumThai app with the same sideloader and Apple ID so your beatmaps, skins and settings are kept.
 
 ## On Android {id=android}
 

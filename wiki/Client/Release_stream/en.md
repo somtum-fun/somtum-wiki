@@ -2,13 +2,13 @@
 
 somtum.fun supports three client families across **five playable release streams**. Every stream signs in with the **same somtum.fun account** and submits scores to the **same beatmap leaderboards and rankings**.
 
-On Windows and Linux, the **[Somtum Launcher](/home/download)** installs, updates and switches between all five streams from one window. On macOS and Android, grab **TumThai** or **TumThai!Next** straight from the [download page](/home/download).
+On Windows and Linux, the **[Somtum Launcher](/home/download)** installs, updates and switches between all five streams from one window. On macOS, Android, and iOS / iPadOS (unsigned **TumThai** `.ipa`), grab **TumThai** or **TumThai!Next** straight from the [download page](/home/download).
 
 ## At a glance {id=comparison}
 
 | Family | Stream | Follows | Runtime & platforms | Who it's for |
 | :-- | :-- | :-- | :-- | :-- |
-| **osu!lazer** | **[TumThai](#tumthai)** | Official `osu!lazer` releases | `.NET 10` — Windows, Linux, macOS, Android | Everyday lazer play: steady updates, custom rulesets, `osu!droid`, `osu!(stable)` theme |
+| **osu!lazer** | **[TumThai](#tumthai)** | Official `osu!lazer` releases | `.NET 10` — Windows, Linux, macOS, Android, iOS & iPadOS (`.ipa`) | Everyday lazer play: steady updates, custom rulesets, `osu!droid`, `osu!(stable)` theme |
 | **osu!lazer** | **[TumThai!Next](#tumthai-next)** | `osu!lazer` `master` + our engine branch | **`.NET 11`** — Windows, Linux, macOS, Android | Extra FPS, 5s hardware benchmark & presets, render scale, mobile heat tuning, newest features first |
 | **osu!(stable)** | **[Stable](#stable)** | `osu!` `stable40` | `.NET Framework 4.7.2+` — Windows, Linux (Wine) | Players who prefer classic `osu!(stable)` |
 | **osu!(stable)** | **[Cutting Edge](#cutting-edge)** | `osu!` `cuttingedge` | `.NET Framework 4.7.2+` — Windows, Linux (Wine) | Newer `osu!(stable)` changes first, plus the tournament client |
@@ -81,4 +81,4 @@ See [Old clients (2008–2015)](/wiki/Old_clients) for what each era supports.
 - [TumThai and TumThai!Next](/wiki/TumThai_and_TumThai!Next)
 - [Somtum Client (osu!(stable))](/wiki/Stable_client)
 - [Old clients (2008–2015)](/wiki/Old_clients)
-- [TumThai on every platform (macOS, Android, Linux)](/wiki/Lazer_private_server/Platforms)
+- [TumThai on every platform (macOS, iOS / iPadOS, Android, Linux)](/wiki/Lazer_private_server/Platforms)

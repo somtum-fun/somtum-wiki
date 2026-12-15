@@ -6,7 +6,7 @@ Instead of treating touch like a nerfed mouse play, osu!droid gives phone and ta
 
 ## How to play {id=playing}
 
-1. Install **TumThai!Next** or **TumThai** on your Android phone or tablet from the [download page](/home/download) (or run it on any touchscreen device).
+1. Install **TumThai!Next** or **TumThai** on your Android phone or tablet — or sideload the **TumThai** `.ipa` on your **iPhone or iPad (iOS & iPadOS)** — from the [download page](/home/download) (see [sideloading on iOS & iPadOS](/wiki/Lazer_private_server/Platforms#ios), or run it on any touchscreen device).
 2. Switch to the **osu!** ruleset, open the **Mod select** screen, and pick **osu!droid (`DR`)** under *Conversion*.
 3. Tap, stream and slide directly on the screen.
 
@@ -29,9 +29,10 @@ Selecting **osu!droid (`DR`)** adapts standard osu! beatmaps to match osu!droid'
 - **Own rankings and profile tab:** global and country rankings, plus an **osu!droid** tab on your profile with your rank graph, top plays and recent scores.
 - **Performance points (pp):** ranked plays earn pp tuned for osu!droid's circle sizes and hit windows, weighted the same way as standard osu! (`95%` per spot).
 
-## Android & replay notes {id=notes}
+## Mobile & replay notes {id=notes}
 
-- **Turn off accessibility services while playing:** scores aren't submitted on Android while an accessibility service is active, because auto-tapper apps work through Android's Accessibility API. If one is turned on, TumThai shows its name so you can switch it off in **Settings → Accessibility**.
+- **On iPhone and iPad (iOS & iPadOS):** osu!droid (`DR`) is supported in the unsigned **TumThai** `.ipa` on the [download page](/home/download) — install it with SideStore / AltStore, Sideloadly or TrollStore (see [On iPhone and iPad](/wiki/Lazer_private_server/Platforms#ios)).
+- **Turn off accessibility services while playing on Android:** scores aren't submitted on Android while an accessibility service is active, because auto-tapper apps work through Android's Accessibility API. If one is turned on, TumThai shows its name so you can switch it off in **Settings → Accessibility**.
 - **No video replay rendering:** pressing **Render replay** on a score page (or running `/render` on Discord) isn't available for `DR` scores because o!rdr doesn't support osu!droid replays. You can still download and watch every osu!droid replay inside TumThai.
 
 ## See also {id=see-also}

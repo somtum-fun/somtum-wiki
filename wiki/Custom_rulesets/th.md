@@ -19,12 +19,13 @@
 | [Sandbox](https://github.com/EVAST9919/lazer-sandbox) | ของสนุก ๆ ที่ทำด้วย osu!framework (จัดอันดับด้วยคะแนนเท่านั้น) | EVAST9919 |
 | [bosu](https://github.com/EVAST9919/bosu) | อิงจาก "I wanna be the Boshy" | EVAST9919 |
 | [touhosu](https://github.com/EVAST9919/touhosu) | อิงจาก Touhou | EVAST9919 |
+| [keybosu!](https://github.com/egehankara/keybosu) | เปลี่ยนคีย์บอร์ดจริงทั้งแผงให้เป็นสนามเล่น กดแต่ละปุ่มให้ตรงจังหวะที่ช่องเต็ม (แปลงบีทแมพ osu! ได้อัตโนมัติ) | egehankara |
 
 แต่ละรูลเซ็ตเป็นของผู้พัฒนา บั๊กในตัวเกมเพลย์ให้รายงานที่หน้าของรูลเซ็ตนั้น ส่วนปัญหาเรื่องคะแนน pp หรือลีดเดอร์บอร์ดให้รายงานกับเรา
 
 ## ติดตั้งรูลเซ็ต {id=install}
 
-รูลเซ็ตเสริมใช้ได้ทั้งใน **TumThai** และ **TumThai!Next** บน Windows, Linux, macOS และ Android (ไม่รองรับใน Somtum Client `osu!(stable)` และไคลเอนต์รุ่นเก่าปี 2008–2015)
+รูลเซ็ตเสริมใช้ได้ใน **TumThai** (บน Windows, Linux, macOS, Android, iOS และ iPadOS) และ **TumThai!Next** (บน Windows, Linux, macOS และ Android) โดยไม่รองรับใน Somtum Client `osu!(stable)` และไคลเอนต์รุ่นเก่าปี 2008–2015
 
 1. ล็อกอินเข้า TumThai หรือ TumThai!Next
 2. เปิด **Settings → General → Custom rulesets** แล้วกด **Install custom rulesets…**
@@ -39,7 +40,7 @@
 รูลเซ็ตเสริมถูกทำมาสำหรับ PC ก่อน และ**ส่วนใหญ่ไม่ได้ออกแบบมาสำหรับจอสัมผัส** บนมือถือหรือแท็บเล็ต บางตัวเล่นด้วยการสัมผัสได้ไม่ดี บางปุ่มอาจหายไปหรือใช้ยาก และบางตัวอาจใช้ไม่ได้เลย ซึ่งขึ้นอยู่กับการออกแบบของผู้พัฒนาแต่ละรูลเซ็ต
 
 - **sentakki** ทำมาสำหรับจอสัมผัสโดยเฉพาะ เหมาะที่สุดสำหรับเล่นบนมือถือ (ควบคู่กับ [osu!droid](/wiki/osu!droid))
-- **osu!fps, FPSosu!, Tau, bosu และ touhosu** ต้องใช้เมาส์และคีย์บอร์ด อาจเปิดบนมือถือได้ แต่จะเล่นยากมากเว้นแต่ต่อเมาส์และคีย์บอร์ดแยก
+- **osu!fps, FPSosu!, Tau, bosu, touhosu และ keybosu!** ต้องใช้เมาส์และ/หรือคีย์บอร์ดจริง อาจเปิดบนมือถือหรือแท็บเล็ตได้ แต่จะเล่นยากมากเว้นแต่ต่อเมาส์และคีย์บอร์ดแยก
 
 ## คะแนนและอันดับ {id=scores}
 
