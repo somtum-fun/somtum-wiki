@@ -31,7 +31,7 @@ TumThai can sync your beatmaps, skins and collections from official `osu!lazer` 
 
 ## Can I play custom rulesets or osu!droid? {id=custom-rulesets}
 
-Yes! In TumThai (Windows, Linux, macOS, Android, iOS & iPadOS) and TumThai!Next (Windows, Linux, macOS & Android) you can play 12 ranked custom rulesets like sentakki, Tau, Rush!, Hishigata, osu!fps and keybosu! — each with star ratings and pp powered by [Pla-ra](/wiki/Custom_rulesets#scores). Install them from **Settings → General → Custom rulesets**. Phone and tablet players also get ranked **[osu!droid](/wiki/osu!droid)** (`DR`) with its own leaderboards and rankings.
+Yes! In TumThai (Windows, Linux, macOS, Android, iOS & iPadOS) and TumThai!Next (Windows, Linux, macOS & Android) you can play 13 ranked custom rulesets like sentakki, Tau, Rush!, Hishigata, osu!fps, keybosu! and osu!space — each with star ratings and pp powered by [Pla-ra](/wiki/Custom_rulesets#scores). Install them from **Settings → General → Custom rulesets**. Phone and tablet players also get ranked **[osu!droid](/wiki/osu!droid)** (`DR`) with its own leaderboards and rankings.
 
 ## Connecting with another lazer client {id=other-lazer-clients}
 

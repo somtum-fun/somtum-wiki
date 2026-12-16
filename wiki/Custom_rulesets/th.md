@@ -20,6 +20,7 @@
 | [bosu](https://github.com/EVAST9919/bosu) | อิงจาก "I wanna be the Boshy" | EVAST9919 |
 | [touhosu](https://github.com/EVAST9919/touhosu) | อิงจาก Touhou | EVAST9919 |
 | [keybosu!](https://github.com/egehankara/keybosu) | เปลี่ยนคีย์บอร์ดจริงทั้งแผงให้เป็นสนามเล่น กดแต่ละปุ่มให้ตรงจังหวะที่ช่องเต็ม (แปลงบีทแมพ osu! ได้อัตโนมัติ) | egehankara |
+| [osu!space](https://github.com/michioxd/osu-space) | โหมดเล็งตาราง 3×3 พอร์ตจาก Sound Space Plus (Rhythia) | michioxd |
 
 แต่ละรูลเซ็ตเป็นของผู้พัฒนา บั๊กในตัวเกมเพลย์ให้รายงานที่หน้าของรูลเซ็ตนั้น ส่วนปัญหาเรื่องคะแนน pp หรือลีดเดอร์บอร์ดให้รายงานกับเรา
 

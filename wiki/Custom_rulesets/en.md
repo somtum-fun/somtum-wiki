@@ -20,6 +20,7 @@ These are the rulesets somtum.fun ranks right now. Staff add more over time; the
 | [bosu](https://github.com/EVAST9919/bosu) | Based on "I wanna be the Boshy" | EVAST9919 |
 | [touhosu](https://github.com/EVAST9919/touhosu) | Based on Touhou | EVAST9919 |
 | [keybosu!](https://github.com/egehankara/keybosu) | Turns your physical keyboard into the playfield — press each key as its square fills up (converts any osu! beatmap automatically) | egehankara |
+| [osu!space](https://github.com/michioxd/osu-space) | 3×3 grid aim rhythm mode ported from Sound Space Plus (Rhythia) | michioxd |
 
 Each ruleset belongs to its developers. Report a bug in the gameplay itself on that ruleset's page; report a problem with scores, pp or leaderboards here to us.
 

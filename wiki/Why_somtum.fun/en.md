@@ -10,7 +10,7 @@ somtum.fun is a free, fan-run osu! private server, open to players worldwide. We
 - **Old clients welcome:** 75 osu! builds from 2008 to 2015, rebuilt to connect here.
 - **Built-in pp calculator:** every beatmap page on the website has one: pick mods, misses, combo and accuracy and see what a pass would be worth, in every mode (converted maps too). Every play's pp is worked out on the server, Relax and Autopilot included, and [Somtum Client](/wiki/Stable_client) (`osu!(stable)`) includes a built-in live pp counter.
 - **Earn custom medals** the community asked for, on top of osu!'s own.
-- **Custom rulesets:** play 12 ranked custom rulesets — Sentakki, Tau, Rush!, Soyokaze, keybosu! and more — in TumThai, with their own leaderboards and rankings.
+- **Custom rulesets:** play 13 ranked custom rulesets — Sentakki, Tau, Rush!, Soyokaze, keybosu!, osu!space and more — in TumThai, with their own leaderboards and rankings.
 - **More to play:** Relax and Autopilot boards, [osu!dan](/wiki/osu!dan) courses, the [Daily challenge](/wiki/Daily_challenge) and [Map of the day](/wiki/Map_of_the_day).
 - **Watch any play as a video:** render a replay on its score page or from our Discord bot, in your own skin.
 - **Frequent updates:** we fix and add things all the time; see the [changelog](/home/changelog).
@@ -27,7 +27,7 @@ Your profile, friends, scores and rankings are the same in all of them and on th
 ## More ways to play {id=more-ways-to-play}
 
 - **Relax and Autopilot** with their own leaderboards, rankings and pp, in TumThai and osu!(stable). See [Relax and Autopilot](/wiki/FAQ#relax-and-autopilot) and [Performance points](/wiki/Performance_points).
-- **Custom rulesets** from [rulesets.info](https://rulesets.info), installed right in TumThai (**Settings → General → Custom rulesets**): Sentakki, Tau, Rush!, Hishigata, Soyokaze, FPSosu, osu!fps, Swing, Sandbox, bosu!, Touhosu and keybosu!. Ranked custom rulesets award star ratings and weighted pp via [Pla-ra](/wiki/Custom_rulesets).
+- **Custom rulesets** from [rulesets.info](https://rulesets.info), installed right in TumThai (**Settings → General → Custom rulesets**): Sentakki, Tau, Rush!, Hishigata, Soyokaze, FPSosu, osu!fps, Swing, Sandbox, bosu!, Touhosu, keybosu! and osu!space. Ranked custom rulesets award star ratings and weighted pp via [Pla-ra](/wiki/Custom_rulesets).
 - **Replay videos:** render any osu! play as a video, with [o!rdr](https://ordr.issou.best), from its score page or with our Discord bot's `/render`, in the skin you pick.
 - **[osu!dan](/wiki/osu!dan)**: osu!mania dan courses with real rules (no pausing, accuracy, mods), and clears on your profile.
 - **[Daily challenge](/wiki/Daily_challenge)** and **[Map of the day](/wiki/Map_of_the_day)**.

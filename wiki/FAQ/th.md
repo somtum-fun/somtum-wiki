@@ -31,7 +31,7 @@ TumThai ซิงก์บีทแมพ สกิน และคอลเล�
 
 ## เล่นรูลเซ็ตเสริมหรือ osu!droid ได้ไหม? {id=custom-rulesets}
 
-ได้ ทั้งใน TumThai (Windows, Linux, macOS, Android, iOS และ iPadOS) และ TumThai!Next (Windows, Linux, macOS และ Android) เล่นรูลเซ็ตเสริมจัดอันดับทั้ง 12 โหมดอย่าง sentakki, Tau, Rush!, Hishigata, osu!fps และ keybosu! ได้พร้อมระดับดาวและ pp จาก [Pla-ra](/wiki/Custom_rulesets#scores) ติดตั้งได้ที่ **Settings → General → Custom rulesets** ส่วนผู้เล่นมือถือและแท็บเล็ตยังมีโหมด **[osu!droid](/wiki/osu!droid)** (`DR`) แบบคิดอันดับแยกให้ด้วย
+ได้ ทั้งใน TumThai (Windows, Linux, macOS, Android, iOS และ iPadOS) และ TumThai!Next (Windows, Linux, macOS และ Android) เล่นรูลเซ็ตเสริมจัดอันดับทั้ง 13 โหมดอย่าง sentakki, Tau, Rush!, Hishigata, osu!fps, keybosu! และ osu!space ได้พร้อมระดับดาวและ pp จาก [Pla-ra](/wiki/Custom_rulesets#scores) ติดตั้งได้ที่ **Settings → General → Custom rulesets** ส่วนผู้เล่นมือถือและแท็บเล็ตยังมีโหมด **[osu!droid](/wiki/osu!droid)** (`DR`) แบบคิดอันดับแยกให้ด้วย
 
 ## การเชื่อมต่อด้วยไคลเอนต์ lazer ตัวอื่น {id=other-lazer-clients}
 
