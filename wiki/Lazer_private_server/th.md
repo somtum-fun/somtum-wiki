@@ -9,7 +9,7 @@ somtum.fun เป็นเซิร์ฟเวอร์ osu! ส่วนตั
 - **รีเพลย์** ทั้งบนหน้าเว็บและในเกม พร้อมหน้าสรุปผลแบบ **Spotlight**, **Torii-style**, **Rev 11** และ **`osu!stable`** รวมถึง**ธีมหน้าตา osu!(stable)** ซึ่งเลือกดูตัวอย่างและตั้งค่าได้ตั้งแต่หน้า **First-Run Setup** (หรือเปิดใหม่ได้ทุกเมื่อที่ **Settings → General → Run setup wizard…**)
 - **Relax และ Autopilot** มี pp และตารางอันดับแยกของตัวเอง ดู [Relax และ Autopilot](/wiki/Relax_and_Autopilot)
 - **[osu!droid](/wiki/osu!droid)** (`DR`) โหมดจอสัมผัสแบบคิดอันดับสำหรับมือถือและแท็บเล็ต พร้อมลีดเดอร์บอร์ดและอันดับแยก
-- **[รูลเซ็ตเสริม](/wiki/Custom_rulesets)** เช่น sentakki, Tau, Rush! และ keybosu! พร้อมระดับดาวและ pp จาก [Pla-ra](https://github.com/somtum-fun/plara)
+- **[รูลเซ็ตเสริม](/wiki/Custom_rulesets)** เช่น sentakki, Tau, Rush!, keybosu! และ osu!space พร้อมระดับดาวและ pp จาก [Pla-ra](https://github.com/somtum-fun/plara)
 - **[ภารกิจรายวัน (Daily challenge)](/wiki/Daily_challenge)**
 
 ![Settings -> Online -> Show osu!(stable) players (experimental) ใน TumThai!Next](img/stable-spectate-setting.jpg "เปิด Show osu!(stable) players ใน Settings → Online เพื่อดูรายชื่อและกด spectate ผู้เล่นฝั่ง stable จากใน TumThai (เฉพาะเซิร์ฟเวอร์ที่ใช้ TomYum)")

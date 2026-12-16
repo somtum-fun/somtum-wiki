@@ -34,14 +34,21 @@ Custom rulesets work in **TumThai** (on Windows, Linux, macOS, Android, iOS and 
 
 The same window shows when a ruleset has an **update**: press **Update**, then restart TumThai. Removing a ruleset also takes effect when TumThai restarts. If you spectate someone playing a ruleset you haven't installed yet, TumThai offers to download it for you.
 
-Only the version somtum.fun ranks submits scores, so install and update rulesets from this window. If a ruleset says *Doesn't work with this TumThai version*, it needs an update from its developers; until then it can't be played.
+Only the version somtum.fun ranks submits scores, so install and update rulesets from this window. TumThai warns you in-game right away if an installed ruleset is out of date or won't submit scores (click the notification to open **Custom rulesets** and update it). If a ruleset says *Doesn't work with this TumThai version*, it needs an update from its developers; until then it can't be played.
 
 ### On phones and tablets {id=touch}
 
 Custom rulesets are made by their developers for PC first, and **most aren't designed for touchscreens**. On a phone or tablet, some can't be played properly by touch, some controls may be missing or awkward, and some may not work at all. This comes from how each ruleset is made, so only the ruleset's developers can add touch support.
 
 - **sentakki** is made for touch and is the best one to start with on mobile (alongside [osu!droid](/wiki/osu!droid)).
+- **osu!space** includes **Relative** and **Absolute** touch input modes and a touch sensitivity slider under **Settings → osu!space**.
 - **osu!fps, FPSosu!, Tau, bosu, touhosu and keybosu!** need a mouse and/or physical keyboard. They may load on a phone or tablet, but expect them to be hard or impossible to play without plugging in a mouse or keyboard.
+
+## Multiplayer, playlists, spectating and profiles {id=online}
+
+- **Multiplayer & Playlists:** all 13 ranked custom rulesets can be played in realtime **Multiplayer** rooms and **Playlists** (including custom mod settings) on any online `osu!standard` beatmap, and ranked plays submit scores and award pp. *(Locally imported maps that don't exist online — such as `.sspm` files imported into osu!space — can only be played solo offline.)*
+- **Spectating & replays:** you can watch other players live and download `.osr` replays inside TumThai. *(Note: **keybosu!** records local `.osr` replays, though its 26-key input isn't carried over live spectator streams; **Sandbox** minigames don't record replays.)*
+- **Default profile mode:** you can pick any ranked custom ruleset as your **default game mode** in website **Account Settings**, and both the website and TumThai will open your profile on that mode automatically.
 
 ## Scores and rankings {id=scores}
 
@@ -68,6 +75,7 @@ pp = 1.2 · stars³ · accuracy⁵ · (1 − misses/notes)⁴ · length · mods
 ## What isn't supported {id=not-supported}
 
 - **Replay video renders:** score pages and `/render` on Discord can't turn custom-ruleset replays into videos (watch replays inside TumThai instead).
+- **Tournament client (`osu.Game.Tournament`):** tournaments still use the `osu!(stable)` tournament client IPC.
 - **Medals.**
 - **Somtum Client (`osu!(stable)`) and the 2008–2015 legacy clients.**
 

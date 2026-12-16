@@ -9,7 +9,7 @@ somtum.fun is a free osu! private server with full lazer support, open to player
 - **Replays**, on score pages and in the game, plus **Spotlight**, **Torii-style**, **Rev 11** and **`osu!stable`** results screens and an **osu!(stable) theme** — all selectable during **First-Run Setup** (or anytime via **Settings → General → Run setup wizard…**).
 - **Relax and Autopilot**, with their own pp and rankings. See [Relax and Autopilot](/wiki/Relax_and_Autopilot).
 - **[osu!droid](/wiki/osu!droid)** (`DR`), ranked touch play on phones and tablets with its own leaderboards and rankings.
-- **[Custom rulesets](/wiki/Custom_rulesets)** such as sentakki, Tau, Rush! and keybosu!, with star ratings and pp via [Pla-ra](https://github.com/somtum-fun/plara).
+- **[Custom rulesets](/wiki/Custom_rulesets)** such as sentakki, Tau, Rush!, keybosu! and osu!space, with star ratings and pp via [Pla-ra](https://github.com/somtum-fun/plara).
 - **[Daily challenge](/wiki/Daily_challenge)** rooms.
 
 ![Settings -> Online -> Show osu!(stable) players (experimental) in TumThai!Next](img/stable-spectate-setting.jpg "Turn on Show osu!(stable) players in Settings → Online to see and spectate stable players from TumThai (TomYum-based servers only)")
