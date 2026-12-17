@@ -20,7 +20,7 @@ These are the rulesets somtum.fun ranks right now. Staff add more over time; the
 | [bosu](https://github.com/EVAST9919/bosu) | Based on "I wanna be the Boshy" | EVAST9919 |
 | [touhosu](https://github.com/EVAST9919/touhosu) | Based on Touhou | EVAST9919 |
 | [keybosu!](https://github.com/egehankara/keybosu) | Turns your physical keyboard into the playfield — press each key as its square fills up (converts any osu! beatmap automatically) | egehankara |
-| [osu!space](https://github.com/michioxd/osu-space) | 3×3 grid aim rhythm mode ported from Sound Space Plus (Rhythia) | michioxd |
+| [osu!space](https://github.com/michioxd/osu-space) | 3×3 grid aim rhythm mode based on Sound Space and Rhythia | michioxd |
 
 Each ruleset belongs to its developers. Report a bug in the gameplay itself on that ruleset's page; report a problem with scores, pp or leaderboards here to us.
 
@@ -41,7 +41,7 @@ Only the version somtum.fun ranks submits scores, so install and update rulesets
 Custom rulesets are made by their developers for PC first, and **most aren't designed for touchscreens**. On a phone or tablet, some can't be played properly by touch, some controls may be missing or awkward, and some may not work at all. This comes from how each ruleset is made, so only the ruleset's developers can add touch support.
 
 - **sentakki** is made for touch and is the best one to start with on mobile (alongside [osu!droid](/wiki/osu!droid)).
-- **osu!space** includes **Relative** and **Absolute** touch input modes and a touch sensitivity slider under **Settings → osu!space**.
+- **osu!space** includes **Relative** and **Absolute** touch input modes and a touch sensitivity slider under **Settings → osu!space** (alongside **Approach Rate** and **Spawn Distance** sliders for note scroll speed, which you can also adjust mid-game with **F3** / **F4**).
 - **osu!fps, FPSosu!, Tau, bosu, touhosu and keybosu!** need a mouse and/or physical keyboard. They may load on a phone or tablet, but expect them to be hard or impossible to play without plugging in a mouse or keyboard.
 
 ## Multiplayer, playlists, spectating and profiles {id=online}
