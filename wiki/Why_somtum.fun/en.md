@@ -8,7 +8,7 @@ somtum.fun is a free, fan-run osu! private server, open to players worldwide. We
 - **One account everywhere:** the same account, profile and friends in TumThai (osu!lazer), osu!(stable) and the old 2008-2015 clients.
 - **osu!lazer sees osu!(stable) scores**, like on osu!: one leaderboard per map, whichever client you play on.
 - **Old clients welcome:** 75 osu! builds from 2008 to 2015, rebuilt to connect here.
-- **Built-in pp calculator:** every beatmap page on the website has one: pick mods, misses, combo and accuracy and see what a pass would be worth, in every mode (converted maps too). Every play's pp is worked out on the server, Relax and Autopilot included, and [Somtum Client](/wiki/Stable_client) (`osu!(stable)`) includes a built-in live pp counter.
+- **Built-in pp calculator (web & in-game):** every beatmap page on the website — and Song Select's **Details** tab inside TumThai & TumThai!Next — has an interactive pp calculator: pick mods, misses and accuracy and see what a pass is worth across standard modes, Relax/Autopilot, and custom rulesets. [Somtum Client](/wiki/Stable_client) (`osu!(stable)`) also includes a built-in live pp counter.
 - **Earn custom medals** the community asked for, on top of osu!'s own.
 - **Custom rulesets:** play 13 ranked custom rulesets — Sentakki, Tau, Rush!, Soyokaze, keybosu!, osu!space and more — in TumThai, with their own leaderboards and rankings.
 - **More to play:** Relax and Autopilot boards, [osu!dan](/wiki/osu!dan) courses, the [Daily challenge](/wiki/Daily_challenge) and [Map of the day](/wiki/Map_of_the_day).
@@ -20,6 +20,7 @@ somtum.fun is a free, fan-run osu! private server, open to players worldwide. We
 
 - **TumThai**, our version of osu!lazer, for Windows, Linux, macOS, Android, iOS and iPadOS. It updates itself on desktop and Android (and ships as a sideloadable `.ipa` on iOS / iPadOS). **TumThai!Next** is its faster, experimental stream, on our own framework, for players on Windows, Linux, macOS and Android who want the newest performance options first.
 - **[Somtum Client](/wiki/Stable_client)**, our standalone `osu!(stable)` build (`Stable` and `Cutting Edge`), installed through the **Somtum Launcher** or its own installer.
+- **Approved Partner Clients (`Morasooma`):** play standard modes + Relax/Autopilot on somtum.fun straight from supported partner lazer builds.
 - **osu! from 2008 to 2015**: play the client you started with.
 
 Your profile, friends, scores and rankings are the same in all of them and on this website. See [How do I connect?](/wiki/FAQ#how-do-i-connect)
@@ -37,7 +38,7 @@ Your profile, friends, scores and rankings are the same in all of them and on th
 
 ## Fair play {id=fair-play}
 
-Scores from osu!(stable) and the old clients only count with our anti-cheat running, and replays are checked after you play. The old clients are our own patched builds of each version (the old "hook" isn't used any more). Cheaters are restricted, and you can [appeal](/legal/en/Restrictions) if you think we got it wrong. TumThai, Somtum Client and our rebuilt legacy clients are the only ways in whose scores count, so everyone plays on the same terms.
+Scores from every supported client only count with our server-streamed anti-cheat active in memory (zero `pkms.dll` files on disk), and replays are checked after you play. The old clients are our own patched builds of each version (the old "hook" isn't used any more). Cheaters are restricted, and you can [appeal](/legal/en/Restrictions) if you think we got it wrong. TumThai, TumThai!Next, approved Partner Clients (`Morasooma`), Somtum Client and our rebuilt legacy clients are the only ways in whose scores count, so everyone plays on the same terms.
 
 ## Our own server, not bancho.py or g0v0 {id=our-own-server}
 

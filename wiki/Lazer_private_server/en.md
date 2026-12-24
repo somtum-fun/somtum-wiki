@@ -4,7 +4,7 @@ somtum.fun is a free osu! private server with full lazer support, open to player
 
 ## What works {id=what-works}
 
-- **Ranked play and pp:** lazer plays get pp from osu!'s own score processor, as on osu.ppy.sh (including Classic `CL`). See [Performance points](/wiki/Performance_points).
+- **Ranked play, pp, and Song Select pp calculator:** lazer plays get pp from osu!'s own score processor, as on osu.ppy.sh (including Classic `CL`), and Song Select includes a live `[pp]` badge next to the Star Rating plus an interactive **pp calculator** card in the **Details** tab. See [Performance points](/wiki/Performance_points).
 - **Multiplayer, spectating and chat** with every somtum.fun player — including spectating `osu!(stable)` players from TumThai (**Settings → Online → Show osu!(stable) players**) and the other way round *(note: watching `osu!(stable)` players from lazer only works on TomYum-based servers such as somtum.fun)*.
 - **Replays**, on score pages and in the game, plus **Spotlight**, **Torii-style**, **Rev 11** and **`osu!stable`** results screens and an **osu!(stable) theme** — all selectable during **First-Run Setup** (or anytime via **Settings → General → Run setup wizard…**).
 - **Relax and Autopilot**, with their own pp and rankings. See [Relax and Autopilot](/wiki/Relax_and_Autopilot).
@@ -24,7 +24,7 @@ Coming from `osu!(stable)`? See [Upgrading to lazer](/wiki/Help_centre/Upgrading
 
 ## Sharing beatmaps and skins with `osu!lazer` & forks {id=sync}
 
-If you already play stock **`osu!lazer`** — or a lazer fork such as **`osu!(tachyon)`**, **`Torii`** or **`g0v0`** (including Linux Flatpak/Snap installs or a custom folder) — TumThai can sync your beatmaps, skins and collections directly from it.
+If you already play stock **`osu!lazer`** — or a lazer fork such as **`Morasooma`**, **`osu!(tachyon)`**, **`Torii`** or **`g0v0`** (including Linux Flatpak/Snap installs or a custom folder) — TumThai can sync your beatmaps, skins and collections directly from it.
 
 Open **Settings → Maintenance → osu!lazer & forks** (or pick **Share with osu!lazer or forks** during First-Run Setup). If you have more than one lazer client installed, use the dropdown to pick which client to sync from — TumThai can read it even when that fork uses a newer or custom Realm database schema.
 
@@ -37,7 +37,7 @@ Open **Settings → Maintenance → osu!lazer & forks** (or pick **Share with os
 
 ## Why TumThai and not stock osu!lazer? {id=why-tumthai}
 
-Official `osu!lazer` only connects to `osu.ppy.sh`. TumThai is set up for somtum.fun and verified by our anti-cheat so your scores count. You can point another lazer client here for chat or multiplayer (see [Connecting with another lazer client](/wiki/FAQ#other-lazer-clients)), but its scores won't submit.
+Official `osu!lazer` only connects to `osu.ppy.sh`. TumThai (and approved Partner Clients with built-in somtum.fun support, such as **Morasooma** for standard modes + Relax/Autopilot) is set up for somtum.fun and verified by our server-streamed anti-cheat so your scores count. Custom rulesets and `osu!droid` (`DR`) are exclusive to TumThai and TumThai!Next. You can still point other unverified lazer clients here for chat or multiplayer (see [Connecting with another lazer client](/wiki/FAQ#other-lazer-clients)), but their scores won't submit.
 
 TumThai comes in two streams: **TumThai** (steady, follows official lazer releases on `.NET 10`) and **TumThai!Next** (tracks newest lazer master on `.NET 11`, with our performance presets, 5-second benchmark, render scaling and mobile heat tuning). Compare them on [TumThai and TumThai!Next](/wiki/TumThai_and_TumThai!Next).
 

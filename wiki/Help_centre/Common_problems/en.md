@@ -19,7 +19,7 @@ If you were still launching stock `osu!` through the retired Somtum Patcher, swi
 
 ### My antivirus or Windows blocks a download, or removed a file {id=antivirus}
 
-Our downloads aren't **code-signed**. Signing them would cost us upwards of 300€ a year, which is too much for a free community server. Without a signature, Windows and antiviruses don't know us, so they may warn about, block or quarantine the **Somtum Launcher**, **Somtum Client**, our anti-cheat (`pkms.dll`), **TumThai's** installer or our **old clients**.
+Our downloads aren't **code-signed**. Signing them would cost us upwards of 300€ a year, which is too much for a free community server. Without a signature, Windows and antiviruses don't know us, so they may warn about, block or quarantine the **Somtum Launcher**, **Somtum Client**, **TumThai's** installer or our **old clients** *(note: our anti-cheat itself streams directly into memory when you sign in, so there is no `pkms.dll` file on disk)*.
 
 **"Windows protected your PC"** (SmartScreen) when you open a download: click **More info**, then **Run anyway**.
 
@@ -29,11 +29,11 @@ Our downloads aren't **code-signed**. Signing them would cost us upwards of 300�
 
 1. Open **Windows Security**, then **Virus & threat protection**.
 2. If it already removed the file: **Protection history**, pick the entry, then **Actions**, **Restore** (or **Allow on device**).
-3. Under **Virus & threat protection settings**, click **Manage settings**, then **Exclusions**, **Add or remove exclusions**, **Add an exclusion**, **Folder**, and pick the folder: the Somtum Launcher's, the Patcher's, TumThai's or your old client's.
+3. Under **Virus & threat protection settings**, click **Manage settings**, then **Exclusions**, **Add or remove exclusions**, **Add an exclusion**, **Folder**, and pick the folder: the Somtum Launcher's, Somtum Client's (`%LOCALAPPDATA%\somtum`), TumThai's or your old client's.
 
 Other antiviruses (Avast, AVG, Kaspersky, Norton, Bitdefender, ...) have the same thing under a name like *Exceptions*, *Exclusions* or *Allowed list*. If yours still won't let it install, you can turn its real-time protection off just while you install, then turn it back on and add the exception.
 
-Only do this for files from our [download page](/home/download) (dl.somtum.fun): we never send downloads through Discord DMs or other sites. Without the anti-cheat your scores aren't submitted, so if `pkms.dll` was removed, restore it or download the client again.
+Only do this for files from our [download page](/home/download) (dl.somtum.fun): we never send downloads through Discord DMs or other sites. If an antivirus deleted `osu!.exe` or another game file, restore it or reinstall from the Somtum Launcher.
 
 ### Windows says "Part of this app has been blocked" (Smart App Control) {id=smart-app-control}
 
@@ -81,7 +81,7 @@ Usually your TumThai is out of date: an installed TumThai updates itself, or dow
 
 ### The old client won't start {id=legacy-start}
 
-Old builds need **.NET Framework 3.5** (a few 2015 builds need .NET Framework 4). On Windows 10 and 11, turn it on in **Control Panel → Programs → Turn Windows features on or off → .NET Framework 3.5**. Keep `pkms.dll` next to `osu!.exe`, or your scores aren't submitted.
+Old builds need **.NET Framework 3.5** (a few 2015 builds need .NET Framework 4). On Windows 10 and 11, turn it on in **Control Panel → Programs → Turn Windows features on or off → .NET Framework 3.5**. Make sure you're running the latest build from the **Somtum Launcher** or [download page](/home/download) (anti-cheat streams automatically in memory when you sign in).
 
 ## Accounts {id=accounts}
 

@@ -6,7 +6,7 @@ somtum.fun lets you play osu! the way it was: we rebuilt **75 osu! clients from 
 
 1. Pick a build in the **Legacy** tab of the **Somtum Launcher**, or download one directly from the [download page](/home/download).
 2. If you downloaded a zip, extract it anywhere and run `osu!.exe`.
-3. Keep `pkms.dll`, our anti-cheat, next to `osu!.exe`. Without it, your scores aren't submitted.
+3. Sign in and play! Our anti-cheat streams automatically in memory when you log in — there is no separate `pkms.dll` file to keep in the folder.
 
 The old clients need Windows and **.NET Framework 3.5** (a few 2015 builds need .NET Framework 4; on Windows 10 and 11, Somtum Launcher offers a one-click install if .NET 3.5 is turned off). Running them on Linux under Wine is still experimental.
 

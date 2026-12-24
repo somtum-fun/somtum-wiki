@@ -19,7 +19,7 @@
 
 ### แอนตี้ไวรัสหรือ Windows บล็อกการดาวน์โหลด หรือลบไฟล์ไป {id=antivirus}
 
-ไฟล์ของเรา**ไม่ได้เซ็นโค้ด (code-signed)** การเซ็นมีค่าใช้จ่ายมากกว่า 11,000 บาทต่อปี ซึ่งมากเกินไปสำหรับเซิร์ฟเวอร์ชุมชนที่เล่นฟรี เมื่อไม่มีลายเซ็น Windows และแอนตี้ไวรัสจึงไม่รู้จักเรา และอาจเตือน บล็อก หรือกักกัน **Somtum Launcher**, **Somtum Client**, ระบบกันโกงของเรา (`pkms.dll`), ตัวติดตั้ง **TumThai** หรือ**ไคลเอนต์รุ่นเก่า**
+ไฟล์ของเรา**ไม่ได้เซ็นโค้ด (code-signed)** การเซ็นมีค่าใช้จ่ายมากกว่า 11,000 บาทต่อปี ซึ่งมากเกินไปสำหรับเซิร์ฟเวอร์ชุมชนที่เล่นฟรี เมื่อไม่มีลายเซ็น Windows และแอนตี้ไวรัสจึงไม่รู้จักเรา และอาจเตือน บล็อก หรือกักกัน **Somtum Launcher**, **Somtum Client**, ตัวติดตั้ง **TumThai** หรือ**ไคลเอนต์รุ่นเก่า** *(หมายเหตุ: ระบบกันโกงของเราสตรีมเข้าสู่หน่วยความจำโดยตรงตอนล็อกอิน จึงไม่มีไฟล์ `pkms.dll` บนดิสก์อีกต่อไป)*
 
 **"Windows protected your PC"** (SmartScreen) ตอนเปิดไฟล์: คลิก **More info** แล้วคลิก **Run anyway**
 
@@ -29,11 +29,11 @@
 
 1. เปิด **Windows Security** แล้วเลือก **Virus & threat protection**
 2. ถ้าไฟล์ถูกลบไปแล้ว: เข้า **Protection history** เลือกรายการนั้น แล้วกด **Actions** → **Restore** (หรือ **Allow on device**)
-3. ใต้ **Virus & threat protection settings** คลิก **Manage settings** → **Exclusions** → **Add or remove exclusions** → **Add an exclusion** → **Folder** แล้วเลือกโฟลเดอร์: ของ Somtum Launcher, Patcher, TumThai หรือไคลเอนต์รุ่นเก่าของคุณ
+3. ใต้ **Virus & threat protection settings** คลิก **Manage settings** → **Exclusions** → **Add or remove exclusions** → **Add an exclusion** → **Folder** แล้วเลือกโฟลเดอร์: ของ Somtum Launcher, Somtum Client (`%LOCALAPPDATA%\somtum`), TumThai หรือไคลเอนต์รุ่นเก่าของคุณ
 
 แอนตี้ไวรัสตัวอื่น (Avast, AVG, Kaspersky, Norton, Bitdefender ฯลฯ) ก็มีเมนูแบบเดียวกัน ชื่อประมาณ *Exceptions*, *Exclusions* หรือ *Allowed list* ถ้ายังติดตั้งไม่ได้ ให้ปิดการป้องกันแบบเรียลไทม์ชั่วคราวเฉพาะตอนติดตั้ง แล้วเปิดกลับและเพิ่มข้อยกเว้น
 
-ทำแบบนี้เฉพาะกับไฟล์จาก[หน้าดาวน์โหลด](/home/download) ของเรา (dl.somtum.fun) เท่านั้น เราไม่เคยส่งไฟล์ผ่าน DM ใน Discord หรือเว็บอื่น ถ้าไม่มีระบบกันโกง คะแนนจะไม่ถูกส่ง ดังนั้นถ้า `pkms.dll` ถูกลบ ให้กู้คืนหรือดาวน์โหลดไคลเอนต์ใหม่
+ทำแบบนี้เฉพาะกับไฟล์จาก[หน้าดาวน์โหลด](/home/download) ของเรา (dl.somtum.fun) เท่านั้น เราไม่เคยส่งไฟล์ผ่าน DM ใน Discord หรือเว็บอื่น ถ้าแอนตี้ไวรัสลบ `osu!.exe` หรือไฟล์เกมไป ให้กดกู้คืนหรือติดตั้งใหม่ผ่าน Somtum Launcher
 
 ### Windows ขึ้นว่า "Part of this app has been blocked" (Smart App Control) {id=smart-app-control}
 
@@ -81,7 +81,7 @@ TumThai!Next คือเวอร์ชันที่เร็วกว่า�
 
 ### เปิดไคลเอนต์รุ่นเก่าไม่ขึ้น {id=legacy-start}
 
-รุ่นเก่าต้องใช้ **.NET Framework 3.5** (บางรุ่นปี 2015 ใช้ .NET Framework 4) บน Windows 10 และ 11 เปิดได้ที่ **Control Panel → Programs → Turn Windows features on or off → .NET Framework 3.5** และเก็บ `pkms.dll` ไว้ข้าง `osu!.exe` ไม่เช่นนั้นคะแนนจะไม่ถูกส่ง
+รุ่นเก่าต้องใช้ **.NET Framework 3.5** (บางรุ่นปี 2015 ใช้ .NET Framework 4) บน Windows 10 และ 11 เปิดได้ที่ **Control Panel → Programs → Turn Windows features on or off → .NET Framework 3.5** และควรอัปเดตบิลด์ล่าสุดผ่าน **Somtum Launcher** หรือ[หน้าดาวน์โหลด](/home/download) (ระบบกันโกงจะสตรีมเข้าหน่วยความจำอัตโนมัติเมื่อคุณล็อกอิน)
 
 ## บัญชี {id=accounts}
 

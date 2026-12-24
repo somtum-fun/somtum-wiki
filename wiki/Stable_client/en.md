@@ -62,7 +62,7 @@ Your songs, skins, replays and local scores are kept unless you tick the box to 
 
 ## Common problems {id=problems}
 
-- **Windows Defender or another antivirus removed a file (`pkms.dll` missing):** open **Windows Security → Virus & threat protection → Protection history**, restore the file, add an exclusion for `%LOCALAPPDATA%\somtum`, and start the game again. See [Antivirus warnings](/wiki/Help_centre/Common_problems#antivirus).
+- **Windows Defender or another antivirus blocked or removed a game file (`osu!.exe` or the installer):** open **Windows Security → Virus & threat protection → Protection history**, restore the file, add an exclusion for `%LOCALAPPDATA%\somtum`, and start the game again (our anti-cheat streams directly in memory upon sign-in, so no `pkms.dll` file sits on disk). See [Antivirus warnings](/wiki/Help_centre/Common_problems#antivirus).
 - **"Part of this app has been blocked" (Smart App Control):** see [Smart App Control](/wiki/Help_centre/Common_problems#smart-app-control).
 - **".NET Framework 4.7.2" prompt:** install .NET Framework 4.8 from Microsoft (the launcher gives you a direct link) and try again.
 

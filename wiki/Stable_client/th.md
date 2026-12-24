@@ -62,7 +62,7 @@ Somtum Client มีสองสายอัปเดตเหมือน osu!(
 
 ## ปัญหาที่พบบ่อย {id=problems}
 
-- **Windows Defender หรือแอนตี้ไวรัสลบไฟล์ (`pkms.dll` หาย):** เปิด **Windows Security → Virus & threat protection → Protection history** กดกู้คืนไฟล์ (Restore) เพิ่มโฟลเดอร์ `%LOCALAPPDATA%\somtum` เป็นข้อยกเว้น แล้วเปิดเกมใหม่ ดู[การแก้แอนตี้ไวรัสบล็อกไฟล์](/wiki/Help_centre/Common_problems#antivirus)
+- **Windows Defender หรือแอนตี้ไวรัสบล็อกหรือลบไฟล์เกม (`osu!.exe` หรือตัวติดตั้ง):** เปิด **Windows Security → Virus & threat protection → Protection history** กดกู้คืนไฟล์ (Restore) เพิ่มโฟลเดอร์ `%LOCALAPPDATA%\somtum` เป็นข้อยกเว้น แล้วเปิดเกมใหม่ (ระบบกันโกงสตรีมเข้าหน่วยความจำโดยตรงตอนล็อกอิน จึงไม่มีไฟล์ `pkms.dll` บนดิสก์) ดู[การแก้แอนตี้ไวรัสบล็อกไฟล์](/wiki/Help_centre/Common_problems#antivirus)
 - **ขึ้นว่า "Part of this app has been blocked" (Smart App Control):** ดูวิธีแก้ที่ [Smart App Control](/wiki/Help_centre/Common_problems#smart-app-control)
 - **ถามหา .NET Framework 4.7.2:** ติดตั้ง .NET Framework 4.8 จาก Microsoft (มีลิงก์ใน launcher) แล้วเปิดเกมใหม่
 

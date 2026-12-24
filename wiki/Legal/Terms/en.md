@@ -1,6 +1,6 @@
 ---
 legal: true
-last_updated: "2026-10-05"
+last_updated: "2026-12-24"
 ---
 
 # Terms of Service
@@ -36,7 +36,7 @@ We may remove content or hide it from others when it breaks these terms or the r
 
 - Buying supporter is a voluntary donation that helps us pay for the servers. It isn't payment for an official osu!supporter tag, and none of it goes to ppy.
 - Supporter gives cosmetic and convenience perks only. It never gives an advantage in gameplay or rankings.
-- Payments are handled by TrueMoney and Stripe. Donations are non-refundable, except where the law says otherwise. If something went wrong with a payment, write to [support@somtum.fun](mailto:support@somtum.fun).
+- Payments are handled through TrueMoney, Stripe, or direct cryptocurrency transfers (TON and USDT on the TON Network). Donations are non-refundable, except where the law says otherwise. If something went wrong with a payment, write to [support@somtum.fun](mailto:support@somtum.fun).
 - Supporter time you get by voting for us on server lists works the same way and has no cash value.
 - If your account is banned for breaking the rules, you lose any supporter time left on it.
 

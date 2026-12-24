@@ -11,10 +11,11 @@ somtum.fun is a fan-run private server for the rhythm game osu!. It has its own 
 All downloads are on the [download page](/home/download). The easiest way is the **Somtum Launcher**: it installs and updates everything below and starts the game for you.
 
 - **TumThai** (and **TumThai!Next**) is our version of osu!lazer, for Windows, Linux, macOS, Android, and iOS / iPadOS (unsigned **TumThai** `.ipa` — see [sideloading on iOS & iPadOS](/wiki/Lazer_private_server/Platforms#ios)). Install it (or let the Somtum Launcher install it) and sign in.
+- **Approved Partner Clients (`Morasooma`):** approved osu!lazer partner clients with built-in somtum.fun support (starting with **Morasooma**) can sign in, register accounts, and submit ranked scores for standard modes (`osu!`, `taiko`, `catch`, `mania`) plus Relax and Autopilot. *(Custom rulesets and `osu!droid` `DR` remain exclusive to **TumThai** / **TumThai!Next**.)*
 - **Somtum Client (`osu!(stable)`):** install **Somtum Client** (`Stable` or `Cutting Edge`) from the **Somtum Launcher** or its standalone installer (Somtum Patcher is retired). See [Somtum Client](/wiki/Stable_client).
-- **Old clients (2008 to 2015):** install one from the **Legacy** tab of the Somtum Launcher, or download a zip, extract it anywhere and run `osu!.exe`. Keep `pkms.dll` (our anti-cheat) next to `osu!.exe`: without it your scores aren't submitted. They need Windows and .NET Framework 3.5 (a few 2015 builds need .NET Framework 4). Can't find the build you want? Ask for it in our [Discord server](https://discord.gg/U6Ztb3mRyz) or on the [forum](/community/forums/4).
+- **Old clients (2008 to 2015):** install one from the **Legacy** tab of the Somtum Launcher, or download a zip, extract it anywhere and run `osu!.exe`. Our anti-cheat streams automatically in memory when you sign in (no separate `pkms.dll` file needed on disk). They need Windows and .NET Framework 3.5 (a few 2015 builds need .NET Framework 4). Can't find the build you want? Ask for it in our [Discord server](https://discord.gg/U6Ztb3mRyz) or on the [forum](/community/forums/4).
 
-**Only these submit scores.** From October 2026, our anti-cheat checks every client that plays here, and only Somtum Client, TumThai, TumThai!Next and our rebuilt legacy clients pass. You can still connect other ways, and log in, chat, play and join multiplayer, but **your scores won't be submitted**, because the anti-cheat can't verify those clients:
+**Only these submit scores.** From October 2026, our anti-cheat checks every client that plays here, and only Somtum Client, TumThai, TumThai!Next, approved Partner Clients (`Morasooma`), and our rebuilt legacy clients pass. You can still connect other ways, and log in, chat, play and join multiplayer, but **your scores won't be submitted**, because the anti-cheat can't verify those clients:
 
 1. **`-devserver`:** stock osu!(stable) started with `-devserver somtum.fun` still connects to somtum.fun, but its scores aren't submitted.
 2. **Your own modded clients:** a client you patched or built yourself (the way Titanic's clients connect to Titanic, for example) can connect to somtum.fun too, but its scores aren't submitted either. The same goes for other lazer clients pointed at somtum.fun (such as g0v0's, or osu!lazer with LazerAuthlibInjection). Their settings are in [Connecting with another lazer client](#other-lazer-clients).
@@ -25,7 +26,7 @@ This keeps the rankings fair for everyone. If your setup can't run one of ours, 
 
 ## TumThai: bringing your osu!lazer beatmaps and skins {id=tumthai-import}
 
-TumThai can sync your beatmaps, skins and collections from official `osu!lazer` as well as lazer forks like `osu!(tachyon)`, `Torii` and `g0v0`. Open **Settings → Maintenance → osu!lazer & forks** (or choose **Share with osu!lazer or forks** during First-Run Setup) and pick the client you want to sync from.
+TumThai can sync your beatmaps, skins and collections from official `osu!lazer` as well as lazer forks like `Morasooma`, `osu!(tachyon)`, `Torii` and `g0v0`. Open **Settings → Maintenance → osu!lazer & forks** (or choose **Share with osu!lazer or forks** during First-Run Setup) and pick the client you want to sync from.
 
 **Don't point "Change folder location" at another lazer client's folder:** sharing one live folder between different lazer clients or forks upgrades `client.realm` one-way and breaks the other client. See [Sharing beatmaps and skins with osu!lazer & forks](/wiki/Lazer_private_server#sync).
 
@@ -49,17 +50,17 @@ Using g0v0's client, another lazer-based client, or osu!lazer with LazerAuthlibI
 | Beatmap Submission Service URL | `https://osu.somtum.fun/beatmap-submission` |
 | Non-g0v0 server | **On** (checked) |
 
-You can log in, chat, spectate and play multiplayer, but **score submission never works** on these clients. For your scores to count, play on [TumThai](#how-do-i-connect).
+You can log in, chat, spectate and play multiplayer, but **score submission never works** on unverified third-party lazer forks. For your scores to count, play on [TumThai or an approved Partner Client such as Morasooma](#how-do-i-connect).
 
 ## My antivirus or Windows warns about your downloads {id=antivirus}
 
-Our downloads aren't code-signed: signing them would cost us upwards of 300€ a year, which is too much for a free community server. So Windows may show "Windows protected your PC" (click **More info**, then **Run anyway**), and antiviruses may block or remove the Somtum Launcher, Somtum Client, `pkms.dll`, TumThai or our old clients by mistake. Add an exception for their folders: see [My antivirus or Windows blocks a download](/wiki/Help_centre/Common_problems#antivirus) for the steps. Only do this for files from our [download page](/home/download).
+Our downloads aren't code-signed: signing them would cost us upwards of 300€ a year, which is too much for a free community server. So Windows may show "Windows protected your PC" (click **More info**, then **Run anyway**), and antiviruses may block or remove the Somtum Launcher, Somtum Client, TumThai or our old clients by mistake. Add an exception for their folders: see [My antivirus or Windows blocks a download](/wiki/Help_centre/Common_problems#antivirus) for the steps. Only do this for files from our [download page](/home/download).
 
 ## How do I make an account? {id=registration}
 
-Make it in the game: open TumThai or osu!(stable) on somtum.fun and register there, not on the website. Then sign in to this website with the same name and password.
+Make it in the game: open TumThai, Somtum Client (`osu!(stable)`), or Morasooma (with the somtum.fun server selected) and register there, not on the website. Then sign in to this website with the same name and password.
 
-New here and not set up yet? You can also make your account from osu!(stable) started with `-devserver somtum.fun`, or from another lazer client pointed at somtum.fun. Keep in mind that **you can't submit any scores** until you play on our official builds: TumThai, [Somtum Client](/wiki/Stable_client) (or through the Somtum Launcher), or one of our legacy clients. See [How do I connect?](#how-do-i-connect)
+New here and not set up yet? You can also make your account from osu!(stable) started with `-devserver somtum.fun`, or from another lazer client pointed at somtum.fun. Keep in mind that **you can't submit any scores** until you play on our supported builds: TumThai, Morasooma, [Somtum Client](/wiki/Stable_client) (or through the Somtum Launcher), or one of our legacy clients. See [How do I connect?](#how-do-i-connect)
 
 You can have **one account**. Sign-ups through a VPN, proxy, Tor or a hosting network are blocked, and each network can make one account every 24 hours. See [Can't create an account?](/wiki/Help_centre#registration) for every sign-up error and how to fix it, or email [accounts@somtum.fun](mailto:accounts@somtum.fun).
 
@@ -101,7 +102,7 @@ A score is really not submitted only when:
 - **Your TumThai is out of date.** Update it from the [download page](/home/download) (an installed TumThai updates itself).
 - **Your Somtum Client or legacy client is out of date or damaged.** Let Somtum Client update in-game, or get it again from the [download page](/home/download) or the Somtum Launcher. The game usually tells you why; see [Error messages](#errors).
 - **The beatmap isn't on the server**, for example a map you made yourself and never submitted.
-- **You connected another way** than Somtum Client, the Somtum Launcher, TumThai or our legacy clients (for example `-devserver`, retired Somtum Patcher, your own modded client, g0v0 or LazerAuthlibInjection). See [How do I connect?](#how-do-i-connect)
+- **You connected another way** than Somtum Client, the Somtum Launcher, TumThai, an approved Partner Client (`Morasooma`), or our legacy clients (for example `-devserver`, retired Somtum Patcher, your own modded client, g0v0 or LazerAuthlibInjection). See [How do I connect?](#how-do-i-connect)
 
 If your account is restricted, your scores are still saved, but they're hidden from everyone else: only you can see them (see [Restrictions & appeals](/legal/en/Restrictions)).
 
@@ -154,7 +155,7 @@ You're logging in from a computer or network we haven't seen on your account. Si
 
 ### "This version of osu! can't confirm a new device" {id=error-new-device-old-client}
 
-Older builds can't show the confirmation screen. Confirm the device on [the verification page](/p/verify) first, then log in again. If that doesn't help, use TumThai or the Somtum Patcher from the [download page](/home/download).
+Older builds can't show the confirmation screen. Confirm the device on [the verification page](/p/verify) first, then log in again. If that doesn't help, use TumThai or Somtum Client from the [download page](/home/download).
 
 ### "This old osu! build can't play on somtum.fun as it is" {id=error-old-build}
 
@@ -162,23 +163,23 @@ Only our rebuilt legacy clients can log in with a 2008-2015 build: an unmodified
 
 ### "Something on your computer isn't allowed while playing here (a debugger or a cheat tool)" {id=error-cheat-tool}
 
-A program that reads or changes osu!'s memory is running (see [Playing with the Somtum Patcher](#somtum-patcher)). Close it, then log in again.
+A program that reads or changes osu!'s memory is running (see [Playing with Somtum Client](#somtum-patcher)). Close it, then log in again.
 
 ### "Score submission is disabled: your Somtum Patcher isn't running" or "didn't respond in time" {id=error-patcher-not-running}
 
-osu!(stable) was started without the Somtum Patcher, or the Patcher was closed or stopped while you played. Close osu! and start it again from the Somtum Patcher or the Somtum Launcher.
+Somtum Patcher is retired, or `osu!(stable)` was started without our anti-cheat streaming session finishing. Switch to **[Somtum Client](/wiki/Stable_client)** via the **Somtum Launcher** (or the [download page](/home/download)) and sign in again.
 
 ### "Score submission is disabled: your Somtum Patcher failed the integrity check" {id=error-patcher-integrity}
 
-The Patcher's files were changed or damaged (an antivirus sometimes does this). Download it again from the [download page](/home/download) and reinstall it. If your antivirus removes it, add an exception for the Patcher's folder.
+Your client files were modified or damaged (or you are still using the retired Somtum Patcher). Install or update **Somtum Client** through the **Somtum Launcher** or from the [download page](/home/download). If your antivirus blocks the folder, add an exception for `%LOCALAPPDATA%\somtum`.
 
 ### "Your anti-cheat is out of date — score submission is disabled" {id=error-anticheat-outdated}
 
-You can play, but your Somtum Patcher or legacy client has an anti-cheat version we no longer accept. Get the newest Somtum Patcher from the [download page](/home/download) (or let the Somtum Launcher update), or download your legacy build again, then start osu! again.
+You can play, but your client build is too old to load the current server-streamed anti-cheat. Update **Somtum Client**, **TumThai**, or your **legacy client** through the **Somtum Launcher** (or re-download it from the [download page](/home/download)), then start the game again.
 
 ### Legacy clients: "Score submission is disabled: the anti-cheat isn't running", "didn't respond in time", "failed the integrity check" or "is out of date" {id=error-legacy-anticheat}
 
-Our legacy clients load our anti-cheat, `pkms.dll`, from their own folder, and scores need it. Make sure `pkms.dll` is still next to `osu!.exe` (an antivirus sometimes removes it: add an exception for the folder), then start `osu!.exe` again. If that doesn't help, or the message says it's out of date, download your build again from the [download page](/home/download) and unzip it to a new folder.
+Our 2008–2015 legacy clients now stream our anti-cheat directly into memory when you sign in — no `pkms.dll` file is stored in the folder anymore. If you are still on an older legacy zip that had `pkms.dll`, or the stream didn't finish connecting, update or re-download your legacy build in **Somtum Launcher** (or from the [download page](/home/download)), extract it to a clean folder, and sign in again.
 
 ### "Score submission is disabled: a file next to osu!.exe replaces part of Windows" {id=error-proxy-dll}
 
@@ -190,27 +191,27 @@ A file of your legacy client isn't the one we published: it was changed, replace
 
 ### "Your Somtum Patcher is out of date" {id=error-patcher-outdated}
 
-Download the newest Somtum Patcher from the [download page](/home/download). Old versions stop being able to submit scores some time after a new one is out.
+Somtum Patcher is retired. Install **[Somtum Client](/wiki/Stable_client)** from the **Somtum Launcher** or the [download page](/home/download).
 
 ### osu! closes with "[pkms] integrity violation in 'net': server rejected flag: revoked_version" {id=error-pkms-revoked}
 
-Your Somtum Patcher is a version we no longer accept (usually because a newer one fixes a problem). The game stops so nothing is played on it. Download the newest Somtum Patcher from the [download page](/home/download), or let the Somtum Launcher update itself, then start osu! again. You're not in trouble.
+Your client build is a version we no longer accept (or you are still launching the retired Somtum Patcher). Update **Somtum Client** or your **legacy build** in the **Somtum Launcher** (or from the [download page](/home/download)), then start osu! again. You're not in trouble.
 
 ### osu! closes with "[pkms] integrity violation in 'net': pkms: launched outside injector" {id=error-pkms-outside}
 
-The anti-cheat was loaded without the Somtum Patcher starting osu!. This happens when osu! restarts itself (after an osu! update, or from its own options) while the Patcher is attached. Close osu! and start it again from the Somtum Patcher or the Somtum Launcher.
+This message only comes from the retired Somtum Patcher injector. Install **[Somtum Client](/wiki/Stable_client)** via the **Somtum Launcher** or [download page](/home/download) instead — Somtum Client streams the anti-cheat natively without an injector.
 
 ### osu! closes with "[pkms] integrity violation in 'net': network worker terminated unexpectedly" {id=error-pkms-network}
 
-The part of the anti-cheat that talks to our server was stopped. Most often an antivirus or firewall stopped it. Allow the Somtum Patcher's folder in your antivirus, close any tools that touch osu!, and start osu! again from the Patcher.
+The part of the anti-cheat that talks to our server was stopped. Most often an antivirus or firewall interrupted the connection. Allow your Somtum Client folder in your antivirus/firewall, close any tools that touch osu!, and start Somtum Client again.
 
 ### osu! closes with "[pkms] violation handler patched", "unreadable" or "stalled; failing closed" {id=error-pkms-handler}
 
-Something changed or froze the anti-cheat inside osu!. Close any program that reads or writes osu!'s memory (see [Playing with the Somtum Patcher](#somtum-patcher)) and start osu! again from the Patcher. If you weren't running anything like that, email [support@somtum.fun](mailto:support@somtum.fun) with your username, roughly when it happened and your antivirus's name.
+Something changed or froze the anti-cheat inside osu!. Close any program that reads or writes osu!'s memory (see [Playing with Somtum Client](#somtum-patcher)) and start Somtum Client again. If you weren't running anything like that, email [support@somtum.fun](mailto:support@somtum.fun) with your username, roughly when it happened and your antivirus's name.
 
 ### Other "[pkms] integrity violation in '…'" messages {id=error-pkms-other}
 
-The anti-cheat found something changing osu! while it ran, and closed the game. Close the program it found and start osu! again from the Patcher. If it keeps happening and you don't know why, email [support@somtum.fun](mailto:support@somtum.fun) with a screenshot of the message.
+The anti-cheat found something changing osu! while it ran, and closed the game. Close the program it found and start Somtum Client again. If it keeps happening and you don't know why, email [support@somtum.fun](mailto:support@somtum.fun) with a screenshot of the message.
 
 ### "osu! did not finish starting within 10 seconds and has been closed" {id=error-patcher-start}
 

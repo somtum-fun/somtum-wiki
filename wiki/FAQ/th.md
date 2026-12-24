@@ -11,10 +11,11 @@ somtum.fun เป็นเซิร์ฟเวอร์ส่วนตัวข
 ไฟล์ทั้งหมดอยู่ใน[หน้าดาวน์โหลด](/home/download) วิธีที่ง่ายที่สุดคือ **Somtum Launcher** ซึ่งติดตั้งและอัปเดตทุกอย่างด้านล่าง และเปิดเกมให้คุณ
 
 - **TumThai** (และ **TumThai!Next**) คือ osu!lazer เวอร์ชันของเรา สำหรับ Windows, Linux, macOS, Android รวมถึง iOS / iPadOS (ไฟล์ `.ipa` ของสาย **TumThai** — ดู[วิธี sideload บน iOS และ iPadOS](/wiki/Lazer_private_server/Platforms#ios)) ติดตั้ง (หรือให้ Somtum Launcher ติดตั้งให้) แล้วล็อกอินได้เลย
+- **ไคลเอนต์พาร์ทเนอร์ที่ได้รับอนุญาต (`Morasooma`):** ไคลเอนต์สาย osu!lazer ที่ร่วมเป็นพาร์ทเนอร์และรองรับ somtum.fun ในตัว (เริ่มจาก **Morasooma**) สามารถสมัครบัญชี ล็อกอิน และส่งคะแนนจัดอันดับในโหมดมาตรฐาน (`osu!`, `taiko`, `catch`, `mania`) รวมถึง Relax และ Autopilot ได้ *(ส่วนรูลเซ็ตเสริมและโหมด `osu!droid` `DR` ยังเล่นได้เฉพาะใน **TumThai** / **TumThai!Next** เท่านั้น)*
 - **Somtum Client (`osu!(stable)`):** ติดตั้ง **Somtum Client** (`Stable` หรือ `Cutting Edge`) ผ่าน **Somtum Launcher** หรือไฟล์ติดตั้งแยก (เลิกใช้ Somtum Patcher แล้ว) ดู [Somtum Client](/wiki/Stable_client)
-- **ไคลเอนต์รุ่นเก่า (2008 ถึง 2015):** ติดตั้งจากแท็บ **Legacy** ใน Somtum Launcher หรือดาวน์โหลดไฟล์ zip แตกไฟล์ไว้ที่ไหนก็ได้ แล้วเปิด `osu!.exe` เก็บ `pkms.dll` (ระบบกันโกงของเรา) ไว้ข้าง `osu!.exe` ไม่เช่นนั้นคะแนนจะไม่ถูกส่ง ต้องใช้ Windows และ .NET Framework 3.5 (บางรุ่นปี 2015 ใช้ .NET Framework 4) หารุ่นที่ต้องการไม่เจอ? ขอได้ใน [Discord](https://discord.gg/U6Ztb3mRyz) หรือใน[ฟอรัม](/community/forums/4)
+- **ไคลเอนต์รุ่นเก่า (2008 ถึง 2015):** ติดตั้งจากแท็บ **Legacy** ใน Somtum Launcher หรือดาวน์โหลดไฟล์ zip แตกไฟล์ไว้ที่ไหนก็ได้ แล้วเปิด `osu!.exe` ระบบกันโกงจะสตรีมเข้าหน่วยความจำอัตโนมัติเมื่อคุณล็อกอิน (ไม่ต้องมีไฟล์ `pkms.dll` ในโฟลเดอร์อีกต่อไป) ต้องใช้ Windows และ .NET Framework 3.5 (บางรุ่นปี 2015 ใช้ .NET Framework 4) หารุ่นที่ต้องการไม่เจอ? ขอได้ใน [Discord](https://discord.gg/U6Ztb3mRyz) หรือใน[ฟอรัม](/community/forums/4)
 
-**ส่งคะแนนได้เฉพาะวิธีเหล่านี้** ตั้งแต่ตุลาคม 2026 ระบบกันโกงของเราตรวจทุกไคลเอนต์ที่เล่นที่นี่ และมีแค่ Somtum Client, TumThai, TumThai!Next และไคลเอนต์รุ่นเก่าที่เราสร้างใหม่เท่านั้นที่ผ่าน คุณยังเชื่อมต่อด้วยวิธีอื่นได้ ล็อกอิน แชท เล่น และเข้ามัลติเพลเยอร์ได้ แต่**คะแนนจะไม่ถูกส่ง** เพราะระบบกันโกงตรวจสอบไคลเอนต์เหล่านั้นไม่ได้:
+**ส่งคะแนนได้เฉพาะวิธีเหล่านี้** ตั้งแต่ตุลาคม 2026 ระบบกันโกงของเราตรวจทุกไคลเอนต์ที่เล่นที่นี่ และมีแค่ Somtum Client, TumThai, TumThai!Next, ไคลเอนต์พาร์ทเนอร์ที่ได้รับอนุญาต (`Morasooma`) และไคลเอนต์รุ่นเก่าที่เราสร้างใหม่เท่านั้นที่ผ่าน คุณยังเชื่อมต่อด้วยวิธีอื่นได้ ล็อกอิน แชท เล่น และเข้ามัลติเพลเยอร์ได้ แต่**คะแนนจะไม่ถูกส่ง** เพราะระบบกันโกงตรวจสอบไคลเอนต์เหล่านั้นไม่ได้:
 
 1. **`-devserver`:** osu!(stable) ปกติที่เปิดด้วย `-devserver somtum.fun` ยังเชื่อมต่อ somtum.fun ได้ แต่คะแนนไม่ถูกส่ง
 2. **ไคลเอนต์ที่คุณดัดแปลงเอง:** ไคลเอนต์ที่คุณแพตช์หรือสร้างเอง (เช่นแบบที่ไคลเอนต์ของ Titanic เชื่อมต่อกับ Titanic) ก็เชื่อมต่อ somtum.fun ได้ แต่คะแนนไม่ถูกส่งเช่นกัน รวมถึงไคลเอนต์ lazer ตัวอื่นที่ชี้มาที่ somtum.fun (เช่นของ g0v0 หรือ osu!lazer ที่ใช้ LazerAuthlibInjection) การตั้งค่าอยู่ใน[การเชื่อมต่อด้วยไคลเอนต์ lazer ตัวอื่น](#other-lazer-clients)
@@ -25,7 +26,7 @@ somtum.fun เป็นเซิร์ฟเวอร์ส่วนตัวข
 
 ## TumThai: นำบีทแมพและสกินจาก osu!lazer มาใช้ {id=tumthai-import}
 
-TumThai ซิงก์บีทแมพ สกิน และคอลเลกชันจาก `osu!lazer` ตัวหลัก รวมถึง fork สาย lazer อย่าง `osu!(tachyon)`, `Torii` และ `g0v0` ได้โดยตรง เปิด **Settings → Maintenance → osu!lazer & forks** (หรือเลือก **Share with osu!lazer or forks** ตอนตั้งค่าครั้งแรก) แล้วเลือกไคลเอนต์ที่ต้องการซิงก์
+TumThai ซิงก์บีทแมพ สกิน และคอลเลกชันจาก `osu!lazer` ตัวหลัก รวมถึง fork สาย lazer อย่าง `Morasooma`, `osu!(tachyon)`, `Torii` และ `g0v0` ได้โดยตรง เปิด **Settings → Maintenance → osu!lazer & forks** (หรือเลือก **Share with osu!lazer or forks** ตอนตั้งค่าครั้งแรก) แล้วเลือกไคลเอนต์ที่ต้องการซิงก์
 
 **ห้ามกด "Change folder location" ชี้ไปที่โฟลเดอร์ของไคลเอนต์ lazer ตัวอื่น:** เพราะการใช้โฟลเดอร์สดร่วมกันจะอัปเกรดฐานข้อมูล `client.realm` ทับจนไคลเอนต์อีกตัวเปิดไม่ได้ ดูรายละเอียดที่[การแชร์บีทแมพและสกินกับ osu!lazer และ fork อื่น](/wiki/Lazer_private_server#sync)
 
@@ -49,17 +50,17 @@ TumThai ซิงก์บีทแมพ สกิน และคอลเล�
 | Beatmap Submission Service URL | `https://osu.somtum.fun/beatmap-submission` |
 | Non-g0v0 server | **เปิด** (ติ๊กถูก) |
 
-คุณล็อกอิน แชท ดูคนอื่นเล่น และเล่นมัลติเพลเยอร์ได้ แต่**ส่งคะแนนไม่ได้เลย**บนไคลเอนต์เหล่านี้ ถ้าอยากให้คะแนนนับ ให้เล่นบน [TumThai](#how-do-i-connect)
+คุณล็อกอิน แชท ดูคนอื่นเล่น และเล่นมัลติเพลเยอร์ได้ แต่**ส่งคะแนนไม่ได้เลย**บน fork สาย lazer อื่นที่ไม่ได้เป็นพาร์ทเนอร์ ถ้าอยากให้คะแนนนับ ให้เล่นบน [TumThai หรือไคลเอนต์พาร์ทเนอร์อย่าง Morasooma](#how-do-i-connect)
 
 ## แอนตี้ไวรัสหรือ Windows เตือนเรื่องไฟล์ของเรา {id=antivirus}
 
-ไฟล์ของเราไม่ได้เซ็นโค้ด การเซ็นมีค่าใช้จ่ายมากกว่า 11,000 บาทต่อปี ซึ่งมากเกินไปสำหรับเซิร์ฟเวอร์ชุมชนที่เล่นฟรี Windows จึงอาจขึ้นว่า "Windows protected your PC" (คลิก **More info** แล้วคลิก **Run anyway**) และแอนตี้ไวรัสอาจบล็อกหรือลบ Somtum Launcher, Somtum Client, `pkms.dll`, TumThai หรือไคลเอนต์รุ่นเก่าโดยเข้าใจผิด ให้เพิ่มข้อยกเว้นให้โฟลเดอร์ของโปรแกรมเหล่านี้ ดูขั้นตอนได้ที่[แอนตี้ไวรัสหรือ Windows บล็อกการดาวน์โหลด](/wiki/Help_centre/Common_problems#antivirus) ทำแบบนี้เฉพาะกับไฟล์จาก[หน้าดาวน์โหลด](/home/download) ของเราเท่านั้น
+ไฟล์ของเราไม่ได้เซ็นโค้ด การเซ็นมีค่าใช้จ่ายมากกว่า 11,000 บาทต่อปี ซึ่งมากเกินไปสำหรับเซิร์ฟเวอร์ชุมชนที่เล่นฟรี Windows จึงอาจขึ้นว่า "Windows protected your PC" (คลิก **More info** แล้วคลิก **Run anyway**) และแอนตี้ไวรัสอาจบล็อกหรือลบ Somtum Launcher, Somtum Client, TumThai หรือไคลเอนต์รุ่นเก่าโดยเข้าใจผิด ให้เพิ่มข้อยกเว้นให้โฟลเดอร์ของโปรแกรมเหล่านี้ ดูขั้นตอนได้ที่[แอนตี้ไวรัสหรือ Windows บล็อกการดาวน์โหลด](/wiki/Help_centre/Common_problems#antivirus) ทำแบบนี้เฉพาะกับไฟล์จาก[หน้าดาวน์โหลด](/home/download) ของเราเท่านั้น
 
 ## สมัครบัญชีอย่างไร? {id=registration}
 
-สมัครในเกม: เปิด TumThai หรือ osu!(stable) บน somtum.fun แล้วสมัครในเกม ไม่ใช่บนเว็บไซต์ จากนั้นล็อกอินเว็บไซต์นี้ด้วยชื่อและรหัสผ่านเดียวกัน
+สมัครในเกม: เปิด TumThai, Somtum Client (`osu!(stable)`) หรือ Morasooma (เมื่อเลือกเซิร์ฟเวอร์ somtum.fun) แล้วสมัครในเกม ไม่ใช่บนเว็บไซต์ จากนั้นล็อกอินเว็บไซต์นี้ด้วยชื่อและรหัสผ่านเดียวกัน
 
-มาใหม่และยังไม่ได้ติดตั้งอะไร? คุณสมัครจาก osu!(stable) ที่เปิดด้วย `-devserver somtum.fun` หรือจากไคลเอนต์ lazer ตัวอื่นที่ชี้มาที่ somtum.fun ก็ได้ แต่จำไว้ว่า**ส่งคะแนนไม่ได้เลย**จนกว่าจะเล่นบนไคลเอนต์ทางการของเรา: TumThai, [Somtum Client](/wiki/Stable_client) (หรือเปิดผ่าน Somtum Launcher) หรือไคลเอนต์รุ่นเก่าของเรา ดู[เชื่อมต่ออย่างไร?](#how-do-i-connect)
+มาใหม่และยังไม่ได้ติดตั้งอะไร? คุณสมัครจาก osu!(stable) ที่เปิดด้วย `-devserver somtum.fun` หรือจากไคลเอนต์ lazer ตัวอื่นที่ชี้มาที่ somtum.fun ก็ได้ แต่จำไว้ว่า**ส่งคะแนนไม่ได้เลย**จนกว่าจะเล่นบนไคลเอนต์ที่รองรับของเรา: TumThai, Morasooma, [Somtum Client](/wiki/Stable_client) (หรือเปิดผ่าน Somtum Launcher) หรือไคลเอนต์รุ่นเก่าของเรา ดู[เชื่อมต่ออย่างไร?](#how-do-i-connect)
 
 คุณมีได้**บัญชีเดียว** การสมัครผ่าน VPN พร็อกซี Tor หรือเครือข่ายโฮสติ้งจะถูกบล็อก และแต่ละเครือข่ายสร้างบัญชีได้ 1 บัญชีต่อ 24 ชั่วโมง ดูสาเหตุและวิธีแก้ทั้งหมดได้ที่[สมัครบัญชีไม่ได้?](/wiki/Help_centre#registration) หรืออีเมลมาที่ [accounts@somtum.fun](mailto:accounts@somtum.fun)
 
@@ -101,7 +102,7 @@ Relax และ Autopilot มีลีดเดอร์บอร์ด อั�
 - **TumThai ของคุณเป็นเวอร์ชันเก่า** อัปเดตจาก[หน้าดาวน์โหลด](/home/download) (TumThai ที่ติดตั้งไว้จะอัปเดตตัวเอง)
 - **Somtum Client หรือไคลเอนต์รุ่นเก่าของคุณเก่าหรือเสียหาย** ปล่อยให้ Somtum Client อัปเดตตัวเองในเกม หรือดาวน์โหลดใหม่จาก[หน้าดาวน์โหลด](/home/download) หรือ Somtum Launcher ปกติเกมจะบอกเหตุผล ดู[ข้อความแจ้งข้อผิดพลาด](#errors)
 - **บีทแมพไม่มีบนเซิร์ฟเวอร์** เช่นแมพที่คุณทำเองแต่ไม่เคยส่ง
-- **คุณเชื่อมต่อด้วยวิธีอื่น** ที่ไม่ใช่ Somtum Client, Somtum Launcher, TumThai หรือไคลเอนต์รุ่นเก่าของเรา (เช่น `-devserver`, Somtum Patcher รุ่นเก่าที่เลิกใช้แล้ว, ไคลเอนต์ที่ดัดแปลงเอง, g0v0 หรือ LazerAuthlibInjection) ดู[เชื่อมต่ออย่างไร?](#how-do-i-connect)
+- **คุณเชื่อมต่อด้วยวิธีอื่น** ที่ไม่ใช่ Somtum Client, Somtum Launcher, TumThai, ไคลเอนต์พาร์ทเนอร์ที่ได้รับอนุญาต (`Morasooma`) หรือไคลเอนต์รุ่นเก่าของเรา (เช่น `-devserver`, Somtum Patcher รุ่นเก่าที่เลิกใช้แล้ว, ไคลเอนต์ที่ดัดแปลงเอง, g0v0 หรือ LazerAuthlibInjection) ดู[เชื่อมต่ออย่างไร?](#how-do-i-connect)
 
 ถ้าบัญชีของคุณถูกจำกัด (restricted) คะแนนยังถูกบันทึก แต่จะซ่อนจากคนอื่น มีแค่คุณที่เห็น (ดู[การลงโทษและการอุทธรณ์](/legal/th/Restrictions))
 
@@ -154,7 +155,7 @@ Relax และ Autopilot มีลีดเดอร์บอร์ด อั�
 
 ### "This version of osu! can't confirm a new device" {id=error-new-device-old-client}
 
-รุ่นเก่าแสดงหน้ายืนยันไม่ได้ ให้ยืนยันอุปกรณ์ที่[หน้ายืนยันตัวตน](/p/verify) ก่อน แล้วล็อกอินอีกครั้ง ถ้ายังไม่ได้ ให้ใช้ TumThai หรือ Somtum Patcher จาก[หน้าดาวน์โหลด](/home/download)
+รุ่นเก่าแสดงหน้ายืนยันไม่ได้ ให้ยืนยันอุปกรณ์ที่[หน้ายืนยันตัวตน](/p/verify) ก่อน แล้วล็อกอินอีกครั้ง ถ้ายังไม่ได้ ให้ใช้ TumThai หรือ Somtum Client จาก[หน้าดาวน์โหลด](/home/download)
 
 ### "This old osu! build can't play on somtum.fun as it is" {id=error-old-build}
 
@@ -162,23 +163,23 @@ Relax และ Autopilot มีลีดเดอร์บอร์ด อั�
 
 ### "Something on your computer isn't allowed while playing here (a debugger or a cheat tool)" {id=error-cheat-tool}
 
-มีโปรแกรมที่อ่านหรือแก้หน่วยความจำของ osu! ทำงานอยู่ (ดู[การเล่นกับ Somtum Patcher](#somtum-patcher)) ปิดโปรแกรมนั้นแล้วล็อกอินอีกครั้ง
+มีโปรแกรมที่อ่านหรือแก้หน่วยความจำของ osu! ทำงานอยู่ (ดู[การเล่นกับ Somtum Client](#somtum-patcher)) ปิดโปรแกรมนั้นแล้วล็อกอินอีกครั้ง
 
 ### "Score submission is disabled: your Somtum Patcher isn't running" หรือ "didn't respond in time" {id=error-patcher-not-running}
 
-osu!(stable) ถูกเปิดโดยไม่ผ่าน Somtum Patcher หรือ Patcher ถูกปิดหรือหยุดทำงานระหว่างเล่น ปิด osu! แล้วเปิดใหม่ผ่าน Somtum Patcher หรือ Somtum Launcher
+เลิกใช้ Somtum Patcher แล้ว หรือเกมเปิดขึ้นโดยที่ระบบกันโกงยังสตรีมไม่เสร็จ ให้เปลี่ยนมาใช้ **[Somtum Client](/wiki/Stable_client)** ผ่าน **Somtum Launcher** (หรือ[หน้าดาวน์โหลด](/home/download)) แล้วล็อกอินใหม่
 
 ### "Score submission is disabled: your Somtum Patcher failed the integrity check" {id=error-patcher-integrity}
 
-ไฟล์ของ Patcher ถูกแก้หรือเสียหาย (บางครั้งแอนตี้ไวรัสทำ) ดาวน์โหลดใหม่จาก[หน้าดาวน์โหลด](/home/download) แล้วติดตั้งใหม่ ถ้าแอนตี้ไวรัสลบมัน ให้เพิ่มข้อยกเว้นให้โฟลเดอร์ของ Patcher
+ไฟล์ของตัวเกมถูกแก้ไขหรือเสียหาย (หรือคุณยังเปิดผ่าน Somtum Patcher รุ่นเก่าที่เลิกใช้แล้ว) ให้ติดตั้งหรืออัปเดต **Somtum Client** ผ่าน **Somtum Launcher** หรือดาวน์โหลดใหม่จาก[หน้าดาวน์โหลด](/home/download) ถ้าแอนตี้ไวรัสบล็อกโฟลเดอร์ ให้เพิ่มข้อยกเว้นให้ `%LOCALAPPDATA%\somtum`
 
 ### "Your anti-cheat is out of date — score submission is disabled" {id=error-anticheat-outdated}
 
-คุณเล่นได้ แต่ Somtum Patcher หรือไคลเอนต์รุ่นเก่าของคุณมีระบบกันโกงเวอร์ชันที่เราไม่รับแล้ว ดาวน์โหลด Somtum Patcher ตัวล่าสุดจาก[หน้าดาวน์โหลด](/home/download) (หรือให้ Somtum Launcher อัปเดต) หรือดาวน์โหลดไคลเอนต์รุ่นเก่าของคุณใหม่ แล้วเปิด osu! อีกครั้ง
+คุณเล่นได้ แต่บิลด์ไคลเอนต์ของคุณเก่าเกินกว่าจะสตรีมระบบกันโกงเวอร์ชันปัจจุบันได้ ให้อัปเดต **Somtum Client**, **TumThai** หรือ**ไคลเอนต์รุ่นเก่า**ผ่าน **Somtum Launcher** (หรือดาวน์โหลดใหม่จาก[หน้าดาวน์โหลด](/home/download)) แล้วเปิดเกมอีกครั้ง
 
 ### ไคลเอนต์รุ่นเก่า: "Score submission is disabled: the anti-cheat isn't running", "didn't respond in time", "failed the integrity check" หรือ "is out of date" {id=error-legacy-anticheat}
 
-ไคลเอนต์รุ่นเก่าของเราโหลดระบบกันโกง `pkms.dll` จากโฟลเดอร์ของมันเอง และคะแนนต้องใช้ไฟล์นี้ ตรวจว่า `pkms.dll` ยังอยู่ข้าง `osu!.exe` (บางครั้งแอนตี้ไวรัสลบไป ให้เพิ่มข้อยกเว้นให้โฟลเดอร์) แล้วเปิด `osu!.exe` ใหม่ ถ้ายังไม่ได้ หรือข้อความบอกว่าเป็นเวอร์ชันเก่า ให้ดาวน์โหลดรุ่นของคุณใหม่จาก[หน้าดาวน์โหลด](/home/download) แล้วแตกไฟล์ไว้ในโฟลเดอร์ใหม่
+ไคลเอนต์ปี 2008–2015 ของเราเปลี่ยนมาสตรีมระบบกันโกงเข้าสู่หน่วยความจำโดยตรงเมื่อคุณล็อกอินแล้ว (ไม่มีไฟล์ `pkms.dll` ในโฟลเดอร์อีกต่อไป) หากคุณยังใช้ไฟล์ zip รุ่นเก่าที่มี `pkms.dll` หรือการเชื่อมต่อสตรีมขัดข้อง ให้อัปเดตหรือดาวน์โหลดไคลเอนต์รุ่นเก่าของคุณใหม่ผ่าน **Somtum Launcher** (หรือจาก[หน้าดาวน์โหลด](/home/download)) แตกไฟล์ลงในโฟลเดอร์ใหม่ที่ว่างเปล่า แล้วล็อกอินอีกครั้ง
 
 ### "Score submission is disabled: a file next to osu!.exe replaces part of Windows" {id=error-proxy-dll}
 
@@ -190,27 +191,27 @@ osu!(stable) ถูกเปิดโดยไม่ผ่าน Somtum Patcher 
 
 ### "Your Somtum Patcher is out of date" {id=error-patcher-outdated}
 
-ดาวน์โหลด Somtum Patcher ตัวล่าสุดจาก[หน้าดาวน์โหลด](/home/download) เวอร์ชันเก่าจะส่งคะแนนไม่ได้หลังจากมีเวอร์ชันใหม่ออกมาได้สักพัก
+เราเลิกใช้ Somtum Patcher แล้ว ให้ติดตั้ง **[Somtum Client](/wiki/Stable_client)** จาก **Somtum Launcher** หรือ[หน้าดาวน์โหลด](/home/download) แทน
 
 ### osu! ปิดตัวพร้อมข้อความ "[pkms] integrity violation in 'net': server rejected flag: revoked_version" {id=error-pkms-revoked}
 
-Somtum Patcher ของคุณเป็นเวอร์ชันที่เราไม่รับแล้ว (มักเป็นเพราะเวอร์ชันใหม่แก้ปัญหาบางอย่าง) เกมจึงหยุดเพื่อไม่ให้เล่นบนเวอร์ชันนั้น ดาวน์โหลด Somtum Patcher ตัวล่าสุดจาก[หน้าดาวน์โหลด](/home/download) หรือให้ Somtum Launcher อัปเดตตัวเอง แล้วเปิด osu! ใหม่ คุณไม่ได้ทำผิดอะไร
+บิลด์ไคลเอนต์ของคุณเป็นเวอร์ชันที่เราไม่รับแล้ว (หรือยังเปิดผ่าน Somtum Patcher ตัวเก่าที่เลิกใช้แล้ว) ให้อัปเดต **Somtum Client** หรือ**ไคลเอนต์รุ่นเก่า**ใน **Somtum Launcher** (หรือดาวน์โหลดใหม่จาก[หน้าดาวน์โหลด](/home/download)) แล้วเปิดเกมใหม่ คุณไม่ได้ทำผิดอะไร
 
 ### osu! ปิดตัวพร้อมข้อความ "[pkms] integrity violation in 'net': pkms: launched outside injector" {id=error-pkms-outside}
 
-ระบบกันโกงถูกโหลดโดยที่ Somtum Patcher ไม่ได้เป็นคนเปิด osu! เกิดขึ้นเมื่อ osu! รีสตาร์ตตัวเอง (หลังอัปเดต osu! หรือจากตัวเลือกของมันเอง) ขณะที่ Patcher ยังเกาะอยู่ ปิด osu! แล้วเปิดใหม่ผ่าน Somtum Patcher หรือ Somtum Launcher
+ข้อความนี้เกิดจาก Somtum Patcher แบบฉีดโค้ดรุ่นเก่าที่เลิกใช้แล้ว ให้เปลี่ยนมาติดตั้ง **[Somtum Client](/wiki/Stable_client)** ผ่าน **Somtum Launcher** หรือ[หน้าดาวน์โหลด](/home/download) ซึ่งสตรีมระบบกันโกงในตัวโดยไม่ต้องใช้ injector
 
 ### osu! ปิดตัวพร้อมข้อความ "[pkms] integrity violation in 'net': network worker terminated unexpectedly" {id=error-pkms-network}
 
-ส่วนของระบบกันโกงที่คุยกับเซิร์ฟเวอร์ของเราถูกหยุด ส่วนใหญ่เป็นเพราะแอนตี้ไวรัสหรือไฟร์วอลล์ อนุญาตโฟลเดอร์ของ Somtum Patcher ในแอนตี้ไวรัส ปิดโปรแกรมที่ยุ่งกับ osu! แล้วเปิด osu! ใหม่ผ่าน Patcher
+ส่วนของระบบกันโกงที่คุยกับเซิร์ฟเวอร์ของเราถูกตัดการเชื่อมต่อ ส่วนใหญ่เกิดจากแอนตี้ไวรัสหรือไฟร์วอลล์ ให้อนุญาตโฟลเดอร์ของ Somtum Client ในแอนตี้ไวรัส/ไฟร์วอลล์ ปิดโปรแกรมที่ยุ่งกับ osu! แล้วเปิด Somtum Client ใหม่
 
 ### osu! ปิดตัวพร้อมข้อความ "[pkms] violation handler patched", "unreadable" หรือ "stalled; failing closed" {id=error-pkms-handler}
 
-มีบางอย่างแก้หรือทำให้ระบบกันโกงใน osu! ค้าง ปิดโปรแกรมที่อ่านหรือเขียนหน่วยความจำของ osu! (ดู[การเล่นกับ Somtum Patcher](#somtum-patcher)) แล้วเปิด osu! ใหม่ผ่าน Patcher ถ้าคุณไม่ได้รันอะไรแบบนั้นเลย อีเมลมาที่ [support@somtum.fun](mailto:support@somtum.fun) พร้อมชื่อผู้ใช้ เวลาที่เกิดโดยประมาณ และชื่อแอนตี้ไวรัสของคุณ
+มีบางอย่างแก้หรือทำให้ระบบกันโกงใน osu! ค้าง ปิดโปรแกรมที่อ่านหรือเขียนหน่วยความจำของ osu! (ดู[การเล่นกับ Somtum Client](#somtum-patcher)) แล้วเปิด Somtum Client ใหม่ ถ้าคุณไม่ได้รันอะไรแบบนั้นเลย อีเมลมาที่ [support@somtum.fun](mailto:support@somtum.fun) พร้อมชื่อผู้ใช้ เวลาที่เกิดโดยประมาณ และชื่อแอนตี้ไวรัสของคุณ
 
 ### ข้อความ "[pkms] integrity violation in '…'" แบบอื่น ๆ {id=error-pkms-other}
 
-ระบบกันโกงเจอบางอย่างกำลังแก้ osu! ระหว่างทำงาน จึงปิดเกม ปิดโปรแกรมที่มันเจอ แล้วเปิด osu! ใหม่ผ่าน Patcher ถ้าเกิดซ้ำและไม่รู้สาเหตุ อีเมลมาที่ [support@somtum.fun](mailto:support@somtum.fun) พร้อมภาพหน้าจอของข้อความ
+ระบบกันโกงเจอบางอย่างกำลังแก้ osu! ระหว่างทำงาน จึงปิดเกม ปิดโปรแกรมที่มันเจอ แล้วเปิด Somtum Client ใหม่ ถ้าเกิดซ้ำและไม่รู้สาเหตุ อีเมลมาที่ [support@somtum.fun](mailto:support@somtum.fun) พร้อมภาพหน้าจอของข้อความ
 
 ### "osu! did not finish starting within 10 seconds and has been closed" {id=error-patcher-start}
 
